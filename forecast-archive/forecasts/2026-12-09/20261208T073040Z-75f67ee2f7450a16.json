@@ -1,0 +1,3140 @@
+{
+  "schemaVersion": 1,
+  "model": "healthy-expected-top3-v1.2",
+  "generatedAt": "2026-12-08T07:30:40.100635Z",
+  "date": "2026-12-09",
+  "simulations": 20000,
+  "seed": 20261027,
+  "state": "ready",
+  "games": [
+    {
+      "id": "401937079",
+      "start": "2026-12-09T00:00:00Z",
+      "home": {
+        "code": "ATL",
+        "name": "老鹰"
+      },
+      "away": {
+        "code": "BOS",
+        "name": "凯尔特人"
+      },
+      "status": "Scheduled",
+      "venue": "State Farm Arena",
+      "source": "ESPN"
+    },
+    {
+      "id": "401937080",
+      "start": "2026-12-09T02:30:00Z",
+      "home": {
+        "code": "MEM",
+        "name": "灰熊"
+      },
+      "away": {
+        "code": "SAS",
+        "name": "马刺"
+      },
+      "status": "Scheduled",
+      "venue": "FedExForum",
+      "source": "ESPN"
+    }
+  ],
+  "categories": {
+    "PTS": {
+      "label": "得分",
+      "first": {
+        "id": "5104157",
+        "name": "维克托·文班亚马",
+        "nameOriginal": "Victor Wembanyama",
+        "team": "SAS",
+        "teamName": "马刺",
+        "gameId": "401937080",
+        "position": "F",
+        "status": "unknown",
+        "recommendationEligible": true,
+        "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+        "confirmation": null,
+        "injuryEvidence": "未列伤病不代表确认出场",
+        "playProbability": 0.95,
+        "minutes": 30.285714285714285,
+        "minuteSource": "历史轮换模型估计，未确认首发",
+        "samples": 11,
+        "currentSamples": 11,
+        "confidence": "模型估计，未校准",
+        "reasons": [
+          "历史样本11场，本季11场；近5场向赛季/位置均值收缩",
+          "对手与节奏修正0.96倍；预计出场概率为启发式假设",
+          "非背靠背/样本未检测到背靠背"
+        ],
+        "expected": 20.62,
+        "p10": 12.0,
+        "p90": 30.0,
+        "leaderShare": 0.28228,
+        "coLeaderProbability": 0.3032,
+        "top3Probability": 0.5995,
+        "expectedMinutes": 24.4,
+        "distribution": {
+          "0": 0.0514,
+          "2": 5e-05,
+          "3": 0.0001,
+          "4": 0.0001,
+          "5": 0.00045,
+          "6": 0.00115,
+          "7": 0.00255,
+          "8": 0.00515,
+          "9": 0.00765,
+          "10": 0.0108,
+          "11": 0.0158,
+          "12": 0.0231,
+          "13": 0.02565,
+          "14": 0.03835,
+          "15": 0.04145,
+          "16": 0.0455,
+          "17": 0.0529,
+          "18": 0.05575,
+          "19": 0.0563,
+          "20": 0.05735,
+          "21": 0.05705,
+          "22": 0.05295,
+          "23": 0.0505,
+          "24": 0.0492,
+          "25": 0.0464,
+          "26": 0.03965,
+          "27": 0.03535,
+          "28": 0.02905,
+          "29": 0.02665,
+          "30": 0.023,
+          "31": 0.01755,
+          "32": 0.0165,
+          "33": 0.01275,
+          "34": 0.01055,
+          "35": 0.00785,
+          "36": 0.00685,
+          "37": 0.0052,
+          "38": 0.00465,
+          "39": 0.00325,
+          "40": 0.003,
+          "41": 0.00245,
+          "42": 0.0022,
+          "43": 0.00145,
+          "44": 0.0009,
+          "45": 0.00095,
+          "46": 0.00045,
+          "47": 0.0005,
+          "48": 0.00055,
+          "49": 0.0001,
+          "50": 0.00015,
+          "51": 0.0001,
+          "52": 0.0001,
+          "53": 0.00015,
+          "54": 0.0001,
+          "55": 0.00015,
+          "56": 0.0001,
+          "63": 5e-05,
+          "64": 5e-05
+        }
+      },
+      "candidates": [
+        {
+          "id": "5104157",
+          "name": "维克托·文班亚马",
+          "nameOriginal": "Victor Wembanyama",
+          "team": "SAS",
+          "teamName": "马刺",
+          "gameId": "401937080",
+          "position": "F",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 30.285714285714285,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 11,
+          "currentSamples": 11,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本11场，本季11场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.96倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 20.62,
+          "p10": 12.0,
+          "p90": 30.0,
+          "leaderShare": 0.28228,
+          "coLeaderProbability": 0.3032,
+          "top3Probability": 0.5995,
+          "expectedMinutes": 24.4,
+          "distribution": {
+            "0": 0.0514,
+            "2": 5e-05,
+            "3": 0.0001,
+            "4": 0.0001,
+            "5": 0.00045,
+            "6": 0.00115,
+            "7": 0.00255,
+            "8": 0.00515,
+            "9": 0.00765,
+            "10": 0.0108,
+            "11": 0.0158,
+            "12": 0.0231,
+            "13": 0.02565,
+            "14": 0.03835,
+            "15": 0.04145,
+            "16": 0.0455,
+            "17": 0.0529,
+            "18": 0.05575,
+            "19": 0.0563,
+            "20": 0.05735,
+            "21": 0.05705,
+            "22": 0.05295,
+            "23": 0.0505,
+            "24": 0.0492,
+            "25": 0.0464,
+            "26": 0.03965,
+            "27": 0.03535,
+            "28": 0.02905,
+            "29": 0.02665,
+            "30": 0.023,
+            "31": 0.01755,
+            "32": 0.0165,
+            "33": 0.01275,
+            "34": 0.01055,
+            "35": 0.00785,
+            "36": 0.00685,
+            "37": 0.0052,
+            "38": 0.00465,
+            "39": 0.00325,
+            "40": 0.003,
+            "41": 0.00245,
+            "42": 0.0022,
+            "43": 0.00145,
+            "44": 0.0009,
+            "45": 0.00095,
+            "46": 0.00045,
+            "47": 0.0005,
+            "48": 0.00055,
+            "49": 0.0001,
+            "50": 0.00015,
+            "51": 0.0001,
+            "52": 0.0001,
+            "53": 0.00015,
+            "54": 0.0001,
+            "55": 0.00015,
+            "56": 0.0001,
+            "63": 5e-05,
+            "64": 5e-05
+          }
+        },
+        {
+          "id": "4701230",
+          "name": "杰伦·约翰逊",
+          "nameOriginal": "Jalen Johnson",
+          "team": "ATL",
+          "teamName": "老鹰",
+          "gameId": "401937079",
+          "position": "F",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 30.0,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 10,
+          "currentSamples": 10,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本10场，本季10场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.95倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 17.35,
+          "p10": 10.0,
+          "p90": 26.0,
+          "leaderShare": 0.122981,
+          "coLeaderProbability": 0.137,
+          "top3Probability": 0.3955,
+          "expectedMinutes": 29.3,
+          "distribution": {
+            "0": 0.0484,
+            "3": 0.00015,
+            "4": 0.0007,
+            "5": 0.0018,
+            "6": 0.00535,
+            "7": 0.0072,
+            "8": 0.0132,
+            "9": 0.0183,
+            "10": 0.02605,
+            "11": 0.0373,
+            "12": 0.0452,
+            "13": 0.0493,
+            "14": 0.05915,
+            "15": 0.06515,
+            "16": 0.06555,
+            "17": 0.06465,
+            "18": 0.06475,
+            "19": 0.063,
+            "20": 0.05835,
+            "21": 0.05125,
+            "22": 0.047,
+            "23": 0.04,
+            "24": 0.0333,
+            "25": 0.02805,
+            "26": 0.02235,
+            "27": 0.0203,
+            "28": 0.01505,
+            "29": 0.0116,
+            "30": 0.0089,
+            "31": 0.0073,
+            "32": 0.00625,
+            "33": 0.0043,
+            "34": 0.00285,
+            "35": 0.0025,
+            "36": 0.00155,
+            "37": 0.00125,
+            "38": 0.00075,
+            "39": 0.0005,
+            "40": 0.00045,
+            "41": 0.0003,
+            "42": 0.0002,
+            "43": 0.00015,
+            "44": 0.0001,
+            "45": 5e-05,
+            "46": 5e-05,
+            "47": 5e-05,
+            "48": 5e-05
+          }
+        },
+        {
+          "id": "4433083",
+          "name": "卡梅隆·斯宾塞",
+          "nameOriginal": "Cam Spencer",
+          "team": "MEM",
+          "teamName": "灰熊",
+          "gameId": "401937080",
+          "position": "G",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 25.857142857142858,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 14,
+          "currentSamples": 14,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本14场，本季14场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.97倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 13.87,
+          "p10": 5.0,
+          "p90": 24.0,
+          "leaderShare": 0.08541,
+          "coLeaderProbability": 0.0931,
+          "top3Probability": 0.22265,
+          "expectedMinutes": 26.1,
+          "distribution": {
+            "0": 0.0534,
+            "1": 0.00245,
+            "2": 0.0073,
+            "3": 0.0124,
+            "4": 0.02115,
+            "5": 0.0286,
+            "6": 0.0358,
+            "7": 0.0445,
+            "8": 0.0515,
+            "9": 0.0541,
+            "10": 0.05695,
+            "11": 0.0549,
+            "12": 0.05435,
+            "13": 0.0533,
+            "14": 0.0522,
+            "15": 0.0473,
+            "16": 0.04465,
+            "17": 0.0426,
+            "18": 0.03805,
+            "19": 0.03305,
+            "20": 0.0282,
+            "21": 0.02445,
+            "22": 0.0223,
+            "23": 0.0204,
+            "24": 0.01665,
+            "25": 0.0142,
+            "26": 0.01295,
+            "27": 0.01155,
+            "28": 0.01015,
+            "29": 0.0087,
+            "30": 0.00685,
+            "31": 0.0061,
+            "32": 0.00565,
+            "33": 0.00325,
+            "34": 0.0026,
+            "35": 0.00275,
+            "36": 0.0021,
+            "37": 0.00275,
+            "38": 0.0018,
+            "39": 0.00075,
+            "40": 0.001,
+            "41": 0.00105,
+            "42": 0.001,
+            "43": 0.0006,
+            "44": 0.0005,
+            "45": 0.00065,
+            "46": 0.0004,
+            "47": 0.0002,
+            "48": 0.00025,
+            "49": 0.0004,
+            "50": 5e-05,
+            "51": 0.0001,
+            "52": 0.00015,
+            "53": 0.00015,
+            "54": 0.00015,
+            "55": 0.00015,
+            "56": 5e-05,
+            "57": 0.0001,
+            "58": 5e-05,
+            "60": 0.00015,
+            "61": 5e-05,
+            "66": 5e-05,
+            "79": 5e-05
+          }
+        }
+      ],
+      "probabilities": {
+        "5104157": {
+          "leaderShare": 0.28228,
+          "coLeader": 0.3032
+        },
+        "4701230": {
+          "leaderShare": 0.122981,
+          "coLeader": 0.137
+        },
+        "4433083": {
+          "leaderShare": 0.08541,
+          "coLeader": 0.0931
+        },
+        "4065648": {
+          "leaderShare": 0.084743,
+          "coLeader": 0.0956
+        },
+        "5037871": {
+          "leaderShare": 0.057318,
+          "coLeader": 0.06405
+        },
+        "4251": {
+          "leaderShare": 0.049014,
+          "coLeader": 0.054
+        },
+        "4869342": {
+          "leaderShare": 0.036671,
+          "coLeader": 0.0398
+        },
+        "4278039": {
+          "leaderShare": 0.033439,
+          "coLeader": 0.03855
+        },
+        "4592479": {
+          "leaderShare": 0.031742,
+          "coLeader": 0.0346
+        },
+        "4845367": {
+          "leaderShare": 0.031708,
+          "coLeader": 0.0369
+        },
+        "4903027": {
+          "leaderShare": 0.030352,
+          "coLeader": 0.0334
+        },
+        "4781746": {
+          "leaderShare": 0.017093,
+          "coLeader": 0.01855
+        },
+        "4066259": {
+          "leaderShare": 0.015689,
+          "coLeader": 0.01735
+        },
+        "4065733": {
+          "leaderShare": 0.013824,
+          "coLeader": 0.016
+        },
+        "4066354": {
+          "leaderShare": 0.01351,
+          "coLeader": 0.016
+        },
+        "3195": {
+          "leaderShare": 0.010631,
+          "coLeader": 0.0118
+        },
+        "4683689": {
+          "leaderShare": 0.009889,
+          "coLeader": 0.01085
+        },
+        "4280151": {
+          "leaderShare": 0.009038,
+          "coLeader": 0.01035
+        },
+        "4593841": {
+          "leaderShare": 0.008967,
+          "coLeader": 0.01
+        },
+        "4397183": {
+          "leaderShare": 0.008235,
+          "coLeader": 0.00985
+        },
+        "3146557": {
+          "leaderShare": 0.007025,
+          "coLeader": 0.00795
+        },
+        "4395630": {
+          "leaderShare": 0.005712,
+          "coLeader": 0.0067
+        },
+        "4594326": {
+          "leaderShare": 0.005383,
+          "coLeader": 0.00625
+        },
+        "4431680": {
+          "leaderShare": 0.00493,
+          "coLeader": 0.0062
+        },
+        "4684806": {
+          "leaderShare": 0.004154,
+          "coLeader": 0.00505
+        },
+        "5112087": {
+          "leaderShare": 0.004072,
+          "coLeader": 0.0052
+        },
+        "4395723": {
+          "leaderShare": 0.003592,
+          "coLeader": 0.0042
+        },
+        "3078576": {
+          "leaderShare": 0.002687,
+          "coLeader": 0.00325
+        },
+        "4595400": {
+          "leaderShare": 0.002283,
+          "coLeader": 0.00275
+        },
+        "4432810": {
+          "leaderShare": 0.002268,
+          "coLeader": 0.0029
+        },
+        "5061568": {
+          "leaderShare": 0.001258,
+          "coLeader": 0.0014
+        },
+        "4600663": {
+          "leaderShare": 0.001117,
+          "coLeader": 0.00135
+        },
+        "4397424": {
+          "leaderShare": 0.000857,
+          "coLeader": 0.0011
+        },
+        "5149077": {
+          "leaderShare": 0.00065,
+          "coLeader": 0.00085
+        },
+        "5175647": {
+          "leaderShare": 0.000492,
+          "coLeader": 0.00055
+        },
+        "4431941": {
+          "leaderShare": 0.00035,
+          "coLeader": 0.00035
+        },
+        "5106262": {
+          "leaderShare": 0.000242,
+          "coLeader": 0.0003
+        },
+        "5105337": {
+          "leaderShare": 0.00015,
+          "coLeader": 0.0002
+        },
+        "4065804": {
+          "leaderShare": 0.000125,
+          "coLeader": 0.00015
+        },
+        "2578185": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "4351852": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "4702745": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "5105809": {
+          "leaderShare": 1.7e-05,
+          "coLeader": 5e-05
+        },
+        "4683934": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4593016": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3064560": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4596528": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5142621": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5107968": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4397251": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3134916": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5231919": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6578": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4277951": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4713010": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433188": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4684443": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431714": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5106283": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2490149": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2991070": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4397020": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431785": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4712863": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4873201": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5041935": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5101845": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105462": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105550": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105571": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6440": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        }
+      }
+    },
+    "REB": {
+      "label": "篮板",
+      "first": {
+        "id": "5104157",
+        "name": "维克托·文班亚马",
+        "nameOriginal": "Victor Wembanyama",
+        "team": "SAS",
+        "teamName": "马刺",
+        "gameId": "401937080",
+        "position": "F",
+        "status": "unknown",
+        "recommendationEligible": true,
+        "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+        "confirmation": null,
+        "injuryEvidence": "未列伤病不代表确认出场",
+        "playProbability": 0.95,
+        "minutes": 30.285714285714285,
+        "minuteSource": "历史轮换模型估计，未确认首发",
+        "samples": 11,
+        "currentSamples": 11,
+        "confidence": "模型估计，未校准",
+        "reasons": [
+          "历史样本11场，本季11场；近5场向赛季/位置均值收缩",
+          "对手与节奏修正0.96倍；预计出场概率为启发式假设",
+          "非背靠背/样本未检测到背靠背"
+        ],
+        "expected": 7.73,
+        "p10": 3.0,
+        "p90": 13.0,
+        "leaderShare": 0.155113,
+        "coLeaderProbability": 0.18155,
+        "top3Probability": 0.4156,
+        "expectedMinutes": 24.4,
+        "distribution": {
+          "0": 0.05285,
+          "1": 0.0079,
+          "2": 0.02495,
+          "3": 0.0414,
+          "4": 0.06745,
+          "5": 0.09275,
+          "6": 0.1077,
+          "7": 0.1044,
+          "8": 0.10395,
+          "9": 0.09355,
+          "10": 0.0786,
+          "11": 0.0625,
+          "12": 0.0462,
+          "13": 0.0359,
+          "14": 0.02665,
+          "15": 0.0176,
+          "16": 0.0116,
+          "17": 0.00915,
+          "18": 0.00615,
+          "19": 0.0031,
+          "20": 0.00225,
+          "21": 0.00155,
+          "22": 0.0008,
+          "23": 0.00045,
+          "24": 0.00025,
+          "25": 5e-05,
+          "26": 5e-05,
+          "27": 0.00015,
+          "28": 5e-05,
+          "29": 5e-05
+        }
+      },
+      "candidates": [
+        {
+          "id": "5104157",
+          "name": "维克托·文班亚马",
+          "nameOriginal": "Victor Wembanyama",
+          "team": "SAS",
+          "teamName": "马刺",
+          "gameId": "401937080",
+          "position": "F",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 30.285714285714285,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 11,
+          "currentSamples": 11,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本11场，本季11场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.96倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 7.73,
+          "p10": 3.0,
+          "p90": 13.0,
+          "leaderShare": 0.155113,
+          "coLeaderProbability": 0.18155,
+          "top3Probability": 0.4156,
+          "expectedMinutes": 24.4,
+          "distribution": {
+            "0": 0.05285,
+            "1": 0.0079,
+            "2": 0.02495,
+            "3": 0.0414,
+            "4": 0.06745,
+            "5": 0.09275,
+            "6": 0.1077,
+            "7": 0.1044,
+            "8": 0.10395,
+            "9": 0.09355,
+            "10": 0.0786,
+            "11": 0.0625,
+            "12": 0.0462,
+            "13": 0.0359,
+            "14": 0.02665,
+            "15": 0.0176,
+            "16": 0.0116,
+            "17": 0.00915,
+            "18": 0.00615,
+            "19": 0.0031,
+            "20": 0.00225,
+            "21": 0.00155,
+            "22": 0.0008,
+            "23": 0.00045,
+            "24": 0.00025,
+            "25": 5e-05,
+            "26": 5e-05,
+            "27": 0.00015,
+            "28": 5e-05,
+            "29": 5e-05
+          }
+        },
+        {
+          "id": "4701230",
+          "name": "杰伦·约翰逊",
+          "nameOriginal": "Jalen Johnson",
+          "team": "ATL",
+          "teamName": "老鹰",
+          "gameId": "401937079",
+          "position": "F",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 30.0,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 10,
+          "currentSamples": 10,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本10场，本季10场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.95倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 7.83,
+          "p10": 3.0,
+          "p90": 13.0,
+          "leaderShare": 0.150757,
+          "coLeaderProbability": 0.18025,
+          "top3Probability": 0.4368,
+          "expectedMinutes": 29.3,
+          "distribution": {
+            "0": 0.04935,
+            "1": 0.00485,
+            "2": 0.0174,
+            "3": 0.0357,
+            "4": 0.06005,
+            "5": 0.0863,
+            "6": 0.1034,
+            "7": 0.11465,
+            "8": 0.1167,
+            "9": 0.1043,
+            "10": 0.088,
+            "11": 0.0663,
+            "12": 0.0495,
+            "13": 0.0371,
+            "14": 0.0245,
+            "15": 0.0172,
+            "16": 0.0099,
+            "17": 0.00575,
+            "18": 0.00385,
+            "19": 0.00225,
+            "20": 0.0013,
+            "21": 0.0006,
+            "22": 0.00045,
+            "23": 0.00035,
+            "24": 0.00015,
+            "25": 5e-05,
+            "26": 5e-05
+          }
+        },
+        {
+          "id": "4869342",
+          "name": "戴森·丹尼尔斯",
+          "nameOriginal": "Dyson Daniels",
+          "team": "ATL",
+          "teamName": "老鹰",
+          "gameId": "401937079",
+          "position": "G",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 30.714285714285715,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 10,
+          "currentSamples": 10,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本10场，本季10场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.95倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 6.66,
+          "p10": 3.0,
+          "p90": 11.0,
+          "leaderShare": 0.076625,
+          "coLeaderProbability": 0.09415,
+          "top3Probability": 0.29105,
+          "expectedMinutes": 30.0,
+          "distribution": {
+            "0": 0.0505,
+            "1": 0.0113,
+            "2": 0.0311,
+            "3": 0.06125,
+            "4": 0.0943,
+            "5": 0.1201,
+            "6": 0.1324,
+            "7": 0.1238,
+            "8": 0.10455,
+            "9": 0.0854,
+            "10": 0.06395,
+            "11": 0.04615,
+            "12": 0.0284,
+            "13": 0.0194,
+            "14": 0.0124,
+            "15": 0.0063,
+            "16": 0.0036,
+            "17": 0.0025,
+            "18": 0.0017,
+            "19": 0.00045,
+            "20": 0.0002,
+            "21": 0.0002,
+            "22": 5e-05
+          }
+        }
+      ],
+      "probabilities": {
+        "5104157": {
+          "leaderShare": 0.155113,
+          "coLeader": 0.18155
+        },
+        "4701230": {
+          "leaderShare": 0.150757,
+          "coLeader": 0.18025
+        },
+        "4397424": {
+          "leaderShare": 0.146955,
+          "coLeader": 0.16135
+        },
+        "4869342": {
+          "leaderShare": 0.076625,
+          "coLeader": 0.09415
+        },
+        "4903027": {
+          "leaderShare": 0.05827,
+          "coLeader": 0.06705
+        },
+        "4431680": {
+          "leaderShare": 0.054105,
+          "coLeader": 0.06705
+        },
+        "4600663": {
+          "leaderShare": 0.05197,
+          "coLeader": 0.0658
+        },
+        "4065648": {
+          "leaderShare": 0.040605,
+          "coLeader": 0.0525
+        },
+        "4432810": {
+          "leaderShare": 0.032798,
+          "coLeader": 0.04175
+        },
+        "4280151": {
+          "leaderShare": 0.023921,
+          "coLeader": 0.02885
+        },
+        "4251": {
+          "leaderShare": 0.023105,
+          "coLeader": 0.02895
+        },
+        "4351852": {
+          "leaderShare": 0.020556,
+          "coLeader": 0.02775
+        },
+        "4594326": {
+          "leaderShare": 0.020172,
+          "coLeader": 0.0272
+        },
+        "3146557": {
+          "leaderShare": 0.01898,
+          "coLeader": 0.0247
+        },
+        "4066259": {
+          "leaderShare": 0.013034,
+          "coLeader": 0.016
+        },
+        "4433083": {
+          "leaderShare": 0.012387,
+          "coLeader": 0.0159
+        },
+        "5061568": {
+          "leaderShare": 0.011102,
+          "coLeader": 0.01405
+        },
+        "4845367": {
+          "leaderShare": 0.010398,
+          "coLeader": 0.0139
+        },
+        "4684806": {
+          "leaderShare": 0.010008,
+          "coLeader": 0.0139
+        },
+        "4397183": {
+          "leaderShare": 0.008776,
+          "coLeader": 0.01115
+        },
+        "4592479": {
+          "leaderShare": 0.008149,
+          "coLeader": 0.01145
+        },
+        "5175647": {
+          "leaderShare": 0.006932,
+          "coLeader": 0.0087
+        },
+        "5112087": {
+          "leaderShare": 0.006256,
+          "coLeader": 0.0087
+        },
+        "4593016": {
+          "leaderShare": 0.00546,
+          "coLeader": 0.00795
+        },
+        "5106262": {
+          "leaderShare": 0.005257,
+          "coLeader": 0.0078
+        },
+        "4596528": {
+          "leaderShare": 0.005176,
+          "coLeader": 0.00705
+        },
+        "5105809": {
+          "leaderShare": 0.002742,
+          "coLeader": 0.00445
+        },
+        "4395723": {
+          "leaderShare": 0.00251,
+          "coLeader": 0.004
+        },
+        "5149077": {
+          "leaderShare": 0.002242,
+          "coLeader": 0.00335
+        },
+        "3064560": {
+          "leaderShare": 0.00193,
+          "coLeader": 0.0032
+        },
+        "5037871": {
+          "leaderShare": 0.001795,
+          "coLeader": 0.00275
+        },
+        "5142621": {
+          "leaderShare": 0.001772,
+          "coLeader": 0.00265
+        },
+        "4593841": {
+          "leaderShare": 0.001081,
+          "coLeader": 0.00175
+        },
+        "4683689": {
+          "leaderShare": 0.001058,
+          "coLeader": 0.0013
+        },
+        "4595400": {
+          "leaderShare": 0.000956,
+          "coLeader": 0.00155
+        },
+        "3078576": {
+          "leaderShare": 0.000858,
+          "coLeader": 0.0013
+        },
+        "4278039": {
+          "leaderShare": 0.000807,
+          "coLeader": 0.0014
+        },
+        "5105337": {
+          "leaderShare": 0.000796,
+          "coLeader": 0.00115
+        },
+        "4065804": {
+          "leaderShare": 0.000737,
+          "coLeader": 0.0011
+        },
+        "4683934": {
+          "leaderShare": 0.000629,
+          "coLeader": 0.00095
+        },
+        "4395630": {
+          "leaderShare": 0.000463,
+          "coLeader": 0.00075
+        },
+        "4431941": {
+          "leaderShare": 0.000433,
+          "coLeader": 0.0007
+        },
+        "4781746": {
+          "leaderShare": 0.000408,
+          "coLeader": 0.0009
+        },
+        "2578185": {
+          "leaderShare": 0.000388,
+          "coLeader": 0.0007
+        },
+        "4065733": {
+          "leaderShare": 0.000387,
+          "coLeader": 0.00075
+        },
+        "4277951": {
+          "leaderShare": 0.000354,
+          "coLeader": 0.00055
+        },
+        "5231919": {
+          "leaderShare": 0.000262,
+          "coLeader": 0.0005
+        },
+        "4684443": {
+          "leaderShare": 0.000127,
+          "coLeader": 0.0002
+        },
+        "4066354": {
+          "leaderShare": 0.000102,
+          "coLeader": 0.00035
+        },
+        "4431714": {
+          "leaderShare": 9.6e-05,
+          "coLeader": 0.0002
+        },
+        "4713010": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "5106283": {
+          "leaderShare": 5e-05,
+          "coLeader": 0.00015
+        },
+        "4397251": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "4702745": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "6578": {
+          "leaderShare": 1.7e-05,
+          "coLeader": 5e-05
+        },
+        "4433188": {
+          "leaderShare": 1.7e-05,
+          "coLeader": 5e-05
+        },
+        "5107968": {
+          "leaderShare": 1.6e-05,
+          "coLeader": 0.0001
+        },
+        "3195": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3134916": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2490149": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2991070": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4397020": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431785": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4712863": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4873201": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5041935": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5101845": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105462": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105550": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105571": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6440": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        }
+      }
+    },
+    "AST": {
+      "label": "助攻",
+      "first": {
+        "id": "4433083",
+        "name": "卡梅隆·斯宾塞",
+        "nameOriginal": "Cam Spencer",
+        "team": "MEM",
+        "teamName": "灰熊",
+        "gameId": "401937080",
+        "position": "G",
+        "status": "unknown",
+        "recommendationEligible": true,
+        "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+        "confirmation": null,
+        "injuryEvidence": "未列伤病不代表确认出场",
+        "playProbability": 0.95,
+        "minutes": 25.857142857142858,
+        "minuteSource": "历史轮换模型估计，未确认首发",
+        "samples": 14,
+        "currentSamples": 14,
+        "confidence": "模型估计，未校准",
+        "reasons": [
+          "历史样本14场，本季14场；近5场向赛季/位置均值收缩",
+          "对手与节奏修正0.97倍；预计出场概率为启发式假设",
+          "非背靠背/样本未检测到背靠背"
+        ],
+        "expected": 5.14,
+        "p10": 2.0,
+        "p90": 9.0,
+        "leaderShare": 0.157534,
+        "coLeaderProbability": 0.1966,
+        "top3Probability": 0.4454,
+        "expectedMinutes": 26.1,
+        "distribution": {
+          "0": 0.05915,
+          "1": 0.0357,
+          "2": 0.07625,
+          "3": 0.11895,
+          "4": 0.1425,
+          "5": 0.1449,
+          "6": 0.1256,
+          "7": 0.1021,
+          "8": 0.0742,
+          "9": 0.0516,
+          "10": 0.0302,
+          "11": 0.01705,
+          "12": 0.00985,
+          "13": 0.0053,
+          "14": 0.00355,
+          "15": 0.0019,
+          "16": 0.00075,
+          "17": 0.00025,
+          "18": 0.00015,
+          "19": 5e-05
+        }
+      },
+      "candidates": [
+        {
+          "id": "4433083",
+          "name": "卡梅隆·斯宾塞",
+          "nameOriginal": "Cam Spencer",
+          "team": "MEM",
+          "teamName": "灰熊",
+          "gameId": "401937080",
+          "position": "G",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 25.857142857142858,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 14,
+          "currentSamples": 14,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本14场，本季14场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.97倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 5.14,
+          "p10": 2.0,
+          "p90": 9.0,
+          "leaderShare": 0.157534,
+          "coLeaderProbability": 0.1966,
+          "top3Probability": 0.4454,
+          "expectedMinutes": 26.1,
+          "distribution": {
+            "0": 0.05915,
+            "1": 0.0357,
+            "2": 0.07625,
+            "3": 0.11895,
+            "4": 0.1425,
+            "5": 0.1449,
+            "6": 0.1256,
+            "7": 0.1021,
+            "8": 0.0742,
+            "9": 0.0516,
+            "10": 0.0302,
+            "11": 0.01705,
+            "12": 0.00985,
+            "13": 0.0053,
+            "14": 0.00355,
+            "15": 0.0019,
+            "16": 0.00075,
+            "17": 0.00025,
+            "18": 0.00015,
+            "19": 5e-05
+          }
+        },
+        {
+          "id": "4845367",
+          "name": "斯蒂芬·卡斯尔",
+          "nameOriginal": "Stephon Castle",
+          "team": "SAS",
+          "teamName": "马刺",
+          "gameId": "401937080",
+          "position": "G",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 30.142857142857142,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 12,
+          "currentSamples": 12,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本12场，本季12场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.96倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 4.75,
+          "p10": 1.0,
+          "p90": 8.0,
+          "leaderShare": 0.119332,
+          "coLeaderProbability": 0.15145,
+          "top3Probability": 0.38745,
+          "expectedMinutes": 24.3,
+          "distribution": {
+            "0": 0.0615,
+            "1": 0.0428,
+            "2": 0.08955,
+            "3": 0.1371,
+            "4": 0.1556,
+            "5": 0.15005,
+            "6": 0.1229,
+            "7": 0.09305,
+            "8": 0.06135,
+            "9": 0.0398,
+            "10": 0.02235,
+            "11": 0.01195,
+            "12": 0.00615,
+            "13": 0.0031,
+            "14": 0.0015,
+            "15": 0.0008,
+            "16": 0.00035,
+            "17": 0.0001
+          }
+        },
+        {
+          "id": "4066259",
+          "name": "达龙·福克斯",
+          "nameOriginal": "De'Aaron Fox",
+          "team": "SAS",
+          "teamName": "马刺",
+          "gameId": "401937080",
+          "position": "G",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 28.142857142857142,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 10,
+          "currentSamples": 10,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本10场，本季10场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.96倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 3.52,
+          "p10": 0.0,
+          "p90": 8.0,
+          "leaderShare": 0.091204,
+          "coLeaderProbability": 0.10865,
+          "top3Probability": 0.2296,
+          "expectedMinutes": 22.7,
+          "distribution": {
+            "0": 0.1663,
+            "1": 0.1555,
+            "2": 0.14835,
+            "3": 0.12465,
+            "4": 0.10345,
+            "5": 0.0784,
+            "6": 0.0636,
+            "7": 0.045,
+            "8": 0.03345,
+            "9": 0.0241,
+            "10": 0.0165,
+            "11": 0.0122,
+            "12": 0.00815,
+            "13": 0.00665,
+            "14": 0.004,
+            "15": 0.003,
+            "16": 0.00225,
+            "17": 0.0013,
+            "18": 0.0007,
+            "19": 0.00085,
+            "20": 0.0006,
+            "21": 0.0003,
+            "22": 0.00025,
+            "23": 0.00015,
+            "24": 0.0001,
+            "26": 5e-05,
+            "27": 0.00015
+          }
+        }
+      ],
+      "probabilities": {
+        "4433083": {
+          "leaderShare": 0.157534,
+          "coLeader": 0.1966
+        },
+        "4845367": {
+          "leaderShare": 0.119332,
+          "coLeader": 0.15145
+        },
+        "4066259": {
+          "leaderShare": 0.091204,
+          "coLeader": 0.10865
+        },
+        "4065648": {
+          "leaderShare": 0.077325,
+          "coLeader": 0.1022
+        },
+        "4869342": {
+          "leaderShare": 0.076358,
+          "coLeader": 0.10195
+        },
+        "5149077": {
+          "leaderShare": 0.076106,
+          "coLeader": 0.0952
+        },
+        "3078576": {
+          "leaderShare": 0.074936,
+          "coLeader": 0.0924
+        },
+        "4701230": {
+          "leaderShare": 0.070662,
+          "coLeader": 0.09415
+        },
+        "4066354": {
+          "leaderShare": 0.045082,
+          "coLeader": 0.06085
+        },
+        "4251": {
+          "leaderShare": 0.042902,
+          "coLeader": 0.05465
+        },
+        "4065733": {
+          "leaderShare": 0.023713,
+          "coLeader": 0.0332
+        },
+        "4395630": {
+          "leaderShare": 0.023603,
+          "coLeader": 0.03175
+        },
+        "4781746": {
+          "leaderShare": 0.018742,
+          "coLeader": 0.0267
+        },
+        "5037871": {
+          "leaderShare": 0.015476,
+          "coLeader": 0.02365
+        },
+        "4431941": {
+          "leaderShare": 0.012228,
+          "coLeader": 0.0172
+        },
+        "4278039": {
+          "leaderShare": 0.012061,
+          "coLeader": 0.0185
+        },
+        "4903027": {
+          "leaderShare": 0.010778,
+          "coLeader": 0.01605
+        },
+        "3195": {
+          "leaderShare": 0.010195,
+          "coLeader": 0.0143
+        },
+        "4397183": {
+          "leaderShare": 0.006174,
+          "coLeader": 0.01005
+        },
+        "4594326": {
+          "leaderShare": 0.006036,
+          "coLeader": 0.00955
+        },
+        "5107968": {
+          "leaderShare": 0.004787,
+          "coLeader": 0.0069
+        },
+        "5104157": {
+          "leaderShare": 0.004592,
+          "coLeader": 0.0078
+        },
+        "4683934": {
+          "leaderShare": 0.002341,
+          "coLeader": 0.0042
+        },
+        "4431680": {
+          "leaderShare": 0.002015,
+          "coLeader": 0.00335
+        },
+        "5106262": {
+          "leaderShare": 0.001942,
+          "coLeader": 0.0032
+        },
+        "5175647": {
+          "leaderShare": 0.001461,
+          "coLeader": 0.00245
+        },
+        "4397424": {
+          "leaderShare": 0.001158,
+          "coLeader": 0.00235
+        },
+        "4593841": {
+          "leaderShare": 0.00107,
+          "coLeader": 0.00195
+        },
+        "4280151": {
+          "leaderShare": 0.001045,
+          "coLeader": 0.002
+        },
+        "4395723": {
+          "leaderShare": 0.000783,
+          "coLeader": 0.00135
+        },
+        "5112087": {
+          "leaderShare": 0.000768,
+          "coLeader": 0.00125
+        },
+        "4592479": {
+          "leaderShare": 0.000745,
+          "coLeader": 0.00175
+        },
+        "4684806": {
+          "leaderShare": 0.000666,
+          "coLeader": 0.00115
+        },
+        "4596528": {
+          "leaderShare": 0.000546,
+          "coLeader": 0.0009
+        },
+        "4593016": {
+          "leaderShare": 0.000437,
+          "coLeader": 0.00095
+        },
+        "3064560": {
+          "leaderShare": 0.000409,
+          "coLeader": 0.0008
+        },
+        "4351852": {
+          "leaderShare": 0.000396,
+          "coLeader": 0.0008
+        },
+        "4600663": {
+          "leaderShare": 0.000389,
+          "coLeader": 0.0007
+        },
+        "3134916": {
+          "leaderShare": 0.000373,
+          "coLeader": 0.0007
+        },
+        "2578185": {
+          "leaderShare": 0.000367,
+          "coLeader": 0.0005
+        },
+        "4432810": {
+          "leaderShare": 0.000335,
+          "coLeader": 0.00055
+        },
+        "4684443": {
+          "leaderShare": 0.00031,
+          "coLeader": 0.0005
+        },
+        "3146557": {
+          "leaderShare": 0.000299,
+          "coLeader": 0.00065
+        },
+        "4433188": {
+          "leaderShare": 0.000253,
+          "coLeader": 0.0005
+        },
+        "5061568": {
+          "leaderShare": 0.000252,
+          "coLeader": 0.0004
+        },
+        "4397251": {
+          "leaderShare": 0.000252,
+          "coLeader": 0.00045
+        },
+        "5105337": {
+          "leaderShare": 0.000233,
+          "coLeader": 0.00045
+        },
+        "4065804": {
+          "leaderShare": 0.000221,
+          "coLeader": 0.00035
+        },
+        "5142621": {
+          "leaderShare": 0.000212,
+          "coLeader": 0.0004
+        },
+        "4277951": {
+          "leaderShare": 0.000186,
+          "coLeader": 0.0004
+        },
+        "4595400": {
+          "leaderShare": 0.000152,
+          "coLeader": 0.0003
+        },
+        "5231919": {
+          "leaderShare": 0.000145,
+          "coLeader": 0.00045
+        },
+        "4713010": {
+          "leaderShare": 0.00011,
+          "coLeader": 0.00015
+        },
+        "4702745": {
+          "leaderShare": 8.7e-05,
+          "coLeader": 0.00015
+        },
+        "4683689": {
+          "leaderShare": 6.4e-05,
+          "coLeader": 0.00025
+        },
+        "4431714": {
+          "leaderShare": 5e-05,
+          "coLeader": 0.00015
+        },
+        "6578": {
+          "leaderShare": 4.7e-05,
+          "coLeader": 0.00015
+        },
+        "5105809": {
+          "leaderShare": 3.5e-05,
+          "coLeader": 0.00015
+        },
+        "5106283": {
+          "leaderShare": 1.7e-05,
+          "coLeader": 5e-05
+        },
+        "2490149": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2991070": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4397020": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431785": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4712863": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4873201": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5041935": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5101845": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105462": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105550": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105571": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6440": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        }
+      }
+    },
+    "BLK": {
+      "label": "盖帽",
+      "first": {
+        "id": "5104157",
+        "name": "维克托·文班亚马",
+        "nameOriginal": "Victor Wembanyama",
+        "team": "SAS",
+        "teamName": "马刺",
+        "gameId": "401937080",
+        "position": "F",
+        "status": "unknown",
+        "recommendationEligible": true,
+        "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+        "confirmation": null,
+        "injuryEvidence": "未列伤病不代表确认出场",
+        "playProbability": 0.95,
+        "minutes": 30.285714285714285,
+        "minuteSource": "历史轮换模型估计，未确认首发",
+        "samples": 11,
+        "currentSamples": 11,
+        "confidence": "模型估计，未校准",
+        "reasons": [
+          "历史样本11场，本季11场；近5场向赛季/位置均值收缩",
+          "对手与节奏修正0.96倍；预计出场概率为启发式假设",
+          "非背靠背/样本未检测到背靠背"
+        ],
+        "expected": 2.0,
+        "p10": 0.0,
+        "p90": 5.0,
+        "leaderShare": 0.284321,
+        "coLeaderProbability": 0.3786,
+        "top3Probability": 0.5815,
+        "expectedMinutes": 24.4,
+        "distribution": {
+          "0": 0.25235,
+          "1": 0.2388,
+          "2": 0.19275,
+          "3": 0.1303,
+          "4": 0.07735,
+          "5": 0.04655,
+          "6": 0.02795,
+          "7": 0.01595,
+          "8": 0.00795,
+          "9": 0.00505,
+          "10": 0.00245,
+          "11": 0.00105,
+          "12": 0.0008,
+          "13": 0.0004,
+          "14": 0.0002,
+          "15": 5e-05,
+          "16": 5e-05
+        }
+      },
+      "candidates": [
+        {
+          "id": "5104157",
+          "name": "维克托·文班亚马",
+          "nameOriginal": "Victor Wembanyama",
+          "team": "SAS",
+          "teamName": "马刺",
+          "gameId": "401937080",
+          "position": "F",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 30.285714285714285,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 11,
+          "currentSamples": 11,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本11场，本季11场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.96倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 2.0,
+          "p10": 0.0,
+          "p90": 5.0,
+          "leaderShare": 0.284321,
+          "coLeaderProbability": 0.3786,
+          "top3Probability": 0.5815,
+          "expectedMinutes": 24.4,
+          "distribution": {
+            "0": 0.25235,
+            "1": 0.2388,
+            "2": 0.19275,
+            "3": 0.1303,
+            "4": 0.07735,
+            "5": 0.04655,
+            "6": 0.02795,
+            "7": 0.01595,
+            "8": 0.00795,
+            "9": 0.00505,
+            "10": 0.00245,
+            "11": 0.00105,
+            "12": 0.0008,
+            "13": 0.0004,
+            "14": 0.0002,
+            "15": 5e-05,
+            "16": 5e-05
+          }
+        },
+        {
+          "id": "4432810",
+          "name": "以赛亚·斯图尔特",
+          "nameOriginal": "Isaiah Stewart",
+          "team": "MEM",
+          "teamName": "灰熊",
+          "gameId": "401937080",
+          "position": "C",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 19.285714285714285,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 11,
+          "currentSamples": 11,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本11场，本季11场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.97倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 0.84,
+          "p10": 0.0,
+          "p90": 2.0,
+          "leaderShare": 0.060276,
+          "coLeaderProbability": 0.10365,
+          "top3Probability": 0.28345,
+          "expectedMinutes": 19.6,
+          "distribution": {
+            "0": 0.4858,
+            "1": 0.30295,
+            "2": 0.13355,
+            "3": 0.0509,
+            "4": 0.01845,
+            "5": 0.00585,
+            "6": 0.0015,
+            "7": 0.0006,
+            "8": 0.0002,
+            "9": 0.0001,
+            "10": 0.0001
+          }
+        },
+        {
+          "id": "4431680",
+          "name": "奥涅卡·奥孔古",
+          "nameOriginal": "Onyeka Okongwu",
+          "team": "ATL",
+          "teamName": "老鹰",
+          "gameId": "401937079",
+          "position": "F",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 27.571428571428573,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 10,
+          "currentSamples": 10,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本10场，本季10场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.95倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 0.87,
+          "p10": 0.0,
+          "p90": 2.0,
+          "leaderShare": 0.057823,
+          "coLeaderProbability": 0.10625,
+          "top3Probability": 0.30405,
+          "expectedMinutes": 27.0,
+          "distribution": {
+            "0": 0.4556,
+            "1": 0.32085,
+            "2": 0.14875,
+            "3": 0.0549,
+            "4": 0.0151,
+            "5": 0.0039,
+            "6": 0.0008,
+            "7": 0.0001
+          }
+        }
+      ],
+      "probabilities": {
+        "5104157": {
+          "leaderShare": 0.284321,
+          "coLeader": 0.3786
+        },
+        "4432810": {
+          "leaderShare": 0.060276,
+          "coLeader": 0.10365
+        },
+        "4431680": {
+          "leaderShare": 0.057823,
+          "coLeader": 0.10625
+        },
+        "4351852": {
+          "leaderShare": 0.045436,
+          "coLeader": 0.0873
+        },
+        "4065648": {
+          "leaderShare": 0.036887,
+          "coLeader": 0.06795
+        },
+        "4592479": {
+          "leaderShare": 0.035683,
+          "coLeader": 0.0664
+        },
+        "4397424": {
+          "leaderShare": 0.033432,
+          "coLeader": 0.06645
+        },
+        "4600663": {
+          "leaderShare": 0.032913,
+          "coLeader": 0.0679
+        },
+        "3146557": {
+          "leaderShare": 0.030559,
+          "coLeader": 0.061
+        },
+        "4701230": {
+          "leaderShare": 0.02648,
+          "coLeader": 0.05235
+        },
+        "4594326": {
+          "leaderShare": 0.025086,
+          "coLeader": 0.05245
+        },
+        "4395630": {
+          "leaderShare": 0.022418,
+          "coLeader": 0.04805
+        },
+        "3078576": {
+          "leaderShare": 0.019627,
+          "coLeader": 0.0412
+        },
+        "4845367": {
+          "leaderShare": 0.019539,
+          "coLeader": 0.0433
+        },
+        "5105809": {
+          "leaderShare": 0.018817,
+          "coLeader": 0.03845
+        },
+        "3064560": {
+          "leaderShare": 0.017873,
+          "coLeader": 0.0379
+        },
+        "5061568": {
+          "leaderShare": 0.015653,
+          "coLeader": 0.0339
+        },
+        "5175647": {
+          "leaderShare": 0.013829,
+          "coLeader": 0.0298
+        },
+        "4596528": {
+          "leaderShare": 0.011796,
+          "coLeader": 0.02545
+        },
+        "4903027": {
+          "leaderShare": 0.011678,
+          "coLeader": 0.025
+        },
+        "4869342": {
+          "leaderShare": 0.011662,
+          "coLeader": 0.0267
+        },
+        "4277951": {
+          "leaderShare": 0.011305,
+          "coLeader": 0.02525
+        },
+        "5112087": {
+          "leaderShare": 0.010716,
+          "coLeader": 0.0248
+        },
+        "4278039": {
+          "leaderShare": 0.010397,
+          "coLeader": 0.02585
+        },
+        "4280151": {
+          "leaderShare": 0.010285,
+          "coLeader": 0.02435
+        },
+        "5106262": {
+          "leaderShare": 0.009966,
+          "coLeader": 0.02305
+        },
+        "4066259": {
+          "leaderShare": 0.009753,
+          "coLeader": 0.02325
+        },
+        "5105337": {
+          "leaderShare": 0.007152,
+          "coLeader": 0.01725
+        },
+        "4683934": {
+          "leaderShare": 0.007071,
+          "coLeader": 0.0173
+        },
+        "4397183": {
+          "leaderShare": 0.006849,
+          "coLeader": 0.0174
+        },
+        "4684806": {
+          "leaderShare": 0.006522,
+          "coLeader": 0.01635
+        },
+        "5142621": {
+          "leaderShare": 0.006449,
+          "coLeader": 0.01545
+        },
+        "4065804": {
+          "leaderShare": 0.006371,
+          "coLeader": 0.01695
+        },
+        "4251": {
+          "leaderShare": 0.006124,
+          "coLeader": 0.0158
+        },
+        "4593016": {
+          "leaderShare": 0.005982,
+          "coLeader": 0.01545
+        },
+        "4433083": {
+          "leaderShare": 0.005563,
+          "coLeader": 0.0142
+        },
+        "5149077": {
+          "leaderShare": 0.004211,
+          "coLeader": 0.01135
+        },
+        "4683689": {
+          "leaderShare": 0.003702,
+          "coLeader": 0.0116
+        },
+        "2578185": {
+          "leaderShare": 0.003666,
+          "coLeader": 0.0106
+        },
+        "4713010": {
+          "leaderShare": 0.003374,
+          "coLeader": 0.00965
+        },
+        "5231919": {
+          "leaderShare": 0.003184,
+          "coLeader": 0.00945
+        },
+        "4395723": {
+          "leaderShare": 0.002686,
+          "coLeader": 0.00765
+        },
+        "4397251": {
+          "leaderShare": 0.002153,
+          "coLeader": 0.0067
+        },
+        "4702745": {
+          "leaderShare": 0.002119,
+          "coLeader": 0.0058
+        },
+        "5037871": {
+          "leaderShare": 0.00193,
+          "coLeader": 0.00645
+        },
+        "3134916": {
+          "leaderShare": 0.001924,
+          "coLeader": 0.0071
+        },
+        "4431714": {
+          "leaderShare": 0.001892,
+          "coLeader": 0.006
+        },
+        "4595400": {
+          "leaderShare": 0.001807,
+          "coLeader": 0.0056
+        },
+        "4684443": {
+          "leaderShare": 0.001795,
+          "coLeader": 0.00535
+        },
+        "5106283": {
+          "leaderShare": 0.001762,
+          "coLeader": 0.00515
+        },
+        "4781746": {
+          "leaderShare": 0.001602,
+          "coLeader": 0.0049
+        },
+        "4065733": {
+          "leaderShare": 0.001562,
+          "coLeader": 0.00535
+        },
+        "6578": {
+          "leaderShare": 0.001346,
+          "coLeader": 0.00445
+        },
+        "4431941": {
+          "leaderShare": 0.001246,
+          "coLeader": 0.00445
+        },
+        "4066354": {
+          "leaderShare": 0.001235,
+          "coLeader": 0.00415
+        },
+        "3195": {
+          "leaderShare": 0.001227,
+          "coLeader": 0.00385
+        },
+        "4593841": {
+          "leaderShare": 0.001122,
+          "coLeader": 0.0045
+        },
+        "5107968": {
+          "leaderShare": 0.001111,
+          "coLeader": 0.00465
+        },
+        "4433188": {
+          "leaderShare": 0.001054,
+          "coLeader": 0.00355
+        },
+        "2490149": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2991070": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4397020": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431785": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4712863": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4873201": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5041935": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5101845": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105462": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105550": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105571": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6440": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        }
+      }
+    },
+    "STL": {
+      "label": "抢断",
+      "first": {
+        "id": "4869342",
+        "name": "戴森·丹尼尔斯",
+        "nameOriginal": "Dyson Daniels",
+        "team": "ATL",
+        "teamName": "老鹰",
+        "gameId": "401937079",
+        "position": "G",
+        "status": "unknown",
+        "recommendationEligible": true,
+        "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+        "confirmation": null,
+        "injuryEvidence": "未列伤病不代表确认出场",
+        "playProbability": 0.95,
+        "minutes": 30.714285714285715,
+        "minuteSource": "历史轮换模型估计，未确认首发",
+        "samples": 10,
+        "currentSamples": 10,
+        "confidence": "模型估计，未校准",
+        "reasons": [
+          "历史样本10场，本季10场；近5场向赛季/位置均值收缩",
+          "对手与节奏修正0.95倍；预计出场概率为启发式假设",
+          "非背靠背/样本未检测到背靠背"
+        ],
+        "expected": 1.91,
+        "p10": 0.0,
+        "p90": 4.0,
+        "leaderShare": 0.152242,
+        "coLeaderProbability": 0.22985,
+        "top3Probability": 0.455,
+        "expectedMinutes": 30.0,
+        "distribution": {
+          "0": 0.19055,
+          "1": 0.25835,
+          "2": 0.2437,
+          "3": 0.1628,
+          "4": 0.08535,
+          "5": 0.036,
+          "6": 0.015,
+          "7": 0.00535,
+          "8": 0.00175,
+          "9": 0.00075,
+          "10": 0.00035,
+          "12": 5e-05
+        }
+      },
+      "candidates": [
+        {
+          "id": "4869342",
+          "name": "戴森·丹尼尔斯",
+          "nameOriginal": "Dyson Daniels",
+          "team": "ATL",
+          "teamName": "老鹰",
+          "gameId": "401937079",
+          "position": "G",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 30.714285714285715,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 10,
+          "currentSamples": 10,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本10场，本季10场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.95倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 1.91,
+          "p10": 0.0,
+          "p90": 4.0,
+          "leaderShare": 0.152242,
+          "coLeaderProbability": 0.22985,
+          "top3Probability": 0.455,
+          "expectedMinutes": 30.0,
+          "distribution": {
+            "0": 0.19055,
+            "1": 0.25835,
+            "2": 0.2437,
+            "3": 0.1628,
+            "4": 0.08535,
+            "5": 0.036,
+            "6": 0.015,
+            "7": 0.00535,
+            "8": 0.00175,
+            "9": 0.00075,
+            "10": 0.00035,
+            "12": 5e-05
+          }
+        },
+        {
+          "id": "4594326",
+          "name": "克里斯·默里",
+          "nameOriginal": "Kris Murray",
+          "team": "MEM",
+          "teamName": "灰熊",
+          "gameId": "401937080",
+          "position": "F",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 27.0,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 13,
+          "currentSamples": 13,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本13场，本季13场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.97倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 1.57,
+          "p10": 0.0,
+          "p90": 3.0,
+          "leaderShare": 0.097766,
+          "coLeaderProbability": 0.15565,
+          "top3Probability": 0.3564,
+          "expectedMinutes": 27.4,
+          "distribution": {
+            "0": 0.24665,
+            "1": 0.30085,
+            "2": 0.22855,
+            "3": 0.13205,
+            "4": 0.05925,
+            "5": 0.0219,
+            "6": 0.00765,
+            "7": 0.0022,
+            "8": 0.00065,
+            "9": 0.0002,
+            "11": 5e-05
+          }
+        },
+        {
+          "id": "4395630",
+          "name": "德文·瓦塞尔",
+          "nameOriginal": "Devin Vassell",
+          "team": "SAS",
+          "teamName": "马刺",
+          "gameId": "401937080",
+          "position": "G",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 28.285714285714285,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 12,
+          "currentSamples": 12,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本12场，本季12场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.96倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 1.11,
+          "p10": 0.0,
+          "p90": 3.0,
+          "leaderShare": 0.065552,
+          "coLeaderProbability": 0.1012,
+          "top3Probability": 0.22395,
+          "expectedMinutes": 22.9,
+          "distribution": {
+            "0": 0.43215,
+            "1": 0.27665,
+            "2": 0.1505,
+            "3": 0.0757,
+            "4": 0.03645,
+            "5": 0.01605,
+            "6": 0.00735,
+            "7": 0.0031,
+            "8": 0.00115,
+            "9": 0.00035,
+            "10": 0.0004,
+            "11": 5e-05,
+            "13": 5e-05,
+            "14": 5e-05
+          }
+        }
+      ],
+      "probabilities": {
+        "4869342": {
+          "leaderShare": 0.152242,
+          "coLeader": 0.22985
+        },
+        "4594326": {
+          "leaderShare": 0.097766,
+          "coLeader": 0.15565
+        },
+        "4395630": {
+          "leaderShare": 0.065552,
+          "coLeader": 0.1012
+        },
+        "5104157": {
+          "leaderShare": 0.048462,
+          "coLeader": 0.08795
+        },
+        "4065648": {
+          "leaderShare": 0.037034,
+          "coLeader": 0.0621
+        },
+        "4251": {
+          "leaderShare": 0.036943,
+          "coLeader": 0.06805
+        },
+        "4683934": {
+          "leaderShare": 0.034951,
+          "coLeader": 0.0574
+        },
+        "4397183": {
+          "leaderShare": 0.029479,
+          "coLeader": 0.0522
+        },
+        "3078576": {
+          "leaderShare": 0.029281,
+          "coLeader": 0.0537
+        },
+        "4431680": {
+          "leaderShare": 0.022902,
+          "coLeader": 0.04445
+        },
+        "4433083": {
+          "leaderShare": 0.022897,
+          "coLeader": 0.0401
+        },
+        "4845367": {
+          "leaderShare": 0.022778,
+          "coLeader": 0.04515
+        },
+        "4065733": {
+          "leaderShare": 0.021253,
+          "coLeader": 0.0368
+        },
+        "3195": {
+          "leaderShare": 0.020878,
+          "coLeader": 0.03935
+        },
+        "4065804": {
+          "leaderShare": 0.019659,
+          "coLeader": 0.0367
+        },
+        "4278039": {
+          "leaderShare": 0.01923,
+          "coLeader": 0.03875
+        },
+        "5149077": {
+          "leaderShare": 0.018529,
+          "coLeader": 0.03565
+        },
+        "4684806": {
+          "leaderShare": 0.017158,
+          "coLeader": 0.03445
+        },
+        "4592479": {
+          "leaderShare": 0.015754,
+          "coLeader": 0.03125
+        },
+        "4593841": {
+          "leaderShare": 0.015651,
+          "coLeader": 0.0312
+        },
+        "4781746": {
+          "leaderShare": 0.014805,
+          "coLeader": 0.03035
+        },
+        "4431941": {
+          "leaderShare": 0.013819,
+          "coLeader": 0.02695
+        },
+        "2578185": {
+          "leaderShare": 0.013404,
+          "coLeader": 0.02595
+        },
+        "4701230": {
+          "leaderShare": 0.013257,
+          "coLeader": 0.02635
+        },
+        "4683689": {
+          "leaderShare": 0.012666,
+          "coLeader": 0.0263
+        },
+        "5175647": {
+          "leaderShare": 0.01234,
+          "coLeader": 0.02525
+        },
+        "4903027": {
+          "leaderShare": 0.011855,
+          "coLeader": 0.0238
+        },
+        "5106262": {
+          "leaderShare": 0.011688,
+          "coLeader": 0.02395
+        },
+        "3134916": {
+          "leaderShare": 0.010289,
+          "coLeader": 0.0217
+        },
+        "5037871": {
+          "leaderShare": 0.010008,
+          "coLeader": 0.0223
+        },
+        "5112087": {
+          "leaderShare": 0.009593,
+          "coLeader": 0.02015
+        },
+        "3146557": {
+          "leaderShare": 0.008978,
+          "coLeader": 0.01875
+        },
+        "5061568": {
+          "leaderShare": 0.008276,
+          "coLeader": 0.01785
+        },
+        "4066354": {
+          "leaderShare": 0.007625,
+          "coLeader": 0.01745
+        },
+        "4066259": {
+          "leaderShare": 0.007558,
+          "coLeader": 0.0165
+        },
+        "4397424": {
+          "leaderShare": 0.00719,
+          "coLeader": 0.0157
+        },
+        "4395723": {
+          "leaderShare": 0.00707,
+          "coLeader": 0.01535
+        },
+        "4593016": {
+          "leaderShare": 0.006984,
+          "coLeader": 0.01405
+        },
+        "4351852": {
+          "leaderShare": 0.006727,
+          "coLeader": 0.0143
+        },
+        "4600663": {
+          "leaderShare": 0.006175,
+          "coLeader": 0.01345
+        },
+        "5142621": {
+          "leaderShare": 0.005353,
+          "coLeader": 0.01235
+        },
+        "4596528": {
+          "leaderShare": 0.005132,
+          "coLeader": 0.0114
+        },
+        "4280151": {
+          "leaderShare": 0.004665,
+          "coLeader": 0.00995
+        },
+        "5107968": {
+          "leaderShare": 0.004576,
+          "coLeader": 0.0104
+        },
+        "4397251": {
+          "leaderShare": 0.004077,
+          "coLeader": 0.0097
+        },
+        "5105337": {
+          "leaderShare": 0.003811,
+          "coLeader": 0.0086
+        },
+        "4595400": {
+          "leaderShare": 0.003533,
+          "coLeader": 0.00825
+        },
+        "5105809": {
+          "leaderShare": 0.00319,
+          "coLeader": 0.00735
+        },
+        "4433188": {
+          "leaderShare": 0.002263,
+          "coLeader": 0.0056
+        },
+        "4432810": {
+          "leaderShare": 0.002243,
+          "coLeader": 0.00585
+        },
+        "5231919": {
+          "leaderShare": 0.002035,
+          "coLeader": 0.0048
+        },
+        "3064560": {
+          "leaderShare": 0.001876,
+          "coLeader": 0.0048
+        },
+        "4684443": {
+          "leaderShare": 0.00157,
+          "coLeader": 0.00395
+        },
+        "4713010": {
+          "leaderShare": 0.001385,
+          "coLeader": 0.00395
+        },
+        "4431714": {
+          "leaderShare": 0.001371,
+          "coLeader": 0.00345
+        },
+        "4277951": {
+          "leaderShare": 0.001348,
+          "coLeader": 0.0039
+        },
+        "4702745": {
+          "leaderShare": 0.001307,
+          "coLeader": 0.0031
+        },
+        "5106283": {
+          "leaderShare": 0.001194,
+          "coLeader": 0.0028
+        },
+        "6578": {
+          "leaderShare": 0.000365,
+          "coLeader": 0.0013
+        },
+        "2490149": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2991070": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4397020": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431785": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4712863": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4873201": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5041935": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5101845": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105462": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105550": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105571": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6440": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        }
+      }
+    }
+  },
+  "warnings": [
+    "V1为分层收缩与启发式参数模型，概率尚未经过前瞻校准；不保证准确率",
+    "分钟/轮换由历史估计，未接入可靠自动首发确认源；阵容变动按每次抓取重算",
+    "球员比赛内和对阵节奏存在共享随机因素；尚非完整攻防回合模拟",
+    "官方伤病报告暂不可用，当前为备用媒体伤病信息；未列出视为未知",
+    "NBA官方进阶接口不可用，球队及对手指标降级为基础技术统计估算",
+    "媒体伤病快照可能含缓存条目，出场概率为状态映射假设，非官方概率"
+  ],
+  "officialInjuries": {
+    "state": "unavailable",
+    "url": "https://official.nba.com/nba-injury-report-2026-27-season/",
+    "checkedAt": "2026-12-08T07:30:40.100635Z",
+    "players": {},
+    "note": "403 Client Error: Forbidden for url: https://official.nba.com/nba-injury-report-2026-27-season/"
+  },
+  "advancedStats": {
+    "state": "unavailable",
+    "url": "https://stats.nba.com/stats/leaguedashteamstats",
+    "checkedAt": "2026-12-08T07:30:40.100635Z",
+    "teams": {},
+    "note": "HTTPSConnectionPool(host='stats.nba.com', port=443): Read timed out. (read timeout=10)"
+  },
+  "inputHash": "fbc43d0f79b178ab16de1ed39b385c918439f92b6b8b875088a3a3c176e6d6a1",
+  "coverage": [
+    {
+      "team": "BOS",
+      "rosterPlayers": 17,
+      "noHistory": 2
+    },
+    {
+      "team": "ATL",
+      "rosterPlayers": 18,
+      "noHistory": 5
+    },
+    {
+      "team": "SAS",
+      "rosterPlayers": 17,
+      "noHistory": 2
+    },
+    {
+      "team": "MEM",
+      "rosterPlayers": 19,
+      "noHistory": 2
+    }
+  ],
+  "teamMetrics": {
+    "BOS": {
+      "paceEstimate": 99.72,
+      "offensiveRatingEstimate": 108.93,
+      "defensiveRatingEstimate": 103.57,
+      "sampleGames": 12,
+      "kind": "由基础技术统计估算，非官方进阶指标"
+    },
+    "ATL": {
+      "paceEstimate": 99.72,
+      "offensiveRatingEstimate": 109.53,
+      "defensiveRatingEstimate": 104.57,
+      "sampleGames": 10,
+      "kind": "由基础技术统计估算，非官方进阶指标"
+    },
+    "SAS": {
+      "paceEstimate": 99.22,
+      "offensiveRatingEstimate": 115.9,
+      "defensiveRatingEstimate": 106.44,
+      "sampleGames": 12,
+      "kind": "由基础技术统计估算，非官方进阶指标"
+    },
+    "MEM": {
+      "paceEstimate": 99.22,
+      "offensiveRatingEstimate": 114.07,
+      "defensiveRatingEstimate": 107.55,
+      "sampleGames": 12,
+      "kind": "由基础技术统计估算，非官方进阶指标"
+    }
+  },
+  "historyGames": 186,
+  "historyCoverage": {
+    "start": "2026-11-11T00:30Z",
+    "end": "2026-12-08T01:00Z",
+    "note": "当前滚动历史 + 开季上赛季4月先验，不等于完整生涯或完整赛季"
+  },
+  "diagnostics": [
+    {
+      "resource": "NBA official injury",
+      "error": "403 Client Error: Forbidden for url: https://official.nba.com/nba-injury-report-2026-27-season/"
+    },
+    {
+      "resource": "NBA official advanced",
+      "error": "HTTPSConnectionPool(host='stats.nba.com', port=443): Read timed out. (read timeout=10)"
+    }
+  ],
+  "probabilityNote": "概率为未校准模型在当前假设下的模拟频率；20000次的最坏蒙特卡洛标准误约0.35个百分点，不包含模型和输入误差。",
+  "evaluation": {
+    "evaluatedDays": 40,
+    "categories": {
+      "PTS": {
+        "days": 40,
+        "top1HitRate": 0.15,
+        "top3HitRate": 0.325,
+        "brier": 0.005100312220191097,
+        "calibrationBins": [
+          {
+            "from": 0.0,
+            "count": 10021,
+            "meanProbability": 0.0033868775571300265,
+            "observedFrequency": 0.0034926654026544257
+          },
+          {
+            "from": 0.1,
+            "count": 53,
+            "meanProbability": 0.13342075471698114,
+            "observedFrequency": 0.1509433962264151
+          },
+          {
+            "from": 0.2,
+            "count": 8,
+            "meanProbability": 0.23914375,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.3,
+            "count": 2,
+            "meanProbability": 0.326725,
+            "observedFrequency": 0.5
+          },
+          {
+            "from": 0.4,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.5,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.6,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.7,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.8,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.9,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          }
+        ]
+      },
+      "REB": {
+        "days": 40,
+        "top1HitRate": 0.175,
+        "top3HitRate": 0.35,
+        "brier": 0.00632570911024948,
+        "calibrationBins": [
+          {
+            "from": 0.0,
+            "count": 9995,
+            "meanProbability": 0.003426383191595798,
+            "observedFrequency": 0.0038019009504752376
+          },
+          {
+            "from": 0.1,
+            "count": 72,
+            "meanProbability": 0.13337777777777776,
+            "observedFrequency": 0.09722222222222222
+          },
+          {
+            "from": 0.2,
+            "count": 13,
+            "meanProbability": 0.23553076923076924,
+            "observedFrequency": 0.23076923076923078
+          },
+          {
+            "from": 0.3,
+            "count": 3,
+            "meanProbability": 0.35638333333333333,
+            "observedFrequency": 0.6666666666666666
+          },
+          {
+            "from": 0.4,
+            "count": 1,
+            "meanProbability": 0.42595,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.5,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.6,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.7,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.8,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.9,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          }
+        ]
+      },
+      "AST": {
+        "days": 40,
+        "top1HitRate": 0.075,
+        "top3HitRate": 0.25,
+        "brier": 0.006379080016516966,
+        "calibrationBins": [
+          {
+            "from": 0.0,
+            "count": 9993,
+            "meanProbability": 0.0038468728109676774,
+            "observedFrequency": 0.004303012108475933
+          },
+          {
+            "from": 0.1,
+            "count": 82,
+            "meanProbability": 0.13186158536585368,
+            "observedFrequency": 0.14634146341463414
+          },
+          {
+            "from": 0.2,
+            "count": 8,
+            "meanProbability": 0.246425,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.3,
+            "count": 1,
+            "meanProbability": 0.3002,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.4,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.5,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.6,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.7,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.8,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.9,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          }
+        ]
+      },
+      "BLK": {
+        "days": 40,
+        "top1HitRate": 0.3,
+        "top3HitRate": 0.325,
+        "brier": 0.0077121901461849164,
+        "calibrationBins": [
+          {
+            "from": 0.0,
+            "count": 10016,
+            "meanProbability": 0.006178958666134185,
+            "observedFrequency": 0.005291533546325879
+          },
+          {
+            "from": 0.1,
+            "count": 48,
+            "meanProbability": 0.13757395833333333,
+            "observedFrequency": 0.08333333333333333
+          },
+          {
+            "from": 0.2,
+            "count": 11,
+            "meanProbability": 0.2578136363636363,
+            "observedFrequency": 0.5454545454545454
+          },
+          {
+            "from": 0.3,
+            "count": 8,
+            "meanProbability": 0.35069375,
+            "observedFrequency": 0.25
+          },
+          {
+            "from": 0.4,
+            "count": 1,
+            "meanProbability": 0.44615,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.5,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.6,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.7,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.8,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.9,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          }
+        ]
+      },
+      "STL": {
+        "days": 40,
+        "top1HitRate": 0.025,
+        "top3HitRate": 0.275,
+        "brier": 0.011262842402460265,
+        "calibrationBins": [
+          {
+            "from": 0.0,
+            "count": 10055,
+            "meanProbability": 0.006973823968175036,
+            "observedFrequency": 0.009845847836897067
+          },
+          {
+            "from": 0.1,
+            "count": 29,
+            "meanProbability": 0.13364310344827587,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.2,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.3,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.4,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.5,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.6,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.7,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.8,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.9,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          }
+        ]
+      }
+    },
+    "note": "Top3命中率=推荐前三人至少一人并列或独占日榜第一；非球员实际排名前三。概率校准为并列第一事件可靠性分箱，未做事后拟合校准。"
+  },
+  "id": "75f67ee2f7450a16"
+}
