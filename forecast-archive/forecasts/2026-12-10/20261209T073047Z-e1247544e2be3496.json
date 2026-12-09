@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "model": "healthy-expected-top3-v1.2",
+  "generatedAt": "2026-12-09T07:30:47.877109Z",
+  "date": "2026-12-10",
+  "simulations": 20000,
+  "seed": 20261027,
+  "state": "no_games",
+  "games": [],
+  "categories": {},
+  "warnings": [],
+  "diagnostics": [],
+  "probabilityNote": "概率为未校准模型在当前假设下的模拟频率；20000次的最坏蒙特卡洛标准误约0.35个百分点，不包含模型和输入误差。",
+  "evaluation": {
+    "evaluatedDays": 41,
+    "categories": {
+      "PTS": {
+        "days": 41,
+        "top1HitRate": 0.17073170731707318,
+        "top3HitRate": 0.34146341463414637,
+        "brier": 0.005160687955287776,
+        "calibrationBins": [
+          {
+            "from": 0.0,
+            "count": 10090,
+            "meanProbability": 0.003429886025768087,
+            "observedFrequency": 0.003468780971258672
+          },
+          {
+            "from": 0.1,
+            "count": 54,
+            "meanProbability": 0.13348703703703707,
+            "observedFrequency": 0.14814814814814814
+          },
+          {
+            "from": 0.2,
+            "count": 8,
+            "meanProbability": 0.23914375,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.3,
+            "count": 3,
+            "meanProbability": 0.31888333333333335,
+            "observedFrequency": 0.6666666666666666
+          },
+          {
+            "from": 0.4,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.5,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.6,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.7,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.8,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.9,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          }
+        ]
+      },
+      "REB": {
+        "days": 41,
+        "top1HitRate": 0.17073170731707318,
+        "top3HitRate": 0.34146341463414637,
+        "brier": 0.0065383841104804255,
+        "calibrationBins": [
+          {
+            "from": 0.0,
+            "count": 10063,
+            "meanProbability": 0.003472721852330319,
+            "observedFrequency": 0.0038755838219218922
+          },
+          {
+            "from": 0.1,
+            "count": 75,
+            "meanProbability": 0.13501799999999997,
+            "observedFrequency": 0.09333333333333334
+          },
+          {
+            "from": 0.2,
+            "count": 13,
+            "meanProbability": 0.23553076923076924,
+            "observedFrequency": 0.23076923076923078
+          },
+          {
+            "from": 0.3,
+            "count": 3,
+            "meanProbability": 0.35638333333333333,
+            "observedFrequency": 0.6666666666666666
+          },
+          {
+            "from": 0.4,
+            "count": 1,
+            "meanProbability": 0.42595,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.5,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.6,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.7,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.8,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.9,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          }
+        ]
+      },
+      "AST": {
+        "days": 41,
+        "top1HitRate": 0.07317073170731707,
+        "top3HitRate": 0.24390243902439024,
+        "brier": 0.006610144355688145,
+        "calibrationBins": [
+          {
+            "from": 0.0,
+            "count": 10059,
+            "meanProbability": 0.0038862212943632573,
+            "observedFrequency": 0.0043741922656327665
+          },
+          {
+            "from": 0.1,
+            "count": 87,
+            "meanProbability": 0.1318793103448276,
+            "observedFrequency": 0.13793103448275862
+          },
+          {
+            "from": 0.2,
+            "count": 8,
+            "meanProbability": 0.246425,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.3,
+            "count": 1,
+            "meanProbability": 0.3002,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.4,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.5,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.6,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.7,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.8,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.9,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          }
+        ]
+      },
+      "BLK": {
+        "days": 41,
+        "top1HitRate": 0.3170731707317073,
+        "top3HitRate": 0.34146341463414637,
+        "brier": 0.00799362836402101,
+        "calibrationBins": [
+          {
+            "from": 0.0,
+            "count": 10084,
+            "meanProbability": 0.006267453391511306,
+            "observedFrequency": 0.0053550178500595
+          },
+          {
+            "from": 0.1,
+            "count": 50,
+            "meanProbability": 0.136269,
+            "observedFrequency": 0.08
+          },
+          {
+            "from": 0.2,
+            "count": 11,
+            "meanProbability": 0.2578136363636363,
+            "observedFrequency": 0.5454545454545454
+          },
+          {
+            "from": 0.3,
+            "count": 9,
+            "meanProbability": 0.35379444444444447,
+            "observedFrequency": 0.3333333333333333
+          },
+          {
+            "from": 0.4,
+            "count": 1,
+            "meanProbability": 0.44615,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.5,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.6,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.7,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.8,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.9,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          }
+        ]
+      },
+      "STL": {
+        "days": 41,
+        "top1HitRate": 0.024390243902439025,
+        "top3HitRate": 0.2926829268292683,
+        "brier": 0.01160643012125976,
+        "calibrationBins": [
+          {
+            "from": 0.0,
+            "count": 10123,
+            "meanProbability": 0.007058678257433567,
+            "observedFrequency": 0.009878494517435542
+          },
+          {
+            "from": 0.1,
+            "count": 31,
+            "meanProbability": 0.1333064516129032,
+            "observedFrequency": 0.03225806451612903
+          },
+          {
+            "from": 0.2,
+            "count": 1,
+            "meanProbability": 0.22985,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.3,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.4,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.5,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.6,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.7,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.8,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.9,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          }
+        ]
+      }
+    },
+    "note": "Top3命中率=推荐前三人至少一人并列或独占日榜第一；非球员实际排名前三。概率校准为并列第一事件可靠性分箱，未做事后拟合校准。"
+  },
+  "id": "e1247544e2be3496"
+}
