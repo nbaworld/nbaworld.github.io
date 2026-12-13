@@ -1,0 +1,6147 @@
+{
+  "schemaVersion": 1,
+  "model": "healthy-expected-top3-v1.2",
+  "generatedAt": "2026-12-13T07:30:42.347828Z",
+  "date": "2026-12-14",
+  "simulations": 20000,
+  "seed": 20261027,
+  "state": "ready",
+  "games": [
+    {
+      "id": "401910098",
+      "start": "2026-12-13T20:00:00Z",
+      "home": {
+        "code": "BKN",
+        "name": "篮网"
+      },
+      "away": {
+        "code": "BOS",
+        "name": "凯尔特人"
+      },
+      "status": "Scheduled",
+      "venue": "Barclays Center",
+      "source": "ESPN"
+    },
+    {
+      "id": "401910099",
+      "start": "2026-12-13T20:30:00Z",
+      "home": {
+        "code": "OKC",
+        "name": "雷霆"
+      },
+      "away": {
+        "code": "TOR",
+        "name": "猛龙"
+      },
+      "status": "Scheduled",
+      "venue": "Paycom Center",
+      "source": "ESPN"
+    },
+    {
+      "id": "401910100",
+      "start": "2026-12-13T22:00:00Z",
+      "home": {
+        "code": "IND",
+        "name": "步行者"
+      },
+      "away": {
+        "code": "DET",
+        "name": "活塞"
+      },
+      "status": "Scheduled",
+      "venue": "Gainbridge Fieldhouse",
+      "source": "ESPN"
+    },
+    {
+      "id": "401910101",
+      "start": "2026-12-13T23:00:00Z",
+      "home": {
+        "code": "CHI",
+        "name": "公牛"
+      },
+      "away": {
+        "code": "HOU",
+        "name": "火箭"
+      },
+      "status": "Scheduled",
+      "venue": "United Center",
+      "source": "ESPN"
+    },
+    {
+      "id": "401910102",
+      "start": "2026-12-14T00:00:00Z",
+      "home": {
+        "code": "SAS",
+        "name": "马刺"
+      },
+      "away": {
+        "code": "LAC",
+        "name": "快船"
+      },
+      "status": "Scheduled",
+      "venue": "Frost Bank Center",
+      "source": "ESPN"
+    },
+    {
+      "id": "401910103",
+      "start": "2026-12-14T02:00:00Z",
+      "home": {
+        "code": "SAC",
+        "name": "国王"
+      },
+      "away": {
+        "code": "NOP",
+        "name": "鹈鹕"
+      },
+      "status": "Scheduled",
+      "venue": "Golden 1 Center",
+      "source": "ESPN"
+    }
+  ],
+  "categories": {
+    "PTS": {
+      "label": "得分",
+      "first": {
+        "id": "4433134",
+        "name": "斯科蒂·巴恩斯",
+        "nameOriginal": "Scottie Barnes",
+        "team": "TOR",
+        "teamName": "猛龙",
+        "gameId": "401910099",
+        "position": "F",
+        "status": "unknown",
+        "recommendationEligible": true,
+        "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+        "confirmation": null,
+        "injuryEvidence": "未列伤病不代表确认出场",
+        "playProbability": 0.95,
+        "minutes": 32.714285714285715,
+        "minuteSource": "历史轮换模型估计，未确认首发",
+        "samples": 9,
+        "currentSamples": 9,
+        "confidence": "模型估计，未校准",
+        "reasons": [
+          "历史样本9场，本季9场；近5场向赛季/位置均值收缩",
+          "对手与节奏修正1.00倍；预计出场概率为启发式假设",
+          "非背靠背/样本未检测到背靠背"
+        ],
+        "expected": 21.49,
+        "p10": 10.0,
+        "p90": 34.0,
+        "leaderShare": 0.107502,
+        "coLeaderProbability": 0.11515,
+        "top3Probability": 0.28845,
+        "expectedMinutes": 25.8,
+        "distribution": {
+          "0": 0.0494,
+          "1": 5e-05,
+          "2": 0.0001,
+          "3": 0.00055,
+          "4": 0.00125,
+          "5": 0.00215,
+          "6": 0.00325,
+          "7": 0.00565,
+          "8": 0.00945,
+          "9": 0.0141,
+          "10": 0.01735,
+          "11": 0.02015,
+          "12": 0.02425,
+          "13": 0.02955,
+          "14": 0.0371,
+          "15": 0.0372,
+          "16": 0.04165,
+          "17": 0.0441,
+          "18": 0.0474,
+          "19": 0.0445,
+          "20": 0.0452,
+          "21": 0.0447,
+          "22": 0.04525,
+          "23": 0.04245,
+          "24": 0.04195,
+          "25": 0.0405,
+          "26": 0.03445,
+          "27": 0.0328,
+          "28": 0.02895,
+          "29": 0.0281,
+          "30": 0.0243,
+          "31": 0.02055,
+          "32": 0.0208,
+          "33": 0.01775,
+          "34": 0.01515,
+          "35": 0.01195,
+          "36": 0.00995,
+          "37": 0.0095,
+          "38": 0.0077,
+          "39": 0.00705,
+          "40": 0.00635,
+          "41": 0.00605,
+          "42": 0.00465,
+          "43": 0.00435,
+          "44": 0.0031,
+          "45": 0.00305,
+          "46": 0.0022,
+          "47": 0.0021,
+          "48": 0.00155,
+          "49": 0.0015,
+          "50": 0.00085,
+          "51": 0.00105,
+          "52": 0.0007,
+          "53": 0.00085,
+          "54": 0.0006,
+          "55": 0.0009,
+          "56": 0.0004,
+          "57": 0.0003,
+          "58": 0.0002,
+          "59": 0.00015,
+          "60": 0.0001,
+          "61": 5e-05,
+          "62": 5e-05,
+          "63": 0.0002,
+          "64": 0.0001,
+          "65": 0.0002,
+          "68": 5e-05,
+          "71": 5e-05,
+          "77": 5e-05
+        }
+      },
+      "candidates": [
+        {
+          "id": "4433134",
+          "name": "斯科蒂·巴恩斯",
+          "nameOriginal": "Scottie Barnes",
+          "team": "TOR",
+          "teamName": "猛龙",
+          "gameId": "401910099",
+          "position": "F",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 32.714285714285715,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 9,
+          "currentSamples": 9,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本9场，本季9场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正1.00倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 21.49,
+          "p10": 10.0,
+          "p90": 34.0,
+          "leaderShare": 0.107502,
+          "coLeaderProbability": 0.11515,
+          "top3Probability": 0.28845,
+          "expectedMinutes": 25.8,
+          "distribution": {
+            "0": 0.0494,
+            "1": 5e-05,
+            "2": 0.0001,
+            "3": 0.00055,
+            "4": 0.00125,
+            "5": 0.00215,
+            "6": 0.00325,
+            "7": 0.00565,
+            "8": 0.00945,
+            "9": 0.0141,
+            "10": 0.01735,
+            "11": 0.02015,
+            "12": 0.02425,
+            "13": 0.02955,
+            "14": 0.0371,
+            "15": 0.0372,
+            "16": 0.04165,
+            "17": 0.0441,
+            "18": 0.0474,
+            "19": 0.0445,
+            "20": 0.0452,
+            "21": 0.0447,
+            "22": 0.04525,
+            "23": 0.04245,
+            "24": 0.04195,
+            "25": 0.0405,
+            "26": 0.03445,
+            "27": 0.0328,
+            "28": 0.02895,
+            "29": 0.0281,
+            "30": 0.0243,
+            "31": 0.02055,
+            "32": 0.0208,
+            "33": 0.01775,
+            "34": 0.01515,
+            "35": 0.01195,
+            "36": 0.00995,
+            "37": 0.0095,
+            "38": 0.0077,
+            "39": 0.00705,
+            "40": 0.00635,
+            "41": 0.00605,
+            "42": 0.00465,
+            "43": 0.00435,
+            "44": 0.0031,
+            "45": 0.00305,
+            "46": 0.0022,
+            "47": 0.0021,
+            "48": 0.00155,
+            "49": 0.0015,
+            "50": 0.00085,
+            "51": 0.00105,
+            "52": 0.0007,
+            "53": 0.00085,
+            "54": 0.0006,
+            "55": 0.0009,
+            "56": 0.0004,
+            "57": 0.0003,
+            "58": 0.0002,
+            "59": 0.00015,
+            "60": 0.0001,
+            "61": 5e-05,
+            "62": 5e-05,
+            "63": 0.0002,
+            "64": 0.0001,
+            "65": 0.0002,
+            "68": 5e-05,
+            "71": 5e-05,
+            "77": 5e-05
+          }
+        },
+        {
+          "id": "4065648",
+          "name": "杰森·塔图姆",
+          "nameOriginal": "Jayson Tatum",
+          "team": "BOS",
+          "teamName": "凯尔特人",
+          "gameId": "401910098",
+          "position": "F",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 32.285714285714285,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 12,
+          "currentSamples": 12,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本12场，本季12场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正1.02倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 18.55,
+          "p10": 9.0,
+          "p90": 29.0,
+          "leaderShare": 0.050746,
+          "coLeaderProbability": 0.0558,
+          "top3Probability": 0.16835,
+          "expectedMinutes": 28.8,
+          "distribution": {
+            "0": 0.04965,
+            "1": 0.0004,
+            "2": 0.0002,
+            "3": 0.0006,
+            "4": 0.00165,
+            "5": 0.0046,
+            "6": 0.00755,
+            "7": 0.0111,
+            "8": 0.01745,
+            "9": 0.02155,
+            "10": 0.02665,
+            "11": 0.03535,
+            "12": 0.0385,
+            "13": 0.0475,
+            "14": 0.04785,
+            "15": 0.04955,
+            "16": 0.05035,
+            "17": 0.0526,
+            "18": 0.05175,
+            "19": 0.05155,
+            "20": 0.0474,
+            "21": 0.0448,
+            "22": 0.0438,
+            "23": 0.04145,
+            "24": 0.0373,
+            "25": 0.0307,
+            "26": 0.02895,
+            "27": 0.0257,
+            "28": 0.02185,
+            "29": 0.01685,
+            "30": 0.01515,
+            "31": 0.01395,
+            "32": 0.0116,
+            "33": 0.0087,
+            "34": 0.00765,
+            "35": 0.00715,
+            "36": 0.0055,
+            "37": 0.00425,
+            "38": 0.0045,
+            "39": 0.00325,
+            "40": 0.0027,
+            "41": 0.002,
+            "42": 0.0017,
+            "43": 0.0013,
+            "44": 0.00085,
+            "45": 0.0008,
+            "46": 0.00065,
+            "47": 0.00035,
+            "48": 0.0005,
+            "49": 0.0004,
+            "50": 0.00035,
+            "51": 0.00015,
+            "52": 0.0002,
+            "53": 0.00015,
+            "54": 0.0001,
+            "55": 0.00015,
+            "56": 0.00035,
+            "57": 5e-05,
+            "59": 0.0001,
+            "61": 5e-05,
+            "62": 5e-05,
+            "64": 5e-05,
+            "66": 0.0001
+          }
+        },
+        {
+          "id": "4278073",
+          "name": "谢伊·吉尔杰斯-亚历山大",
+          "nameOriginal": "Shai Gilgeous-Alexander",
+          "team": "OKC",
+          "teamName": "雷霆",
+          "gameId": "401910099",
+          "position": "G",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 31.142857142857142,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 10,
+          "currentSamples": 10,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本10场，本季10场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.98倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 20.12,
+          "p10": 12.0,
+          "p90": 29.0,
+          "leaderShare": 0.048204,
+          "coLeaderProbability": 0.05375,
+          "top3Probability": 0.20415,
+          "expectedMinutes": 26.3,
+          "distribution": {
+            "0": 0.04855,
+            "3": 5e-05,
+            "4": 0.0002,
+            "5": 0.0007,
+            "6": 0.001,
+            "7": 0.0032,
+            "8": 0.00405,
+            "9": 0.0088,
+            "10": 0.0115,
+            "11": 0.0187,
+            "12": 0.0238,
+            "13": 0.0323,
+            "14": 0.03655,
+            "15": 0.0424,
+            "16": 0.054,
+            "17": 0.05635,
+            "18": 0.057,
+            "19": 0.0619,
+            "20": 0.0592,
+            "21": 0.0573,
+            "22": 0.0564,
+            "23": 0.05095,
+            "24": 0.04705,
+            "25": 0.04185,
+            "26": 0.0386,
+            "27": 0.0343,
+            "28": 0.0287,
+            "29": 0.02635,
+            "30": 0.01935,
+            "31": 0.016,
+            "32": 0.01365,
+            "33": 0.01155,
+            "34": 0.00805,
+            "35": 0.0063,
+            "36": 0.0057,
+            "37": 0.0039,
+            "38": 0.0034,
+            "39": 0.00205,
+            "40": 0.002,
+            "41": 0.0016,
+            "42": 0.0012,
+            "43": 0.0009,
+            "44": 0.00085,
+            "45": 0.0007,
+            "46": 0.0003,
+            "47": 0.0002,
+            "48": 0.0001,
+            "49": 0.00015,
+            "50": 0.0001,
+            "52": 5e-05,
+            "53": 5e-05,
+            "54": 5e-05,
+            "56": 5e-05
+          }
+        }
+      ],
+      "probabilities": {
+        "5104157": {
+          "leaderShare": 0.151421,
+          "coLeader": 0.1602
+        },
+        "4433134": {
+          "leaderShare": 0.107502,
+          "coLeader": 0.11515
+        },
+        "5037871": {
+          "leaderShare": 0.052071,
+          "coLeader": 0.05425
+        },
+        "4065648": {
+          "leaderShare": 0.050746,
+          "coLeader": 0.0558
+        },
+        "4278073": {
+          "leaderShare": 0.048204,
+          "coLeader": 0.05375
+        },
+        "3908845": {
+          "leaderShare": 0.045472,
+          "coLeader": 0.04815
+        },
+        "4845367": {
+          "leaderShare": 0.037839,
+          "coLeader": 0.04195
+        },
+        "4592479": {
+          "leaderShare": 0.037275,
+          "coLeader": 0.0391
+        },
+        "5142620": {
+          "leaderShare": 0.036822,
+          "coLeader": 0.04105
+        },
+        "4065732": {
+          "leaderShare": 0.035221,
+          "coLeader": 0.03735
+        },
+        "3149673": {
+          "leaderShare": 0.030896,
+          "coLeader": 0.0339
+        },
+        "5107199": {
+          "leaderShare": 0.030248,
+          "coLeader": 0.03285
+        },
+        "3913176": {
+          "leaderShare": 0.025658,
+          "coLeader": 0.0277
+        },
+        "3202": {
+          "leaderShare": 0.020896,
+          "coLeader": 0.0231
+        },
+        "4871144": {
+          "leaderShare": 0.018738,
+          "coLeader": 0.0211
+        },
+        "5101761": {
+          "leaderShare": 0.017383,
+          "coLeader": 0.019
+        },
+        "3064514": {
+          "leaderShare": 0.014104,
+          "coLeader": 0.0164
+        },
+        "5107173": {
+          "leaderShare": 0.013392,
+          "coLeader": 0.0144
+        },
+        "4396907": {
+          "leaderShare": 0.013008,
+          "coLeader": 0.0145
+        },
+        "4395628": {
+          "leaderShare": 0.013,
+          "coLeader": 0.0152
+        },
+        "3448": {
+          "leaderShare": 0.012796,
+          "coLeader": 0.0135
+        },
+        "4397189": {
+          "leaderShare": 0.012542,
+          "coLeader": 0.0137
+        },
+        "4396993": {
+          "leaderShare": 0.01185,
+          "coLeader": 0.01265
+        },
+        "4711294": {
+          "leaderShare": 0.011368,
+          "coLeader": 0.0125
+        },
+        "5254165": {
+          "leaderShare": 0.010117,
+          "coLeader": 0.01085
+        },
+        "4576086": {
+          "leaderShare": 0.008658,
+          "coLeader": 0.00975
+        },
+        "4395702": {
+          "leaderShare": 0.007938,
+          "coLeader": 0.00915
+        },
+        "3936099": {
+          "leaderShare": 0.007287,
+          "coLeader": 0.00785
+        },
+        "3155942": {
+          "leaderShare": 0.005892,
+          "coLeader": 0.0066
+        },
+        "4397688": {
+          "leaderShare": 0.005842,
+          "coLeader": 0.0067
+        },
+        "4593841": {
+          "leaderShare": 0.005658,
+          "coLeader": 0.0062
+        },
+        "4431893": {
+          "leaderShare": 0.005433,
+          "coLeader": 0.0059
+        },
+        "4432241": {
+          "leaderShare": 0.005117,
+          "coLeader": 0.0057
+        },
+        "4683750": {
+          "leaderShare": 0.005117,
+          "coLeader": 0.0055
+        },
+        "4066354": {
+          "leaderShare": 0.004717,
+          "coLeader": 0.00525
+        },
+        "5149115": {
+          "leaderShare": 0.004452,
+          "coLeader": 0.00475
+        },
+        "5144091": {
+          "leaderShare": 0.004133,
+          "coLeader": 0.0045
+        },
+        "4432194": {
+          "leaderShare": 0.004,
+          "coLeader": 0.0045
+        },
+        "4683689": {
+          "leaderShare": 0.003892,
+          "coLeader": 0.0042
+        },
+        "3195": {
+          "leaderShare": 0.003558,
+          "coLeader": 0.0039
+        },
+        "4278104": {
+          "leaderShare": 0.003446,
+          "coLeader": 0.00415
+        },
+        "4431679": {
+          "leaderShare": 0.003187,
+          "coLeader": 0.0035
+        },
+        "4395630": {
+          "leaderShare": 0.003175,
+          "coLeader": 0.0038
+        },
+        "4065731": {
+          "leaderShare": 0.003104,
+          "coLeader": 0.0035
+        },
+        "5106058": {
+          "leaderShare": 0.002979,
+          "coLeader": 0.00335
+        },
+        "5061568": {
+          "leaderShare": 0.002542,
+          "coLeader": 0.0029
+        },
+        "4066262": {
+          "leaderShare": 0.002529,
+          "coLeader": 0.00275
+        },
+        "4397449": {
+          "leaderShare": 0.00235,
+          "coLeader": 0.00255
+        },
+        "4277956": {
+          "leaderShare": 0.002175,
+          "coLeader": 0.00255
+        },
+        "4684740": {
+          "leaderShare": 0.00205,
+          "coLeader": 0.0024
+        },
+        "4900671": {
+          "leaderShare": 0.001883,
+          "coLeader": 0.0023
+        },
+        "4869780": {
+          "leaderShare": 0.001858,
+          "coLeader": 0.00205
+        },
+        "5105800": {
+          "leaderShare": 0.001833,
+          "coLeader": 0.00205
+        },
+        "4683778": {
+          "leaderShare": 0.0017,
+          "coLeader": 0.00195
+        },
+        "4251": {
+          "leaderShare": 0.001617,
+          "coLeader": 0.00195
+        },
+        "4395724": {
+          "leaderShare": 0.001612,
+          "coLeader": 0.002
+        },
+        "4594327": {
+          "leaderShare": 0.001512,
+          "coLeader": 0.00175
+        },
+        "3133603": {
+          "leaderShare": 0.001421,
+          "coLeader": 0.0017
+        },
+        "2990984": {
+          "leaderShare": 0.001342,
+          "coLeader": 0.0016
+        },
+        "4432639": {
+          "leaderShare": 0.001217,
+          "coLeader": 0.00145
+        },
+        "4397882": {
+          "leaderShare": 0.0011,
+          "coLeader": 0.0012
+        },
+        "5241364": {
+          "leaderShare": 0.001042,
+          "coLeader": 0.00115
+        },
+        "4683771": {
+          "leaderShare": 0.001017,
+          "coLeader": 0.00115
+        },
+        "5258459": {
+          "leaderShare": 0.000942,
+          "coLeader": 0.00105
+        },
+        "5075626": {
+          "leaderShare": 0.000925,
+          "coLeader": 0.00095
+        },
+        "4871145": {
+          "leaderShare": 0.000875,
+          "coLeader": 0.001
+        },
+        "4396909": {
+          "leaderShare": 0.000767,
+          "coLeader": 0.0009
+        },
+        "2991350": {
+          "leaderShare": 0.000754,
+          "coLeader": 0.0011
+        },
+        "3078576": {
+          "leaderShare": 0.000642,
+          "coLeader": 0.0008
+        },
+        "4700852": {
+          "leaderShare": 0.000642,
+          "coLeader": 0.0007
+        },
+        "4433192": {
+          "leaderShare": 0.000631,
+          "coLeader": 0.0009
+        },
+        "5174983": {
+          "leaderShare": 0.000625,
+          "coLeader": 0.0007
+        },
+        "4848625": {
+          "leaderShare": 0.0006,
+          "coLeader": 0.0007
+        },
+        "5093267": {
+          "leaderShare": 0.000592,
+          "coLeader": 0.00065
+        },
+        "4684742": {
+          "leaderShare": 0.000525,
+          "coLeader": 0.00055
+        },
+        "5175647": {
+          "leaderShare": 0.000387,
+          "coLeader": 0.00045
+        },
+        "4592857": {
+          "leaderShare": 0.00035,
+          "coLeader": 0.00045
+        },
+        "4066648": {
+          "leaderShare": 0.000325,
+          "coLeader": 0.00035
+        },
+        "4395626": {
+          "leaderShare": 0.0003,
+          "coLeader": 0.00035
+        },
+        "5175643": {
+          "leaderShare": 0.0003,
+          "coLeader": 0.0003
+        },
+        "3134916": {
+          "leaderShare": 0.0003,
+          "coLeader": 0.0003
+        },
+        "4397136": {
+          "leaderShare": 0.000292,
+          "coLeader": 0.00035
+        },
+        "4397784": {
+          "leaderShare": 0.00025,
+          "coLeader": 0.00025
+        },
+        "3137259": {
+          "leaderShare": 0.000225,
+          "coLeader": 0.0003
+        },
+        "3157465": {
+          "leaderShare": 0.000192,
+          "coLeader": 0.0003
+        },
+        "4017837": {
+          "leaderShare": 0.000175,
+          "coLeader": 0.0002
+        },
+        "5159925": {
+          "leaderShare": 0.00015,
+          "coLeader": 0.00015
+        },
+        "4395625": {
+          "leaderShare": 0.000142,
+          "coLeader": 0.0002
+        },
+        "4684208": {
+          "leaderShare": 0.000125,
+          "coLeader": 0.00015
+        },
+        "3134908": {
+          "leaderShare": 0.0001,
+          "coLeader": 0.0001
+        },
+        "4711272": {
+          "leaderShare": 0.0001,
+          "coLeader": 0.0001
+        },
+        "4702656": {
+          "leaderShare": 0.0001,
+          "coLeader": 0.00015
+        },
+        "2991230": {
+          "leaderShare": 7.5e-05,
+          "coLeader": 0.0001
+        },
+        "5105837": {
+          "leaderShare": 7.5e-05,
+          "coLeader": 0.0001
+        },
+        "5105809": {
+          "leaderShare": 6.7e-05,
+          "coLeader": 0.0001
+        },
+        "4684272": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "3064440": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "4065778": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "2530530": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "3064560": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "2990992": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "4397424": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "5105337": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "4437244": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "4898010": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "4712896": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "5174655": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "4066372": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4278355": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3133626": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4395712": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4432170": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5242496": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4898371": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4432822": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4222252": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4278067": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4432737": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105854": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4702177": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4351852": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4277813": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5107968": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431675": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431687": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3442": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2580365": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2991139": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4066650": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4065804": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6578": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4398207": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4395650": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4432586": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4713010": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2991235": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4279318": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3037789": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2993874": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5106258": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4702384": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5142621": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4432827": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105626": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5061589": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4397251": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433174": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4702352": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5242502": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5106060": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4277951": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4703115": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3102529": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4432185": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4432823": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4712862": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105832": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683742": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4687718": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4398390": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433188": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3136777": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3907823": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5170947": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4917149": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431752": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4709131": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4702745": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5106283": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5107897": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105553": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683860": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5037878": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5107818": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5157066": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5037873": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105555": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4870564": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683935": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5044385": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4845363": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4411057": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4593049": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2595516": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2596112": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2990962": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3150844": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3907387": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4066259": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4278562": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4395723": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4396818": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431684": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4432166": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433076": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433255": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433621": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4592829": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4593803": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683634": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683692": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4702670": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4997538": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5061603": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5095151": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5101845": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5108024": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5279130": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6440": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6450": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6580": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        }
+      }
+    },
+    "REB": {
+      "label": "篮板",
+      "first": {
+        "id": "3155942",
+        "name": "多曼塔斯·萨博尼斯",
+        "nameOriginal": "Domantas Sabonis",
+        "team": "SAC",
+        "teamName": "国王",
+        "gameId": "401910103",
+        "position": "F",
+        "status": "unknown",
+        "recommendationEligible": true,
+        "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+        "confirmation": null,
+        "injuryEvidence": "未列伤病不代表确认出场",
+        "playProbability": 0.95,
+        "minutes": 25.571428571428573,
+        "minuteSource": "历史轮换模型估计，未确认首发",
+        "samples": 11,
+        "currentSamples": 11,
+        "confidence": "模型估计，未校准",
+        "reasons": [
+          "历史样本11场，本季11场；近5场向赛季/位置均值收缩",
+          "对手与节奏修正1.03倍；预计出场概率为启发式假设",
+          "非背靠背/样本未检测到背靠背"
+        ],
+        "expected": 9.16,
+        "p10": 4.0,
+        "p90": 15.0,
+        "leaderShare": 0.122637,
+        "coLeaderProbability": 0.14125,
+        "top3Probability": 0.31825,
+        "expectedMinutes": 22.8,
+        "distribution": {
+          "0": 0.04865,
+          "1": 0.0056,
+          "2": 0.0142,
+          "3": 0.02835,
+          "4": 0.0501,
+          "5": 0.06405,
+          "6": 0.07775,
+          "7": 0.09,
+          "8": 0.0938,
+          "9": 0.0906,
+          "10": 0.08155,
+          "11": 0.07235,
+          "12": 0.06495,
+          "13": 0.05,
+          "14": 0.04035,
+          "15": 0.03285,
+          "16": 0.02565,
+          "17": 0.01925,
+          "18": 0.0137,
+          "19": 0.0109,
+          "20": 0.00695,
+          "21": 0.0059,
+          "22": 0.0036,
+          "23": 0.00335,
+          "24": 0.00155,
+          "25": 0.00135,
+          "26": 0.00105,
+          "27": 0.0005,
+          "28": 0.00045,
+          "29": 0.00015,
+          "30": 0.00025,
+          "31": 0.0001,
+          "33": 5e-05,
+          "34": 5e-05,
+          "36": 5e-05
+        }
+      },
+      "candidates": [
+        {
+          "id": "3155942",
+          "name": "多曼塔斯·萨博尼斯",
+          "nameOriginal": "Domantas Sabonis",
+          "team": "SAC",
+          "teamName": "国王",
+          "gameId": "401910103",
+          "position": "F",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 25.571428571428573,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 11,
+          "currentSamples": 11,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本11场，本季11场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正1.03倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 9.16,
+          "p10": 4.0,
+          "p90": 15.0,
+          "leaderShare": 0.122637,
+          "coLeaderProbability": 0.14125,
+          "top3Probability": 0.31825,
+          "expectedMinutes": 22.8,
+          "distribution": {
+            "0": 0.04865,
+            "1": 0.0056,
+            "2": 0.0142,
+            "3": 0.02835,
+            "4": 0.0501,
+            "5": 0.06405,
+            "6": 0.07775,
+            "7": 0.09,
+            "8": 0.0938,
+            "9": 0.0906,
+            "10": 0.08155,
+            "11": 0.07235,
+            "12": 0.06495,
+            "13": 0.05,
+            "14": 0.04035,
+            "15": 0.03285,
+            "16": 0.02565,
+            "17": 0.01925,
+            "18": 0.0137,
+            "19": 0.0109,
+            "20": 0.00695,
+            "21": 0.0059,
+            "22": 0.0036,
+            "23": 0.00335,
+            "24": 0.00155,
+            "25": 0.00135,
+            "26": 0.00105,
+            "27": 0.0005,
+            "28": 0.00045,
+            "29": 0.00015,
+            "30": 0.00025,
+            "31": 0.0001,
+            "33": 5e-05,
+            "34": 5e-05,
+            "36": 5e-05
+          }
+        },
+        {
+          "id": "4017837",
+          "name": "伊维察·祖巴茨",
+          "nameOriginal": "Ivica Zubac",
+          "team": "IND",
+          "teamName": "步行者",
+          "gameId": "401910100",
+          "position": "C",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 25.571428571428573,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 11,
+          "currentSamples": 11,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本11场，本季11场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.94倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 9.04,
+          "p10": 3.0,
+          "p90": 15.0,
+          "leaderShare": 0.119857,
+          "coLeaderProbability": 0.139,
+          "top3Probability": 0.3109,
+          "expectedMinutes": 22.9,
+          "distribution": {
+            "0": 0.05305,
+            "1": 0.00535,
+            "2": 0.01585,
+            "3": 0.03035,
+            "4": 0.04945,
+            "5": 0.06385,
+            "6": 0.08155,
+            "7": 0.09095,
+            "8": 0.0904,
+            "9": 0.09145,
+            "10": 0.07905,
+            "11": 0.0704,
+            "12": 0.0637,
+            "13": 0.05025,
+            "14": 0.0415,
+            "15": 0.0326,
+            "16": 0.0246,
+            "17": 0.01755,
+            "18": 0.014,
+            "19": 0.0105,
+            "20": 0.00715,
+            "21": 0.00505,
+            "22": 0.0038,
+            "23": 0.0026,
+            "24": 0.0018,
+            "25": 0.0011,
+            "26": 0.00075,
+            "27": 0.00025,
+            "28": 0.0003,
+            "29": 0.0002,
+            "30": 0.0003,
+            "31": 0.0001,
+            "32": 0.0001,
+            "35": 0.0001
+          }
+        },
+        {
+          "id": "4222252",
+          "name": "以赛亚·哈尔滕施泰因",
+          "nameOriginal": "Isaiah Hartenstein",
+          "team": "OKC",
+          "teamName": "雷霆",
+          "gameId": "401910099",
+          "position": "C",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 27.142857142857142,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 11,
+          "currentSamples": 11,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本11场，本季11场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正0.98倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 8.58,
+          "p10": 4.0,
+          "p90": 14.0,
+          "leaderShare": 0.074666,
+          "coLeaderProbability": 0.08985,
+          "top3Probability": 0.24845,
+          "expectedMinutes": 23.0,
+          "distribution": {
+            "0": 0.0483,
+            "1": 0.0031,
+            "2": 0.01165,
+            "3": 0.02485,
+            "4": 0.0458,
+            "5": 0.0692,
+            "6": 0.0887,
+            "7": 0.10515,
+            "8": 0.10825,
+            "9": 0.1047,
+            "10": 0.09645,
+            "11": 0.07745,
+            "12": 0.06195,
+            "13": 0.04735,
+            "14": 0.03655,
+            "15": 0.02445,
+            "16": 0.01635,
+            "17": 0.012,
+            "18": 0.00635,
+            "19": 0.00445,
+            "20": 0.00235,
+            "21": 0.002,
+            "22": 0.0011,
+            "23": 0.00055,
+            "24": 0.0004,
+            "25": 0.0002,
+            "26": 0.00015,
+            "28": 0.0001,
+            "30": 0.0001
+          }
+        }
+      ],
+      "probabilities": {
+        "3155942": {
+          "leaderShare": 0.122637,
+          "coLeader": 0.14125
+        },
+        "4017837": {
+          "leaderShare": 0.119857,
+          "coLeader": 0.139
+        },
+        "5104157": {
+          "leaderShare": 0.094536,
+          "coLeader": 0.10865
+        },
+        "4222252": {
+          "leaderShare": 0.074666,
+          "coLeader": 0.08985
+        },
+        "4065648": {
+          "leaderShare": 0.053622,
+          "coLeader": 0.06345
+        },
+        "5174983": {
+          "leaderShare": 0.05041,
+          "coLeader": 0.0621
+        },
+        "4432194": {
+          "leaderShare": 0.04739,
+          "coLeader": 0.05785
+        },
+        "4684742": {
+          "leaderShare": 0.037887,
+          "coLeader": 0.0453
+        },
+        "4351852": {
+          "leaderShare": 0.033528,
+          "coLeader": 0.03985
+        },
+        "4871144": {
+          "leaderShare": 0.030915,
+          "coLeader": 0.0386
+        },
+        "3442": {
+          "leaderShare": 0.03014,
+          "coLeader": 0.03445
+        },
+        "5107173": {
+          "leaderShare": 0.021127,
+          "coLeader": 0.02515
+        },
+        "4845367": {
+          "leaderShare": 0.020539,
+          "coLeader": 0.02545
+        },
+        "4869780": {
+          "leaderShare": 0.016446,
+          "coLeader": 0.02105
+        },
+        "4433174": {
+          "leaderShare": 0.016334,
+          "coLeader": 0.0191
+        },
+        "3134908": {
+          "leaderShare": 0.016111,
+          "coLeader": 0.02125
+        },
+        "4397189": {
+          "leaderShare": 0.015203,
+          "coLeader": 0.01865
+        },
+        "4066648": {
+          "leaderShare": 0.01493,
+          "coLeader": 0.0181
+        },
+        "4065732": {
+          "leaderShare": 0.011586,
+          "coLeader": 0.014
+        },
+        "3448": {
+          "leaderShare": 0.011297,
+          "coLeader": 0.0143
+        },
+        "4432827": {
+          "leaderShare": 0.011287,
+          "coLeader": 0.01345
+        },
+        "4397882": {
+          "leaderShare": 0.011041,
+          "coLeader": 0.01315
+        },
+        "5105809": {
+          "leaderShare": 0.010037,
+          "coLeader": 0.0127
+        },
+        "5061589": {
+          "leaderShare": 0.009347,
+          "coLeader": 0.0121
+        },
+        "4592479": {
+          "leaderShare": 0.007373,
+          "coLeader": 0.0103
+        },
+        "5061568": {
+          "leaderShare": 0.006976,
+          "coLeader": 0.00915
+        },
+        "4871145": {
+          "leaderShare": 0.00552,
+          "coLeader": 0.00675
+        },
+        "4395724": {
+          "leaderShare": 0.005484,
+          "coLeader": 0.00685
+        },
+        "4433134": {
+          "leaderShare": 0.00519,
+          "coLeader": 0.00695
+        },
+        "5106060": {
+          "leaderShare": 0.004916,
+          "coLeader": 0.00585
+        },
+        "4395702": {
+          "leaderShare": 0.004321,
+          "coLeader": 0.00525
+        },
+        "4278104": {
+          "leaderShare": 0.004309,
+          "coLeader": 0.0058
+        },
+        "4593841": {
+          "leaderShare": 0.004046,
+          "coLeader": 0.0049
+        },
+        "4278073": {
+          "leaderShare": 0.003997,
+          "coLeader": 0.00515
+        },
+        "4395628": {
+          "leaderShare": 0.003786,
+          "coLeader": 0.0052
+        },
+        "4397424": {
+          "leaderShare": 0.003764,
+          "coLeader": 0.00505
+        },
+        "3149673": {
+          "leaderShare": 0.003729,
+          "coLeader": 0.0054
+        },
+        "3064560": {
+          "leaderShare": 0.003322,
+          "coLeader": 0.0045
+        },
+        "4432586": {
+          "leaderShare": 0.003123,
+          "coLeader": 0.00415
+        },
+        "4433192": {
+          "leaderShare": 0.002999,
+          "coLeader": 0.0039
+        },
+        "3064514": {
+          "leaderShare": 0.002997,
+          "coLeader": 0.0042
+        },
+        "4251": {
+          "leaderShare": 0.002662,
+          "coLeader": 0.00345
+        },
+        "4397688": {
+          "leaderShare": 0.002333,
+          "coLeader": 0.0031
+        },
+        "2991235": {
+          "leaderShare": 0.002263,
+          "coLeader": 0.0032
+        },
+        "4066372": {
+          "leaderShare": 0.002193,
+          "coLeader": 0.003
+        },
+        "4432639": {
+          "leaderShare": 0.002168,
+          "coLeader": 0.0032
+        },
+        "3913176": {
+          "leaderShare": 0.002101,
+          "coLeader": 0.00295
+        },
+        "4431679": {
+          "leaderShare": 0.001937,
+          "coLeader": 0.00245
+        },
+        "4592857": {
+          "leaderShare": 0.001727,
+          "coLeader": 0.00235
+        },
+        "5175647": {
+          "leaderShare": 0.001717,
+          "coLeader": 0.002
+        },
+        "4432185": {
+          "leaderShare": 0.001613,
+          "coLeader": 0.00195
+        },
+        "2990984": {
+          "leaderShare": 0.001478,
+          "coLeader": 0.0019
+        },
+        "5254165": {
+          "leaderShare": 0.00141,
+          "coLeader": 0.0018
+        },
+        "4684740": {
+          "leaderShare": 0.00121,
+          "coLeader": 0.00175
+        },
+        "4898371": {
+          "leaderShare": 0.001131,
+          "coLeader": 0.0017
+        },
+        "4683689": {
+          "leaderShare": 0.001079,
+          "coLeader": 0.0014
+        },
+        "4594327": {
+          "leaderShare": 0.000997,
+          "coLeader": 0.00165
+        },
+        "5142620": {
+          "leaderShare": 0.000902,
+          "coLeader": 0.0013
+        },
+        "3936099": {
+          "leaderShare": 0.000833,
+          "coLeader": 0.0011
+        },
+        "3133603": {
+          "leaderShare": 0.000754,
+          "coLeader": 0.00125
+        },
+        "3908845": {
+          "leaderShare": 0.000671,
+          "coLeader": 0.0011
+        },
+        "4917149": {
+          "leaderShare": 0.000663,
+          "coLeader": 0.00085
+        },
+        "4432170": {
+          "leaderShare": 0.000654,
+          "coLeader": 0.001
+        },
+        "4398207": {
+          "leaderShare": 0.000608,
+          "coLeader": 0.00075
+        },
+        "4395630": {
+          "leaderShare": 0.000579,
+          "coLeader": 0.0009
+        },
+        "5075626": {
+          "leaderShare": 0.000487,
+          "coLeader": 0.0007
+        },
+        "4712896": {
+          "leaderShare": 0.000467,
+          "coLeader": 0.0006
+        },
+        "5149115": {
+          "leaderShare": 0.000458,
+          "coLeader": 0.0008
+        },
+        "5101761": {
+          "leaderShare": 0.000442,
+          "coLeader": 0.0005
+        },
+        "3102529": {
+          "leaderShare": 0.000438,
+          "coLeader": 0.0006
+        },
+        "4395625": {
+          "leaderShare": 0.000425,
+          "coLeader": 0.00065
+        },
+        "4396909": {
+          "leaderShare": 0.000422,
+          "coLeader": 0.00075
+        },
+        "5093267": {
+          "leaderShare": 0.000421,
+          "coLeader": 0.0006
+        },
+        "4065731": {
+          "leaderShare": 0.000404,
+          "coLeader": 0.0006
+        },
+        "2991139": {
+          "leaderShare": 0.000379,
+          "coLeader": 0.00065
+        },
+        "4397136": {
+          "leaderShare": 0.000364,
+          "coLeader": 0.00055
+        },
+        "4431893": {
+          "leaderShare": 0.000338,
+          "coLeader": 0.0006
+        },
+        "4278067": {
+          "leaderShare": 0.000329,
+          "coLeader": 0.0005
+        },
+        "3202": {
+          "leaderShare": 0.00025,
+          "coLeader": 0.00045
+        },
+        "4065778": {
+          "leaderShare": 0.00025,
+          "coLeader": 0.00035
+        },
+        "5037871": {
+          "leaderShare": 0.00025,
+          "coLeader": 0.00035
+        },
+        "4431675": {
+          "leaderShare": 0.000246,
+          "coLeader": 0.00055
+        },
+        "2580365": {
+          "leaderShare": 0.000243,
+          "coLeader": 0.00045
+        },
+        "5144091": {
+          "leaderShare": 0.000242,
+          "coLeader": 0.0003
+        },
+        "4702384": {
+          "leaderShare": 0.000225,
+          "coLeader": 0.0003
+        },
+        "5142621": {
+          "leaderShare": 0.000217,
+          "coLeader": 0.0003
+        },
+        "5107818": {
+          "leaderShare": 0.000217,
+          "coLeader": 0.00035
+        },
+        "4711294": {
+          "leaderShare": 0.000183,
+          "coLeader": 0.0003
+        },
+        "4683771": {
+          "leaderShare": 0.000167,
+          "coLeader": 0.0003
+        },
+        "4431687": {
+          "leaderShare": 0.000125,
+          "coLeader": 0.00015
+        },
+        "6578": {
+          "leaderShare": 0.000117,
+          "coLeader": 0.0002
+        },
+        "4277813": {
+          "leaderShare": 0.000112,
+          "coLeader": 0.0002
+        },
+        "3157465": {
+          "leaderShare": 0.000108,
+          "coLeader": 0.00015
+        },
+        "4900671": {
+          "leaderShare": 9.2e-05,
+          "coLeader": 0.0002
+        },
+        "4432822": {
+          "leaderShare": 9.2e-05,
+          "coLeader": 0.00015
+        },
+        "4395650": {
+          "leaderShare": 8.3e-05,
+          "coLeader": 0.00015
+        },
+        "5242496": {
+          "leaderShare": 8.3e-05,
+          "coLeader": 0.00015
+        },
+        "3078576": {
+          "leaderShare": 7.5e-05,
+          "coLeader": 0.00015
+        },
+        "5037878": {
+          "leaderShare": 7.5e-05,
+          "coLeader": 0.0001
+        },
+        "4278355": {
+          "leaderShare": 7.3e-05,
+          "coLeader": 0.0002
+        },
+        "4277951": {
+          "leaderShare": 7.1e-05,
+          "coLeader": 0.00015
+        },
+        "5107199": {
+          "leaderShare": 6.8e-05,
+          "coLeader": 0.00015
+        },
+        "5105337": {
+          "leaderShare": 6.7e-05,
+          "coLeader": 0.0001
+        },
+        "4702352": {
+          "leaderShare": 6.3e-05,
+          "coLeader": 0.0001
+        },
+        "4395712": {
+          "leaderShare": 5e-05,
+          "coLeader": 0.0001
+        },
+        "4713010": {
+          "leaderShare": 5e-05,
+          "coLeader": 0.0001
+        },
+        "5258459": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "4687718": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "4432737": {
+          "leaderShare": 3.3e-05,
+          "coLeader": 0.0001
+        },
+        "4576086": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "4277956": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "5105800": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "4712862": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "5106283": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "3133626": {
+          "leaderShare": 1.7e-05,
+          "coLeader": 5e-05
+        },
+        "4279318": {
+          "leaderShare": 1.7e-05,
+          "coLeader": 5e-05
+        },
+        "4066650": {
+          "leaderShare": 1.3e-05,
+          "coLeader": 5e-05
+        },
+        "4684272": {
+          "leaderShare": 1e-05,
+          "coLeader": 5e-05
+        },
+        "5105626": {
+          "leaderShare": 8e-06,
+          "coLeader": 5e-05
+        },
+        "2991350": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3064440": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4437244": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4395626": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2990992": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105854": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4702177": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2993874": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2991230": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683778": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4065804": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4397449": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4066354": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4396907": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4684208": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5175643": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683750": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5107968": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5241364": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2530530": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4711272": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5106258": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4898010": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5106058": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4432241": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105832": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3134916": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3195": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4066262": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683742": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4432823": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4702656": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3136777": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4593049": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3037789": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4397784": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5174655": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3137259": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4703115": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4700852": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5242502": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4396993": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4848625": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433188": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5107897": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4870564": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105553": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4702745": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5044385": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5159925": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4397251": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4398390": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105555": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3907823": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5170947": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105837": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431752": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4709131": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5157066": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683935": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5037873": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683860": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4411057": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4845363": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2595516": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2596112": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2990962": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3150844": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3907387": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4066259": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4278562": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4395723": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4396818": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431684": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4432166": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433076": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433255": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433621": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4592829": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4593803": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683634": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683692": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4702670": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4997538": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5061603": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5095151": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5101845": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5108024": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5279130": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6440": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6450": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6580": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        }
+      }
+    },
+    "AST": {
+      "label": "助攻",
+      "first": {
+        "id": "4845367",
+        "name": "斯蒂芬·卡斯尔",
+        "nameOriginal": "Stephon Castle",
+        "team": "SAS",
+        "teamName": "马刺",
+        "gameId": "401910102",
+        "position": "G",
+        "status": "unknown",
+        "recommendationEligible": true,
+        "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+        "confirmation": null,
+        "injuryEvidence": "未列伤病不代表确认出场",
+        "playProbability": 0.95,
+        "minutes": 29.857142857142858,
+        "minuteSource": "历史轮换模型估计，未确认首发",
+        "samples": 12,
+        "currentSamples": 12,
+        "confidence": "模型估计，未校准",
+        "reasons": [
+          "历史样本12场，本季12场；近5场向赛季/位置均值收缩",
+          "对手与节奏修正1.01倍；预计出场概率为启发式假设",
+          "非背靠背/样本未检测到背靠背"
+        ],
+        "expected": 6.71,
+        "p10": 3.0,
+        "p90": 11.0,
+        "leaderShare": 0.14711,
+        "coLeaderProbability": 0.1791,
+        "top3Probability": 0.39055,
+        "expectedMinutes": 33.3,
+        "distribution": {
+          "0": 0.0524,
+          "1": 0.0122,
+          "2": 0.03345,
+          "3": 0.06345,
+          "4": 0.0948,
+          "5": 0.1117,
+          "6": 0.12435,
+          "7": 0.12065,
+          "8": 0.1051,
+          "9": 0.08345,
+          "10": 0.0677,
+          "11": 0.04635,
+          "12": 0.0323,
+          "13": 0.0208,
+          "14": 0.0126,
+          "15": 0.00845,
+          "16": 0.00405,
+          "17": 0.0029,
+          "18": 0.0017,
+          "19": 0.0009,
+          "20": 0.0003,
+          "21": 0.00035,
+          "24": 5e-05
+        }
+      },
+      "candidates": [
+        {
+          "id": "4845367",
+          "name": "斯蒂芬·卡斯尔",
+          "nameOriginal": "Stephon Castle",
+          "team": "SAS",
+          "teamName": "马刺",
+          "gameId": "401910102",
+          "position": "G",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 29.857142857142858,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 12,
+          "currentSamples": 12,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本12场，本季12场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正1.01倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 6.71,
+          "p10": 3.0,
+          "p90": 11.0,
+          "leaderShare": 0.14711,
+          "coLeaderProbability": 0.1791,
+          "top3Probability": 0.39055,
+          "expectedMinutes": 33.3,
+          "distribution": {
+            "0": 0.0524,
+            "1": 0.0122,
+            "2": 0.03345,
+            "3": 0.06345,
+            "4": 0.0948,
+            "5": 0.1117,
+            "6": 0.12435,
+            "7": 0.12065,
+            "8": 0.1051,
+            "9": 0.08345,
+            "10": 0.0677,
+            "11": 0.04635,
+            "12": 0.0323,
+            "13": 0.0208,
+            "14": 0.0126,
+            "15": 0.00845,
+            "16": 0.00405,
+            "17": 0.0029,
+            "18": 0.0017,
+            "19": 0.0009,
+            "20": 0.0003,
+            "21": 0.00035,
+            "24": 5e-05
+          }
+        },
+        {
+          "id": "4395724",
+          "name": "伊曼纽尔·奎克利",
+          "nameOriginal": "Immanuel Quickley",
+          "team": "TOR",
+          "teamName": "猛龙",
+          "gameId": "401910099",
+          "position": "G",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 30.142857142857142,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 10,
+          "currentSamples": 10,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本10场，本季10场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正1.00倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 6.01,
+          "p10": 2.0,
+          "p90": 10.0,
+          "leaderShare": 0.090234,
+          "coLeaderProbability": 0.1143,
+          "top3Probability": 0.2945,
+          "expectedMinutes": 23.8,
+          "distribution": {
+            "0": 0.0532,
+            "1": 0.0169,
+            "2": 0.04625,
+            "3": 0.08245,
+            "4": 0.12025,
+            "5": 0.1289,
+            "6": 0.1405,
+            "7": 0.1165,
+            "8": 0.09605,
+            "9": 0.07135,
+            "10": 0.04905,
+            "11": 0.0326,
+            "12": 0.02025,
+            "13": 0.01105,
+            "14": 0.0073,
+            "15": 0.0031,
+            "16": 0.0026,
+            "17": 0.00085,
+            "18": 0.00045,
+            "19": 0.00025,
+            "20": 5e-05,
+            "24": 0.0001
+          }
+        },
+        {
+          "id": "4871145",
+          "name": "约什·吉迪",
+          "nameOriginal": "Josh Giddey",
+          "team": "CHI",
+          "teamName": "公牛",
+          "gameId": "401910101",
+          "position": "G",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 26.428571428571427,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 9,
+          "currentSamples": 9,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本9场，本季9场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正1.00倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 5.58,
+          "p10": 2.0,
+          "p90": 10.0,
+          "leaderShare": 0.08696,
+          "coLeaderProbability": 0.1068,
+          "top3Probability": 0.2518,
+          "expectedMinutes": 22.1,
+          "distribution": {
+            "0": 0.05915,
+            "1": 0.0365,
+            "2": 0.0738,
+            "3": 0.1059,
+            "4": 0.12365,
+            "5": 0.1317,
+            "6": 0.1182,
+            "7": 0.0987,
+            "8": 0.07765,
+            "9": 0.0562,
+            "10": 0.03975,
+            "11": 0.0264,
+            "12": 0.0202,
+            "13": 0.0129,
+            "14": 0.00795,
+            "15": 0.00475,
+            "16": 0.00285,
+            "17": 0.00175,
+            "18": 0.0011,
+            "19": 0.00045,
+            "20": 0.0001,
+            "21": 0.0001,
+            "22": 0.0002,
+            "23": 5e-05
+          }
+        }
+      ],
+      "probabilities": {
+        "4845367": {
+          "leaderShare": 0.14711,
+          "coLeader": 0.1791
+        },
+        "4395724": {
+          "leaderShare": 0.090234,
+          "coLeader": 0.1143
+        },
+        "4871145": {
+          "leaderShare": 0.08696,
+          "coLeader": 0.1068
+        },
+        "4684742": {
+          "leaderShare": 0.047747,
+          "coLeader": 0.06235
+        },
+        "4395712": {
+          "leaderShare": 0.046808,
+          "coLeader": 0.0591
+        },
+        "4278073": {
+          "leaderShare": 0.045986,
+          "coLeader": 0.0569
+        },
+        "4395702": {
+          "leaderShare": 0.042288,
+          "coLeader": 0.05035
+        },
+        "4395630": {
+          "leaderShare": 0.038367,
+          "coLeader": 0.048
+        },
+        "4871144": {
+          "leaderShare": 0.038121,
+          "coLeader": 0.05135
+        },
+        "4395626": {
+          "leaderShare": 0.033831,
+          "coLeader": 0.04235
+        },
+        "5142620": {
+          "leaderShare": 0.028371,
+          "coLeader": 0.0394
+        },
+        "5105854": {
+          "leaderShare": 0.02682,
+          "coLeader": 0.0329
+        },
+        "4396907": {
+          "leaderShare": 0.026728,
+          "coLeader": 0.03755
+        },
+        "3202": {
+          "leaderShare": 0.023318,
+          "coLeader": 0.02795
+        },
+        "4065648": {
+          "leaderShare": 0.022501,
+          "coLeader": 0.03175
+        },
+        "5144091": {
+          "leaderShare": 0.0219,
+          "coLeader": 0.0285
+        },
+        "2991230": {
+          "leaderShare": 0.019537,
+          "coLeader": 0.02625
+        },
+        "4433134": {
+          "leaderShare": 0.018302,
+          "coLeader": 0.02485
+        },
+        "3078576": {
+          "leaderShare": 0.016634,
+          "coLeader": 0.02265
+        },
+        "4397449": {
+          "leaderShare": 0.016009,
+          "coLeader": 0.0214
+        },
+        "5037871": {
+          "leaderShare": 0.01516,
+          "coLeader": 0.019
+        },
+        "4432241": {
+          "leaderShare": 0.014456,
+          "coLeader": 0.0211
+        },
+        "4432194": {
+          "leaderShare": 0.014145,
+          "coLeader": 0.0181
+        },
+        "3913176": {
+          "leaderShare": 0.012436,
+          "coLeader": 0.0179
+        },
+        "5107199": {
+          "leaderShare": 0.008858,
+          "coLeader": 0.0128
+        },
+        "5107968": {
+          "leaderShare": 0.007802,
+          "coLeader": 0.00955
+        },
+        "4900671": {
+          "leaderShare": 0.006518,
+          "coLeader": 0.0091
+        },
+        "4066354": {
+          "leaderShare": 0.006448,
+          "coLeader": 0.0098
+        },
+        "5174983": {
+          "leaderShare": 0.005945,
+          "coLeader": 0.00805
+        },
+        "2990984": {
+          "leaderShare": 0.005531,
+          "coLeader": 0.00715
+        },
+        "5101761": {
+          "leaderShare": 0.004554,
+          "coLeader": 0.00715
+        },
+        "4066372": {
+          "leaderShare": 0.00412,
+          "coLeader": 0.006
+        },
+        "4711272": {
+          "leaderShare": 0.003733,
+          "coLeader": 0.0049
+        },
+        "4683771": {
+          "leaderShare": 0.003667,
+          "coLeader": 0.0047
+        },
+        "3195": {
+          "leaderShare": 0.003355,
+          "coLeader": 0.0046
+        },
+        "2990992": {
+          "leaderShare": 0.002878,
+          "coLeader": 0.00455
+        },
+        "3137259": {
+          "leaderShare": 0.002801,
+          "coLeader": 0.00375
+        },
+        "3064514": {
+          "leaderShare": 0.002787,
+          "coLeader": 0.00405
+        },
+        "4396993": {
+          "leaderShare": 0.002645,
+          "coLeader": 0.0042
+        },
+        "5258459": {
+          "leaderShare": 0.002076,
+          "coLeader": 0.0033
+        },
+        "3155942": {
+          "leaderShare": 0.002062,
+          "coLeader": 0.00315
+        },
+        "4396909": {
+          "leaderShare": 0.001895,
+          "coLeader": 0.00295
+        },
+        "2530530": {
+          "leaderShare": 0.001701,
+          "coLeader": 0.003
+        },
+        "4395628": {
+          "leaderShare": 0.001662,
+          "coLeader": 0.00265
+        },
+        "4251": {
+          "leaderShare": 0.001408,
+          "coLeader": 0.0022
+        },
+        "2991139": {
+          "leaderShare": 0.001224,
+          "coLeader": 0.00255
+        },
+        "4898010": {
+          "leaderShare": 0.001209,
+          "coLeader": 0.00175
+        },
+        "4592479": {
+          "leaderShare": 0.001135,
+          "coLeader": 0.0019
+        },
+        "4065778": {
+          "leaderShare": 0.001128,
+          "coLeader": 0.00185
+        },
+        "4395625": {
+          "leaderShare": 0.001109,
+          "coLeader": 0.0018
+        },
+        "4684740": {
+          "leaderShare": 0.001054,
+          "coLeader": 0.00165
+        },
+        "5175643": {
+          "leaderShare": 0.001051,
+          "coLeader": 0.00215
+        },
+        "5104157": {
+          "leaderShare": 0.000924,
+          "coLeader": 0.00165
+        },
+        "4066262": {
+          "leaderShare": 0.000774,
+          "coLeader": 0.0012
+        },
+        "2993874": {
+          "leaderShare": 0.000717,
+          "coLeader": 0.0009
+        },
+        "2991350": {
+          "leaderShare": 0.000642,
+          "coLeader": 0.001
+        },
+        "4432827": {
+          "leaderShare": 0.000633,
+          "coLeader": 0.0009
+        },
+        "4437244": {
+          "leaderShare": 0.000621,
+          "coLeader": 0.001
+        },
+        "5175647": {
+          "leaderShare": 0.000599,
+          "coLeader": 0.0009
+        },
+        "4683750": {
+          "leaderShare": 0.000583,
+          "coLeader": 0.001
+        },
+        "4433192": {
+          "leaderShare": 0.000552,
+          "coLeader": 0.001
+        },
+        "3149673": {
+          "leaderShare": 0.000545,
+          "coLeader": 0.0009
+        },
+        "4432737": {
+          "leaderShare": 0.000528,
+          "coLeader": 0.001
+        },
+        "5105800": {
+          "leaderShare": 0.000521,
+          "coLeader": 0.00085
+        },
+        "4066650": {
+          "leaderShare": 0.0005,
+          "coLeader": 0.00075
+        },
+        "5107173": {
+          "leaderShare": 0.000446,
+          "coLeader": 0.0006
+        },
+        "4397136": {
+          "leaderShare": 0.0004,
+          "coLeader": 0.0007
+        },
+        "4278104": {
+          "leaderShare": 0.000359,
+          "coLeader": 0.00085
+        },
+        "4065732": {
+          "leaderShare": 0.000345,
+          "coLeader": 0.0007
+        },
+        "4711294": {
+          "leaderShare": 0.000338,
+          "coLeader": 0.00055
+        },
+        "4277956": {
+          "leaderShare": 0.000333,
+          "coLeader": 0.0005
+        },
+        "4222252": {
+          "leaderShare": 0.000306,
+          "coLeader": 0.0007
+        },
+        "5254165": {
+          "leaderShare": 0.000296,
+          "coLeader": 0.0007
+        },
+        "4576086": {
+          "leaderShare": 0.000292,
+          "coLeader": 0.00045
+        },
+        "4593841": {
+          "leaderShare": 0.000267,
+          "coLeader": 0.00045
+        },
+        "4397688": {
+          "leaderShare": 0.000218,
+          "coLeader": 0.0005
+        },
+        "3157465": {
+          "leaderShare": 0.000193,
+          "coLeader": 0.0004
+        },
+        "5061568": {
+          "leaderShare": 0.000193,
+          "coLeader": 0.00035
+        },
+        "4898371": {
+          "leaderShare": 0.000178,
+          "coLeader": 0.0005
+        },
+        "3134908": {
+          "leaderShare": 0.000175,
+          "coLeader": 0.00025
+        },
+        "4017837": {
+          "leaderShare": 0.000175,
+          "coLeader": 0.0002
+        },
+        "6578": {
+          "leaderShare": 0.000175,
+          "coLeader": 0.00045
+        },
+        "3064440": {
+          "leaderShare": 0.000168,
+          "coLeader": 0.0003
+        },
+        "4592857": {
+          "leaderShare": 0.000168,
+          "coLeader": 0.00025
+        },
+        "4709131": {
+          "leaderShare": 0.000162,
+          "coLeader": 0.0002
+        },
+        "5061589": {
+          "leaderShare": 0.00015,
+          "coLeader": 0.00025
+        },
+        "3064560": {
+          "leaderShare": 0.000149,
+          "coLeader": 0.0003
+        },
+        "4397189": {
+          "leaderShare": 0.000146,
+          "coLeader": 0.0003
+        },
+        "4397424": {
+          "leaderShare": 0.000135,
+          "coLeader": 0.00025
+        },
+        "5106060": {
+          "leaderShare": 0.000122,
+          "coLeader": 0.0003
+        },
+        "3134916": {
+          "leaderShare": 0.000112,
+          "coLeader": 0.00025
+        },
+        "4066648": {
+          "leaderShare": 0.000104,
+          "coLeader": 0.0002
+        },
+        "4277813": {
+          "leaderShare": 0.000102,
+          "coLeader": 0.0002
+        },
+        "4432586": {
+          "leaderShare": 0.000102,
+          "coLeader": 0.0002
+        },
+        "4398207": {
+          "leaderShare": 0.0001,
+          "coLeader": 0.0001
+        },
+        "4712896": {
+          "leaderShare": 7.5e-05,
+          "coLeader": 0.0001
+        },
+        "4702745": {
+          "leaderShare": 7.5e-05,
+          "coLeader": 0.00015
+        },
+        "3037789": {
+          "leaderShare": 6.7e-05,
+          "coLeader": 0.0001
+        },
+        "5105337": {
+          "leaderShare": 6.3e-05,
+          "coLeader": 0.0001
+        },
+        "5037873": {
+          "leaderShare": 6.3e-05,
+          "coLeader": 0.0001
+        },
+        "5242502": {
+          "leaderShare": 5.8e-05,
+          "coLeader": 0.00015
+        },
+        "4432170": {
+          "leaderShare": 5.5e-05,
+          "coLeader": 0.00015
+        },
+        "4683689": {
+          "leaderShare": 5.5e-05,
+          "coLeader": 0.0001
+        },
+        "3448": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "4702177": {
+          "leaderShare": 5e-05,
+          "coLeader": 0.0001
+        },
+        "4848625": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "4351852": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "4713010": {
+          "leaderShare": 5e-05,
+          "coLeader": 0.0001
+        },
+        "5037878": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "5106283": {
+          "leaderShare": 5e-05,
+          "coLeader": 5e-05
+        },
+        "4684272": {
+          "leaderShare": 4.6e-05,
+          "coLeader": 0.0002
+        },
+        "4432822": {
+          "leaderShare": 4.2e-05,
+          "coLeader": 0.0001
+        },
+        "5106058": {
+          "leaderShare": 4.2e-05,
+          "coLeader": 0.0001
+        },
+        "3936099": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "4278355": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "4433188": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "4065804": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "5105837": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "4411057": {
+          "leaderShare": 2.5e-05,
+          "coLeader": 5e-05
+        },
+        "4683778": {
+          "leaderShare": 2.4e-05,
+          "coLeader": 0.0001
+        },
+        "4431679": {
+          "leaderShare": 2.1e-05,
+          "coLeader": 0.0001
+        },
+        "5241364": {
+          "leaderShare": 1.7e-05,
+          "coLeader": 5e-05
+        },
+        "4432639": {
+          "leaderShare": 1.7e-05,
+          "coLeader": 5e-05
+        },
+        "4395650": {
+          "leaderShare": 1.7e-05,
+          "coLeader": 5e-05
+        },
+        "4594327": {
+          "leaderShare": 1.7e-05,
+          "coLeader": 5e-05
+        },
+        "4712862": {
+          "leaderShare": 1.7e-05,
+          "coLeader": 5e-05
+        },
+        "4278067": {
+          "leaderShare": 1.3e-05,
+          "coLeader": 5e-05
+        },
+        "4702656": {
+          "leaderShare": 1.3e-05,
+          "coLeader": 5e-05
+        },
+        "4397251": {
+          "leaderShare": 1.3e-05,
+          "coLeader": 5e-05
+        },
+        "5105809": {
+          "leaderShare": 1e-05,
+          "coLeader": 5e-05
+        },
+        "5142621": {
+          "leaderShare": 1e-05,
+          "coLeader": 5e-05
+        },
+        "4702352": {
+          "leaderShare": 5e-06,
+          "coLeader": 5e-05
+        },
+        "3133603": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4397784": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3133626": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4869780": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431675": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5106258": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3442": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3908845": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431687": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5159925": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5149115": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4279318": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4700852": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4432185": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3102529": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2991235": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5242496": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4398390": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5075626": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2580365": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4277951": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4397882": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4702384": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5170947": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3907823": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4065731": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431893": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105626": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4703115": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4432823": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431752": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3136777": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105832": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4684208": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4687718": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433174": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683742": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683935": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683860": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5157066": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5093267": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4845363": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4917149": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5107818": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5174655": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5044385": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105553": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5107897": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4593049": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5105555": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4870564": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2595516": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2596112": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2990962": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3150844": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3907387": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4066259": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4278562": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4395723": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4396818": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431684": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4432166": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433076": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433255": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433621": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4592829": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4593803": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683634": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683692": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4702670": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4997538": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5061603": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5095151": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5101845": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5108024": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5279130": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6440": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6450": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6580": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        }
+      }
+    },
+    "BLK": {
+      "label": "盖帽",
+      "first": {
+        "id": "4684742",
+        "name": "奥萨尔·汤普森",
+        "nameOriginal": "Ausar Thompson",
+        "team": "DET",
+        "teamName": "活塞",
+        "gameId": "401910100",
+        "position": "G",
+        "status": "unknown",
+        "recommendationEligible": true,
+        "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+        "confirmation": null,
+        "injuryEvidence": "未列伤病不代表确认出场",
+        "playProbability": 0.95,
+        "minutes": 28.857142857142858,
+        "minuteSource": "历史轮换模型估计，未确认首发",
+        "samples": 11,
+        "currentSamples": 11,
+        "confidence": "模型估计，未校准",
+        "reasons": [
+          "历史样本11场，本季11场；近5场向赛季/位置均值收缩",
+          "对手与节奏修正1.02倍；预计出场概率为启发式假设",
+          "非背靠背/样本未检测到背靠背"
+        ],
+        "expected": 1.12,
+        "p10": 0.0,
+        "p90": 3.0,
+        "leaderShare": 0.051167,
+        "coLeaderProbability": 0.08935,
+        "top3Probability": 0.22445,
+        "expectedMinutes": 27.6,
+        "distribution": {
+          "0": 0.3624,
+          "1": 0.33045,
+          "2": 0.1868,
+          "3": 0.07895,
+          "4": 0.0286,
+          "5": 0.0099,
+          "6": 0.00235,
+          "7": 0.0003,
+          "8": 0.00025
+        }
+      },
+      "candidates": [
+        {
+          "id": "4684742",
+          "name": "奥萨尔·汤普森",
+          "nameOriginal": "Ausar Thompson",
+          "team": "DET",
+          "teamName": "活塞",
+          "gameId": "401910100",
+          "position": "G",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 28.857142857142858,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 11,
+          "currentSamples": 11,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本11场，本季11场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正1.02倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 1.12,
+          "p10": 0.0,
+          "p90": 3.0,
+          "leaderShare": 0.051167,
+          "coLeaderProbability": 0.08935,
+          "top3Probability": 0.22445,
+          "expectedMinutes": 27.6,
+          "distribution": {
+            "0": 0.3624,
+            "1": 0.33045,
+            "2": 0.1868,
+            "3": 0.07895,
+            "4": 0.0286,
+            "5": 0.0099,
+            "6": 0.00235,
+            "7": 0.0003,
+            "8": 0.00025
+          }
+        },
+        {
+          "id": "4433134",
+          "name": "斯科蒂·巴恩斯",
+          "nameOriginal": "Scottie Barnes",
+          "team": "TOR",
+          "teamName": "猛龙",
+          "gameId": "401910099",
+          "position": "F",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 32.714285714285715,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 9,
+          "currentSamples": 9,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本9场，本季9场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正1.00倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 1.01,
+          "p10": 0.0,
+          "p90": 2.0,
+          "leaderShare": 0.039503,
+          "coLeaderProbability": 0.0723,
+          "top3Probability": 0.19225,
+          "expectedMinutes": 25.8,
+          "distribution": {
+            "0": 0.3976,
+            "1": 0.3346,
+            "2": 0.17,
+            "3": 0.0671,
+            "4": 0.02315,
+            "5": 0.0052,
+            "6": 0.00185,
+            "7": 0.00045,
+            "8": 5e-05
+          }
+        },
+        {
+          "id": "4395630",
+          "name": "德文·瓦塞尔",
+          "nameOriginal": "Devin Vassell",
+          "team": "SAS",
+          "teamName": "马刺",
+          "gameId": "401910102",
+          "position": "G",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 29.571428571428573,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 13,
+          "currentSamples": 13,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本13场，本季13场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正1.01倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 0.76,
+          "p10": 0.0,
+          "p90": 2.0,
+          "leaderShare": 0.030647,
+          "coLeaderProbability": 0.0545,
+          "top3Probability": 0.13535,
+          "expectedMinutes": 33.0,
+          "distribution": {
+            "0": 0.53685,
+            "1": 0.2754,
+            "2": 0.1155,
+            "3": 0.04655,
+            "4": 0.01635,
+            "5": 0.00645,
+            "6": 0.0014,
+            "7": 0.00105,
+            "8": 0.00025,
+            "9": 0.00015,
+            "12": 5e-05
+          }
+        }
+      ],
+      "probabilities": {
+        "5104157": {
+          "leaderShare": 0.094964,
+          "coLeader": 0.12845
+        },
+        "4684742": {
+          "leaderShare": 0.051167,
+          "coLeader": 0.08935
+        },
+        "4433134": {
+          "leaderShare": 0.039503,
+          "coLeader": 0.0723
+        },
+        "4395630": {
+          "leaderShare": 0.030647,
+          "coLeader": 0.0545
+        },
+        "4869780": {
+          "leaderShare": 0.030387,
+          "coLeader": 0.05915
+        },
+        "4432194": {
+          "leaderShare": 0.028794,
+          "coLeader": 0.05605
+        },
+        "4592479": {
+          "leaderShare": 0.026194,
+          "coLeader": 0.0485
+        },
+        "4395628": {
+          "leaderShare": 0.024983,
+          "coLeader": 0.0449
+        },
+        "3134908": {
+          "leaderShare": 0.024233,
+          "coLeader": 0.0504
+        },
+        "5061568": {
+          "leaderShare": 0.020032,
+          "coLeader": 0.0391
+        },
+        "4433174": {
+          "leaderShare": 0.019714,
+          "coLeader": 0.03925
+        },
+        "4351852": {
+          "leaderShare": 0.018932,
+          "coLeader": 0.03885
+        },
+        "5174983": {
+          "leaderShare": 0.01756,
+          "coLeader": 0.0382
+        },
+        "4433192": {
+          "leaderShare": 0.015451,
+          "coLeader": 0.03245
+        },
+        "4397882": {
+          "leaderShare": 0.015355,
+          "coLeader": 0.0296
+        },
+        "4222252": {
+          "leaderShare": 0.014822,
+          "coLeader": 0.032
+        },
+        "4711294": {
+          "leaderShare": 0.014364,
+          "coLeader": 0.0329
+        },
+        "4871144": {
+          "leaderShare": 0.013703,
+          "coLeader": 0.0291
+        },
+        "4395650": {
+          "leaderShare": 0.01335,
+          "coLeader": 0.02675
+        },
+        "5105809": {
+          "leaderShare": 0.013111,
+          "coLeader": 0.02545
+        },
+        "4845367": {
+          "leaderShare": 0.012525,
+          "coLeader": 0.02535
+        },
+        "3908845": {
+          "leaderShare": 0.011811,
+          "coLeader": 0.0248
+        },
+        "4898371": {
+          "leaderShare": 0.010996,
+          "coLeader": 0.0222
+        },
+        "3448": {
+          "leaderShare": 0.010932,
+          "coLeader": 0.02425
+        },
+        "4278067": {
+          "leaderShare": 0.010742,
+          "coLeader": 0.02465
+        },
+        "4432586": {
+          "leaderShare": 0.010667,
+          "coLeader": 0.02295
+        },
+        "3133603": {
+          "leaderShare": 0.010285,
+          "coLeader": 0.02235
+        },
+        "4397189": {
+          "leaderShare": 0.009901,
+          "coLeader": 0.0226
+        },
+        "4432170": {
+          "leaderShare": 0.009521,
+          "coLeader": 0.0229
+        },
+        "3064560": {
+          "leaderShare": 0.009384,
+          "coLeader": 0.01895
+        },
+        "4398207": {
+          "leaderShare": 0.009077,
+          "coLeader": 0.0205
+        },
+        "4065648": {
+          "leaderShare": 0.008759,
+          "coLeader": 0.0188
+        },
+        "5093267": {
+          "leaderShare": 0.008618,
+          "coLeader": 0.017
+        },
+        "5142620": {
+          "leaderShare": 0.008549,
+          "coLeader": 0.0184
+        },
+        "2990992": {
+          "leaderShare": 0.008337,
+          "coLeader": 0.0188
+        },
+        "2991350": {
+          "leaderShare": 0.008046,
+          "coLeader": 0.018
+        },
+        "3102529": {
+          "leaderShare": 0.007913,
+          "coLeader": 0.01655
+        },
+        "5061589": {
+          "leaderShare": 0.007749,
+          "coLeader": 0.0187
+        },
+        "4017837": {
+          "leaderShare": 0.0075,
+          "coLeader": 0.01815
+        },
+        "4594327": {
+          "leaderShare": 0.007097,
+          "coLeader": 0.0144
+        },
+        "4432827": {
+          "leaderShare": 0.007033,
+          "coLeader": 0.01535
+        },
+        "5144091": {
+          "leaderShare": 0.006962,
+          "coLeader": 0.01675
+        },
+        "4066372": {
+          "leaderShare": 0.006934,
+          "coLeader": 0.0151
+        },
+        "3913176": {
+          "leaderShare": 0.006891,
+          "coLeader": 0.01675
+        },
+        "4066650": {
+          "leaderShare": 0.00686,
+          "coLeader": 0.01675
+        },
+        "4278104": {
+          "leaderShare": 0.006744,
+          "coLeader": 0.0156
+        },
+        "2991230": {
+          "leaderShare": 0.006628,
+          "coLeader": 0.01465
+        },
+        "3157465": {
+          "leaderShare": 0.006602,
+          "coLeader": 0.0143
+        },
+        "4432822": {
+          "leaderShare": 0.006585,
+          "coLeader": 0.01495
+        },
+        "4278073": {
+          "leaderShare": 0.006549,
+          "coLeader": 0.0153
+        },
+        "4712896": {
+          "leaderShare": 0.006533,
+          "coLeader": 0.0152
+        },
+        "4397688": {
+          "leaderShare": 0.006509,
+          "coLeader": 0.01565
+        },
+        "4432639": {
+          "leaderShare": 0.006225,
+          "coLeader": 0.015
+        },
+        "5107173": {
+          "leaderShare": 0.006068,
+          "coLeader": 0.0146
+        },
+        "2991235": {
+          "leaderShare": 0.005953,
+          "coLeader": 0.013
+        },
+        "3442": {
+          "leaderShare": 0.005609,
+          "coLeader": 0.0136
+        },
+        "4395625": {
+          "leaderShare": 0.005513,
+          "coLeader": 0.01255
+        },
+        "4065732": {
+          "leaderShare": 0.005151,
+          "coLeader": 0.012
+        },
+        "4431679": {
+          "leaderShare": 0.005046,
+          "coLeader": 0.01155
+        },
+        "3936099": {
+          "leaderShare": 0.005037,
+          "coLeader": 0.0124
+        },
+        "4431675": {
+          "leaderShare": 0.004975,
+          "coLeader": 0.01165
+        },
+        "4871145": {
+          "leaderShare": 0.004934,
+          "coLeader": 0.01265
+        },
+        "4683771": {
+          "leaderShare": 0.004703,
+          "coLeader": 0.0109
+        },
+        "5175647": {
+          "leaderShare": 0.004668,
+          "coLeader": 0.0106
+        },
+        "4397424": {
+          "leaderShare": 0.004661,
+          "coLeader": 0.01065
+        },
+        "3133626": {
+          "leaderShare": 0.004595,
+          "coLeader": 0.01105
+        },
+        "4396909": {
+          "leaderShare": 0.004586,
+          "coLeader": 0.0113
+        },
+        "3078576": {
+          "leaderShare": 0.004492,
+          "coLeader": 0.01065
+        },
+        "4431687": {
+          "leaderShare": 0.004468,
+          "coLeader": 0.01115
+        },
+        "4065731": {
+          "leaderShare": 0.004112,
+          "coLeader": 0.00955
+        },
+        "3064440": {
+          "leaderShare": 0.003915,
+          "coLeader": 0.0103
+        },
+        "4277951": {
+          "leaderShare": 0.003683,
+          "coLeader": 0.0093
+        },
+        "4395702": {
+          "leaderShare": 0.003622,
+          "coLeader": 0.0088
+        },
+        "3155942": {
+          "leaderShare": 0.003614,
+          "coLeader": 0.008
+        },
+        "4397136": {
+          "leaderShare": 0.003274,
+          "coLeader": 0.0092
+        },
+        "3149673": {
+          "leaderShare": 0.003204,
+          "coLeader": 0.009
+        },
+        "4684740": {
+          "leaderShare": 0.003148,
+          "coLeader": 0.00845
+        },
+        "5107818": {
+          "leaderShare": 0.002825,
+          "coLeader": 0.00665
+        },
+        "5037878": {
+          "leaderShare": 0.002815,
+          "coLeader": 0.00685
+        },
+        "3202": {
+          "leaderShare": 0.00279,
+          "coLeader": 0.0081
+        },
+        "5075626": {
+          "leaderShare": 0.002692,
+          "coLeader": 0.0077
+        },
+        "4683689": {
+          "leaderShare": 0.002569,
+          "coLeader": 0.0067
+        },
+        "5175643": {
+          "leaderShare": 0.002549,
+          "coLeader": 0.00655
+        },
+        "4278355": {
+          "leaderShare": 0.002307,
+          "coLeader": 0.0058
+        },
+        "5149115": {
+          "leaderShare": 0.002285,
+          "coLeader": 0.00635
+        },
+        "4396993": {
+          "leaderShare": 0.002204,
+          "coLeader": 0.00565
+        },
+        "4066648": {
+          "leaderShare": 0.00217,
+          "coLeader": 0.0064
+        },
+        "4395712": {
+          "leaderShare": 0.001963,
+          "coLeader": 0.0052
+        },
+        "5106060": {
+          "leaderShare": 0.001952,
+          "coLeader": 0.00525
+        },
+        "4066262": {
+          "leaderShare": 0.001915,
+          "coLeader": 0.0046
+        },
+        "4432241": {
+          "leaderShare": 0.001887,
+          "coLeader": 0.0059
+        },
+        "4712862": {
+          "leaderShare": 0.001746,
+          "coLeader": 0.0042
+        },
+        "4687718": {
+          "leaderShare": 0.001733,
+          "coLeader": 0.00495
+        },
+        "4065804": {
+          "leaderShare": 0.001563,
+          "coLeader": 0.0043
+        },
+        "2580365": {
+          "leaderShare": 0.001531,
+          "coLeader": 0.00405
+        },
+        "5174655": {
+          "leaderShare": 0.001513,
+          "coLeader": 0.0043
+        },
+        "5258459": {
+          "leaderShare": 0.001513,
+          "coLeader": 0.0042
+        },
+        "5142621": {
+          "leaderShare": 0.001509,
+          "coLeader": 0.00415
+        },
+        "4432823": {
+          "leaderShare": 0.001485,
+          "coLeader": 0.00395
+        },
+        "2530530": {
+          "leaderShare": 0.001387,
+          "coLeader": 0.00385
+        },
+        "5105337": {
+          "leaderShare": 0.001379,
+          "coLeader": 0.00335
+        },
+        "4900671": {
+          "leaderShare": 0.001359,
+          "coLeader": 0.00385
+        },
+        "5106058": {
+          "leaderShare": 0.001331,
+          "coLeader": 0.0035
+        },
+        "2991139": {
+          "leaderShare": 0.001311,
+          "coLeader": 0.0043
+        },
+        "4711272": {
+          "leaderShare": 0.001305,
+          "coLeader": 0.00375
+        },
+        "4432185": {
+          "leaderShare": 0.001275,
+          "coLeader": 0.0039
+        },
+        "4713010": {
+          "leaderShare": 0.001239,
+          "coLeader": 0.0035
+        },
+        "2993874": {
+          "leaderShare": 0.001238,
+          "coLeader": 0.0033
+        },
+        "5242496": {
+          "leaderShare": 0.001159,
+          "coLeader": 0.0036
+        },
+        "4702177": {
+          "leaderShare": 0.001095,
+          "coLeader": 0.00315
+        },
+        "4397449": {
+          "leaderShare": 0.001083,
+          "coLeader": 0.00285
+        },
+        "4593049": {
+          "leaderShare": 0.001069,
+          "coLeader": 0.00285
+        },
+        "5105626": {
+          "leaderShare": 0.001047,
+          "coLeader": 0.0035
+        },
+        "4683778": {
+          "leaderShare": 0.000916,
+          "coLeader": 0.0028
+        },
+        "3064514": {
+          "leaderShare": 0.000907,
+          "coLeader": 0.00275
+        },
+        "4576086": {
+          "leaderShare": 0.000887,
+          "coLeader": 0.00275
+        },
+        "5242502": {
+          "leaderShare": 0.000831,
+          "coLeader": 0.00265
+        },
+        "4066354": {
+          "leaderShare": 0.000792,
+          "coLeader": 0.0025
+        },
+        "4396907": {
+          "leaderShare": 0.000764,
+          "coLeader": 0.00235
+        },
+        "4683750": {
+          "leaderShare": 0.000745,
+          "coLeader": 0.002
+        },
+        "5107897": {
+          "leaderShare": 0.000717,
+          "coLeader": 0.00225
+        },
+        "4397251": {
+          "leaderShare": 0.000695,
+          "coLeader": 0.00195
+        },
+        "3136777": {
+          "leaderShare": 0.000656,
+          "coLeader": 0.00155
+        },
+        "4277956": {
+          "leaderShare": 0.00065,
+          "coLeader": 0.00215
+        },
+        "4592857": {
+          "leaderShare": 0.000637,
+          "coLeader": 0.00225
+        },
+        "4898010": {
+          "leaderShare": 0.000637,
+          "coLeader": 0.0018
+        },
+        "4684208": {
+          "leaderShare": 0.00062,
+          "coLeader": 0.00155
+        },
+        "4432737": {
+          "leaderShare": 0.000613,
+          "coLeader": 0.00195
+        },
+        "5107199": {
+          "leaderShare": 0.000611,
+          "coLeader": 0.0024
+        },
+        "5101761": {
+          "leaderShare": 0.000583,
+          "coLeader": 0.00145
+        },
+        "3134916": {
+          "leaderShare": 0.000579,
+          "coLeader": 0.0022
+        },
+        "4437244": {
+          "leaderShare": 0.000574,
+          "coLeader": 0.00155
+        },
+        "5044385": {
+          "leaderShare": 0.000568,
+          "coLeader": 0.00195
+        },
+        "5105832": {
+          "leaderShare": 0.000563,
+          "coLeader": 0.0017
+        },
+        "4277813": {
+          "leaderShare": 0.000542,
+          "coLeader": 0.00205
+        },
+        "6578": {
+          "leaderShare": 0.000509,
+          "coLeader": 0.00185
+        },
+        "4251": {
+          "leaderShare": 0.000502,
+          "coLeader": 0.0017
+        },
+        "4683742": {
+          "leaderShare": 0.000495,
+          "coLeader": 0.00215
+        },
+        "4917149": {
+          "leaderShare": 0.000479,
+          "coLeader": 0.00185
+        },
+        "4395626": {
+          "leaderShare": 0.000458,
+          "coLeader": 0.0012
+        },
+        "3037789": {
+          "leaderShare": 0.000438,
+          "coLeader": 0.0016
+        },
+        "5241364": {
+          "leaderShare": 0.000413,
+          "coLeader": 0.0015
+        },
+        "4593841": {
+          "leaderShare": 0.000378,
+          "coLeader": 0.00145
+        },
+        "4702745": {
+          "leaderShare": 0.000357,
+          "coLeader": 0.0011
+        },
+        "5105800": {
+          "leaderShare": 0.000356,
+          "coLeader": 0.00105
+        },
+        "4431893": {
+          "leaderShare": 0.00034,
+          "coLeader": 0.00145
+        },
+        "3137259": {
+          "leaderShare": 0.000314,
+          "coLeader": 0.00105
+        },
+        "5105553": {
+          "leaderShare": 0.000293,
+          "coLeader": 0.0013
+        },
+        "5106283": {
+          "leaderShare": 0.000292,
+          "coLeader": 0.0012
+        },
+        "4702352": {
+          "leaderShare": 0.000275,
+          "coLeader": 0.00105
+        },
+        "4702384": {
+          "leaderShare": 0.000274,
+          "coLeader": 0.0011
+        },
+        "4684272": {
+          "leaderShare": 0.000254,
+          "coLeader": 0.0012
+        },
+        "4709131": {
+          "leaderShare": 0.00025,
+          "coLeader": 0.00075
+        },
+        "5105555": {
+          "leaderShare": 0.000239,
+          "coLeader": 0.0007
+        },
+        "5107968": {
+          "leaderShare": 0.000211,
+          "coLeader": 0.00095
+        },
+        "5105854": {
+          "leaderShare": 0.000211,
+          "coLeader": 0.0003
+        },
+        "2990984": {
+          "leaderShare": 0.000208,
+          "coLeader": 0.0007
+        },
+        "4700852": {
+          "leaderShare": 0.000208,
+          "coLeader": 0.00085
+        },
+        "4279318": {
+          "leaderShare": 0.000204,
+          "coLeader": 0.001
+        },
+        "5105837": {
+          "leaderShare": 0.000178,
+          "coLeader": 0.00055
+        },
+        "4870564": {
+          "leaderShare": 0.000173,
+          "coLeader": 0.0007
+        },
+        "4398390": {
+          "leaderShare": 0.000163,
+          "coLeader": 0.00045
+        },
+        "5106258": {
+          "leaderShare": 0.000156,
+          "coLeader": 0.0006
+        },
+        "4683860": {
+          "leaderShare": 0.000156,
+          "coLeader": 0.0004
+        },
+        "3195": {
+          "leaderShare": 0.000155,
+          "coLeader": 0.00065
+        },
+        "4397784": {
+          "leaderShare": 0.000141,
+          "coLeader": 0.0004
+        },
+        "4395724": {
+          "leaderShare": 0.000141,
+          "coLeader": 0.0005
+        },
+        "3907823": {
+          "leaderShare": 0.000136,
+          "coLeader": 0.00035
+        },
+        "4848625": {
+          "leaderShare": 0.000124,
+          "coLeader": 0.00045
+        },
+        "4433188": {
+          "leaderShare": 0.000113,
+          "coLeader": 0.00065
+        },
+        "4845363": {
+          "leaderShare": 0.000109,
+          "coLeader": 0.00035
+        },
+        "5157066": {
+          "leaderShare": 9.9e-05,
+          "coLeader": 0.00025
+        },
+        "5159925": {
+          "leaderShare": 8.7e-05,
+          "coLeader": 0.00055
+        },
+        "5037871": {
+          "leaderShare": 8.5e-05,
+          "coLeader": 0.00055
+        },
+        "4702656": {
+          "leaderShare": 7.3e-05,
+          "coLeader": 0.00055
+        },
+        "4431752": {
+          "leaderShare": 7e-05,
+          "coLeader": 0.00035
+        },
+        "5254165": {
+          "leaderShare": 5.3e-05,
+          "coLeader": 0.00025
+        },
+        "4065778": {
+          "leaderShare": 5.1e-05,
+          "coLeader": 0.0004
+        },
+        "5037873": {
+          "leaderShare": 4.1e-05,
+          "coLeader": 0.0003
+        },
+        "5170947": {
+          "leaderShare": 3.1e-05,
+          "coLeader": 0.00025
+        },
+        "4411057": {
+          "leaderShare": 3e-05,
+          "coLeader": 0.0002
+        },
+        "4703115": {
+          "leaderShare": 1.4e-05,
+          "coLeader": 0.00015
+        },
+        "4683935": {
+          "leaderShare": 1.4e-05,
+          "coLeader": 0.00015
+        },
+        "2595516": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2596112": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2990962": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3150844": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3907387": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4066259": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4278562": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4395723": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4396818": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431684": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4432166": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433076": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433255": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433621": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4592829": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4593803": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683634": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683692": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4702670": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4997538": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5061603": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5095151": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5101845": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5108024": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5279130": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6440": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6450": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6580": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        }
+      }
+    },
+    "STL": {
+      "label": "抢断",
+      "first": {
+        "id": "4395630",
+        "name": "德文·瓦塞尔",
+        "nameOriginal": "Devin Vassell",
+        "team": "SAS",
+        "teamName": "马刺",
+        "gameId": "401910102",
+        "position": "G",
+        "status": "unknown",
+        "recommendationEligible": true,
+        "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+        "confirmation": null,
+        "injuryEvidence": "未列伤病不代表确认出场",
+        "playProbability": 0.95,
+        "minutes": 29.571428571428573,
+        "minuteSource": "历史轮换模型估计，未确认首发",
+        "samples": 13,
+        "currentSamples": 13,
+        "confidence": "模型估计，未校准",
+        "reasons": [
+          "历史样本13场，本季13场；近5场向赛季/位置均值收缩",
+          "对手与节奏修正1.01倍；预计出场概率为启发式假设",
+          "非背靠背/样本未检测到背靠背"
+        ],
+        "expected": 1.71,
+        "p10": 0.0,
+        "p90": 4.0,
+        "leaderShare": 0.09649,
+        "coLeaderProbability": 0.13235,
+        "top3Probability": 0.2343,
+        "expectedMinutes": 33.0,
+        "distribution": {
+          "0": 0.32315,
+          "1": 0.24655,
+          "2": 0.1705,
+          "3": 0.1082,
+          "4": 0.06685,
+          "5": 0.0355,
+          "6": 0.02255,
+          "7": 0.01295,
+          "8": 0.00555,
+          "9": 0.0038,
+          "10": 0.00205,
+          "11": 0.0012,
+          "12": 0.0005,
+          "13": 0.0003,
+          "14": 0.00025,
+          "15": 5e-05,
+          "16": 5e-05
+        }
+      },
+      "candidates": [
+        {
+          "id": "4395630",
+          "name": "德文·瓦塞尔",
+          "nameOriginal": "Devin Vassell",
+          "team": "SAS",
+          "teamName": "马刺",
+          "gameId": "401910102",
+          "position": "G",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 29.571428571428573,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 13,
+          "currentSamples": 13,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本13场，本季13场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正1.01倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 1.71,
+          "p10": 0.0,
+          "p90": 4.0,
+          "leaderShare": 0.09649,
+          "coLeaderProbability": 0.13235,
+          "top3Probability": 0.2343,
+          "expectedMinutes": 33.0,
+          "distribution": {
+            "0": 0.32315,
+            "1": 0.24655,
+            "2": 0.1705,
+            "3": 0.1082,
+            "4": 0.06685,
+            "5": 0.0355,
+            "6": 0.02255,
+            "7": 0.01295,
+            "8": 0.00555,
+            "9": 0.0038,
+            "10": 0.00205,
+            "11": 0.0012,
+            "12": 0.0005,
+            "13": 0.0003,
+            "14": 0.00025,
+            "15": 5e-05,
+            "16": 5e-05
+          }
+        },
+        {
+          "id": "4395702",
+          "name": "以赛亚·乔",
+          "nameOriginal": "Isaiah Joe",
+          "team": "DET",
+          "teamName": "活塞",
+          "gameId": "401910100",
+          "position": "G",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 29.0,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 10,
+          "currentSamples": 10,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本10场，本季10场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正1.02倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 1.5,
+          "p10": 0.0,
+          "p90": 3.0,
+          "leaderShare": 0.042959,
+          "coLeaderProbability": 0.07395,
+          "top3Probability": 0.1767,
+          "expectedMinutes": 27.6,
+          "distribution": {
+            "0": 0.26385,
+            "1": 0.30175,
+            "2": 0.22755,
+            "3": 0.12495,
+            "4": 0.05275,
+            "5": 0.0201,
+            "6": 0.0062,
+            "7": 0.00205,
+            "8": 0.00075,
+            "9": 5e-05
+          }
+        },
+        {
+          "id": "5144091",
+          "name": "杰里迈亚·费尔斯",
+          "nameOriginal": "Jeremiah Fears",
+          "team": "NOP",
+          "teamName": "鹈鹕",
+          "gameId": "401910103",
+          "position": "G",
+          "status": "unknown",
+          "recommendationEligible": true,
+          "recommendationBasis": "未列伤病+本队近期至少2场+预计18分钟以上（非确认出场）",
+          "confirmation": null,
+          "injuryEvidence": "未列伤病不代表确认出场",
+          "playProbability": 0.95,
+          "minutes": 28.142857142857142,
+          "minuteSource": "历史轮换模型估计，未确认首发",
+          "samples": 11,
+          "currentSamples": 11,
+          "confidence": "模型估计，未校准",
+          "reasons": [
+            "历史样本11场，本季11场；近5场向赛季/位置均值收缩",
+            "对手与节奏修正1.03倍；预计出场概率为启发式假设",
+            "非背靠背/样本未检测到背靠背"
+          ],
+          "expected": 1.04,
+          "p10": 0.0,
+          "p90": 3.0,
+          "leaderShare": 0.028716,
+          "coLeaderProbability": 0.04495,
+          "top3Probability": 0.1067,
+          "expectedMinutes": 21.8,
+          "distribution": {
+            "0": 0.4498,
+            "1": 0.2765,
+            "2": 0.1484,
+            "3": 0.07225,
+            "4": 0.03015,
+            "5": 0.01355,
+            "6": 0.0053,
+            "7": 0.0024,
+            "8": 0.00105,
+            "9": 0.00035,
+            "10": 0.0001,
+            "11": 0.0001,
+            "12": 5e-05
+          }
+        }
+      ],
+      "probabilities": {
+        "4395630": {
+          "leaderShare": 0.09649,
+          "coLeader": 0.13235
+        },
+        "4395702": {
+          "leaderShare": 0.042959,
+          "coLeader": 0.07395
+        },
+        "4395650": {
+          "leaderShare": 0.03123,
+          "coLeader": 0.0507
+        },
+        "5144091": {
+          "leaderShare": 0.028716,
+          "coLeader": 0.04495
+        },
+        "4397688": {
+          "leaderShare": 0.02816,
+          "coLeader": 0.0458
+        },
+        "4065648": {
+          "leaderShare": 0.025079,
+          "coLeader": 0.04
+        },
+        "4432194": {
+          "leaderShare": 0.02274,
+          "coLeader": 0.04285
+        },
+        "3936099": {
+          "leaderShare": 0.019401,
+          "coLeader": 0.0326
+        },
+        "4845367": {
+          "leaderShare": 0.017862,
+          "coLeader": 0.03325
+        },
+        "3913176": {
+          "leaderShare": 0.017852,
+          "coLeader": 0.03095
+        },
+        "4684742": {
+          "leaderShare": 0.017634,
+          "coLeader": 0.03375
+        },
+        "4898010": {
+          "leaderShare": 0.017111,
+          "coLeader": 0.0328
+        },
+        "4277813": {
+          "leaderShare": 0.01504,
+          "coLeader": 0.02905
+        },
+        "3133603": {
+          "leaderShare": 0.015032,
+          "coLeader": 0.02905
+        },
+        "3064514": {
+          "leaderShare": 0.014156,
+          "coLeader": 0.02855
+        },
+        "3078576": {
+          "leaderShare": 0.013915,
+          "coLeader": 0.0279
+        },
+        "4395628": {
+          "leaderShare": 0.013657,
+          "coLeader": 0.02535
+        },
+        "4395712": {
+          "leaderShare": 0.012956,
+          "coLeader": 0.02515
+        },
+        "4251": {
+          "leaderShare": 0.012801,
+          "coLeader": 0.0223
+        },
+        "5104157": {
+          "leaderShare": 0.012559,
+          "coLeader": 0.0227
+        },
+        "4395626": {
+          "leaderShare": 0.012438,
+          "coLeader": 0.02435
+        },
+        "4592479": {
+          "leaderShare": 0.012075,
+          "coLeader": 0.02175
+        },
+        "4397136": {
+          "leaderShare": 0.011804,
+          "coLeader": 0.02095
+        },
+        "2991139": {
+          "leaderShare": 0.011432,
+          "coLeader": 0.0213
+        },
+        "4065804": {
+          "leaderShare": 0.011243,
+          "coLeader": 0.02015
+        },
+        "3908845": {
+          "leaderShare": 0.01099,
+          "coLeader": 0.01935
+        },
+        "4593841": {
+          "leaderShare": 0.01051,
+          "coLeader": 0.0214
+        },
+        "5149115": {
+          "leaderShare": 0.010439,
+          "coLeader": 0.01925
+        },
+        "3195": {
+          "leaderShare": 0.010321,
+          "coLeader": 0.02075
+        },
+        "5093267": {
+          "leaderShare": 0.009978,
+          "coLeader": 0.0165
+        },
+        "4711272": {
+          "leaderShare": 0.009364,
+          "coLeader": 0.0183
+        },
+        "4065732": {
+          "leaderShare": 0.009187,
+          "coLeader": 0.01885
+        },
+        "2991350": {
+          "leaderShare": 0.008915,
+          "coLeader": 0.01805
+        },
+        "3134916": {
+          "leaderShare": 0.0088,
+          "coLeader": 0.01625
+        },
+        "3157465": {
+          "leaderShare": 0.008671,
+          "coLeader": 0.017
+        },
+        "4396909": {
+          "leaderShare": 0.008109,
+          "coLeader": 0.01765
+        },
+        "5106058": {
+          "leaderShare": 0.008097,
+          "coLeader": 0.01725
+        },
+        "4433134": {
+          "leaderShare": 0.008032,
+          "coLeader": 0.0155
+        },
+        "4397449": {
+          "leaderShare": 0.007951,
+          "coLeader": 0.0163
+        },
+        "4683771": {
+          "leaderShare": 0.007536,
+          "coLeader": 0.01465
+        },
+        "5242496": {
+          "leaderShare": 0.007519,
+          "coLeader": 0.0154
+        },
+        "4684740": {
+          "leaderShare": 0.00673,
+          "coLeader": 0.01435
+        },
+        "4900671": {
+          "leaderShare": 0.00665,
+          "coLeader": 0.0133
+        },
+        "4431679": {
+          "leaderShare": 0.006596,
+          "coLeader": 0.01395
+        },
+        "2991230": {
+          "leaderShare": 0.006586,
+          "coLeader": 0.0146
+        },
+        "4278104": {
+          "leaderShare": 0.006557,
+          "coLeader": 0.0137
+        },
+        "5107199": {
+          "leaderShare": 0.006546,
+          "coLeader": 0.0137
+        },
+        "2530530": {
+          "leaderShare": 0.006541,
+          "coLeader": 0.01355
+        },
+        "3133626": {
+          "leaderShare": 0.006438,
+          "coLeader": 0.01375
+        },
+        "2990984": {
+          "leaderShare": 0.006204,
+          "coLeader": 0.01365
+        },
+        "4683689": {
+          "leaderShare": 0.005645,
+          "coLeader": 0.01205
+        },
+        "3137259": {
+          "leaderShare": 0.005632,
+          "coLeader": 0.01145
+        },
+        "4278073": {
+          "leaderShare": 0.00559,
+          "coLeader": 0.01065
+        },
+        "4432822": {
+          "leaderShare": 0.005583,
+          "coLeader": 0.0117
+        },
+        "5101761": {
+          "leaderShare": 0.005582,
+          "coLeader": 0.011
+        },
+        "4066354": {
+          "leaderShare": 0.005389,
+          "coLeader": 0.0108
+        },
+        "4431687": {
+          "leaderShare": 0.005156,
+          "coLeader": 0.0111
+        },
+        "5061568": {
+          "leaderShare": 0.005101,
+          "coLeader": 0.0115
+        },
+        "4066262": {
+          "leaderShare": 0.005078,
+          "coLeader": 0.011
+        },
+        "4576086": {
+          "leaderShare": 0.004879,
+          "coLeader": 0.0102
+        },
+        "3134908": {
+          "leaderShare": 0.004796,
+          "coLeader": 0.01095
+        },
+        "4437244": {
+          "leaderShare": 0.004761,
+          "coLeader": 0.01035
+        },
+        "5175643": {
+          "leaderShare": 0.004745,
+          "coLeader": 0.0103
+        },
+        "5107968": {
+          "leaderShare": 0.004561,
+          "coLeader": 0.0088
+        },
+        "4432170": {
+          "leaderShare": 0.004507,
+          "coLeader": 0.00995
+        },
+        "4066648": {
+          "leaderShare": 0.004373,
+          "coLeader": 0.0092
+        },
+        "3149673": {
+          "leaderShare": 0.004251,
+          "coLeader": 0.009
+        },
+        "5258459": {
+          "leaderShare": 0.004153,
+          "coLeader": 0.0094
+        },
+        "4277956": {
+          "leaderShare": 0.004028,
+          "coLeader": 0.00835
+        },
+        "5142620": {
+          "leaderShare": 0.003978,
+          "coLeader": 0.0078
+        },
+        "4433192": {
+          "leaderShare": 0.003953,
+          "coLeader": 0.00835
+        },
+        "4398207": {
+          "leaderShare": 0.003918,
+          "coLeader": 0.0089
+        },
+        "4869780": {
+          "leaderShare": 0.003896,
+          "coLeader": 0.0085
+        },
+        "4684272": {
+          "leaderShare": 0.003883,
+          "coLeader": 0.00795
+        },
+        "5241364": {
+          "leaderShare": 0.003865,
+          "coLeader": 0.009
+        },
+        "3064440": {
+          "leaderShare": 0.003827,
+          "coLeader": 0.0074
+        },
+        "4683778": {
+          "leaderShare": 0.003536,
+          "coLeader": 0.00785
+        },
+        "5037871": {
+          "leaderShare": 0.003453,
+          "coLeader": 0.0073
+        },
+        "4397189": {
+          "leaderShare": 0.003452,
+          "coLeader": 0.0074
+        },
+        "2990992": {
+          "leaderShare": 0.003332,
+          "coLeader": 0.007
+        },
+        "5175647": {
+          "leaderShare": 0.003285,
+          "coLeader": 0.0065
+        },
+        "4351852": {
+          "leaderShare": 0.003247,
+          "coLeader": 0.0063
+        },
+        "5105854": {
+          "leaderShare": 0.003187,
+          "coLeader": 0.00685
+        },
+        "4431675": {
+          "leaderShare": 0.003119,
+          "coLeader": 0.0066
+        },
+        "4871145": {
+          "leaderShare": 0.00307,
+          "coLeader": 0.0074
+        },
+        "4396907": {
+          "leaderShare": 0.003006,
+          "coLeader": 0.0069
+        },
+        "4683750": {
+          "leaderShare": 0.002925,
+          "coLeader": 0.00585
+        },
+        "4066372": {
+          "leaderShare": 0.002914,
+          "coLeader": 0.00535
+        },
+        "4432639": {
+          "leaderShare": 0.002904,
+          "coLeader": 0.0063
+        },
+        "4594327": {
+          "leaderShare": 0.002719,
+          "coLeader": 0.006
+        },
+        "3037789": {
+          "leaderShare": 0.002702,
+          "coLeader": 0.0054
+        },
+        "4222252": {
+          "leaderShare": 0.002666,
+          "coLeader": 0.00645
+        },
+        "5142621": {
+          "leaderShare": 0.002408,
+          "coLeader": 0.0052
+        },
+        "3202": {
+          "leaderShare": 0.002357,
+          "coLeader": 0.0057
+        },
+        "3448": {
+          "leaderShare": 0.002301,
+          "coLeader": 0.00495
+        },
+        "5105800": {
+          "leaderShare": 0.002078,
+          "coLeader": 0.0045
+        },
+        "4702177": {
+          "leaderShare": 0.002077,
+          "coLeader": 0.00525
+        },
+        "4065778": {
+          "leaderShare": 0.002053,
+          "coLeader": 0.0047
+        },
+        "4871144": {
+          "leaderShare": 0.002048,
+          "coLeader": 0.00465
+        },
+        "5107173": {
+          "leaderShare": 0.002045,
+          "coLeader": 0.0044
+        },
+        "4395724": {
+          "leaderShare": 0.00201,
+          "coLeader": 0.0048
+        },
+        "4432185": {
+          "leaderShare": 0.001959,
+          "coLeader": 0.00425
+        },
+        "4278067": {
+          "leaderShare": 0.001917,
+          "coLeader": 0.00455
+        },
+        "2991235": {
+          "leaderShare": 0.001917,
+          "coLeader": 0.00415
+        },
+        "4898371": {
+          "leaderShare": 0.001844,
+          "coLeader": 0.0039
+        },
+        "4687718": {
+          "leaderShare": 0.001782,
+          "coLeader": 0.00395
+        },
+        "4397251": {
+          "leaderShare": 0.001764,
+          "coLeader": 0.00355
+        },
+        "4711294": {
+          "leaderShare": 0.001763,
+          "coLeader": 0.0043
+        },
+        "5106258": {
+          "leaderShare": 0.001749,
+          "coLeader": 0.00375
+        },
+        "5106060": {
+          "leaderShare": 0.00171,
+          "coLeader": 0.00405
+        },
+        "5254165": {
+          "leaderShare": 0.001699,
+          "coLeader": 0.0035
+        },
+        "4713010": {
+          "leaderShare": 0.001689,
+          "coLeader": 0.00325
+        },
+        "4702384": {
+          "leaderShare": 0.001662,
+          "coLeader": 0.00375
+        },
+        "4278355": {
+          "leaderShare": 0.001643,
+          "coLeader": 0.0038
+        },
+        "4396993": {
+          "leaderShare": 0.001598,
+          "coLeader": 0.00335
+        },
+        "4702352": {
+          "leaderShare": 0.001564,
+          "coLeader": 0.0033
+        },
+        "4702656": {
+          "leaderShare": 0.001472,
+          "coLeader": 0.0029
+        },
+        "5105337": {
+          "leaderShare": 0.001468,
+          "coLeader": 0.00355
+        },
+        "4848625": {
+          "leaderShare": 0.001464,
+          "coLeader": 0.00305
+        },
+        "4432241": {
+          "leaderShare": 0.001442,
+          "coLeader": 0.00345
+        },
+        "4432827": {
+          "leaderShare": 0.001418,
+          "coLeader": 0.0033
+        },
+        "2993874": {
+          "leaderShare": 0.001375,
+          "coLeader": 0.00315
+        },
+        "4592857": {
+          "leaderShare": 0.001283,
+          "coLeader": 0.0027
+        },
+        "4279318": {
+          "leaderShare": 0.00128,
+          "coLeader": 0.00305
+        },
+        "3442": {
+          "leaderShare": 0.001271,
+          "coLeader": 0.00285
+        },
+        "4066650": {
+          "leaderShare": 0.001258,
+          "coLeader": 0.00255
+        },
+        "4432737": {
+          "leaderShare": 0.001254,
+          "coLeader": 0.00335
+        },
+        "3064560": {
+          "leaderShare": 0.001212,
+          "coLeader": 0.00285
+        },
+        "4397882": {
+          "leaderShare": 0.001212,
+          "coLeader": 0.00285
+        },
+        "4395625": {
+          "leaderShare": 0.001157,
+          "coLeader": 0.0025
+        },
+        "5174983": {
+          "leaderShare": 0.001117,
+          "coLeader": 0.00295
+        },
+        "3155942": {
+          "leaderShare": 0.001114,
+          "coLeader": 0.00245
+        },
+        "4712896": {
+          "leaderShare": 0.001094,
+          "coLeader": 0.00275
+        },
+        "4684208": {
+          "leaderShare": 0.001079,
+          "coLeader": 0.0019
+        },
+        "5105626": {
+          "leaderShare": 0.001075,
+          "coLeader": 0.00225
+        },
+        "4431893": {
+          "leaderShare": 0.001069,
+          "coLeader": 0.0027
+        },
+        "2580365": {
+          "leaderShare": 0.001037,
+          "coLeader": 0.00275
+        },
+        "4433174": {
+          "leaderShare": 0.000953,
+          "coLeader": 0.0022
+        },
+        "5061589": {
+          "leaderShare": 0.000931,
+          "coLeader": 0.0023
+        },
+        "5242502": {
+          "leaderShare": 0.000864,
+          "coLeader": 0.00205
+        },
+        "4397424": {
+          "leaderShare": 0.000863,
+          "coLeader": 0.0016
+        },
+        "5075626": {
+          "leaderShare": 0.000754,
+          "coLeader": 0.00195
+        },
+        "4433188": {
+          "leaderShare": 0.000745,
+          "coLeader": 0.00205
+        },
+        "4398390": {
+          "leaderShare": 0.000736,
+          "coLeader": 0.00155
+        },
+        "5159925": {
+          "leaderShare": 0.000653,
+          "coLeader": 0.00165
+        },
+        "4700852": {
+          "leaderShare": 0.000651,
+          "coLeader": 0.0013
+        },
+        "4703115": {
+          "leaderShare": 0.000643,
+          "coLeader": 0.0014
+        },
+        "3907823": {
+          "leaderShare": 0.000633,
+          "coLeader": 0.00115
+        },
+        "4397784": {
+          "leaderShare": 0.000629,
+          "coLeader": 0.0019
+        },
+        "4917149": {
+          "leaderShare": 0.000552,
+          "coLeader": 0.0015
+        },
+        "4017837": {
+          "leaderShare": 0.000523,
+          "coLeader": 0.00165
+        },
+        "4432586": {
+          "leaderShare": 0.000485,
+          "coLeader": 0.00125
+        },
+        "5174655": {
+          "leaderShare": 0.000462,
+          "coLeader": 0.0013
+        },
+        "4709131": {
+          "leaderShare": 0.000447,
+          "coLeader": 0.00095
+        },
+        "4712862": {
+          "leaderShare": 0.000443,
+          "coLeader": 0.00125
+        },
+        "5106283": {
+          "leaderShare": 0.000439,
+          "coLeader": 0.00125
+        },
+        "5044385": {
+          "leaderShare": 0.000427,
+          "coLeader": 0.0008
+        },
+        "4683742": {
+          "leaderShare": 0.000423,
+          "coLeader": 0.00095
+        },
+        "5105832": {
+          "leaderShare": 0.00042,
+          "coLeader": 0.00105
+        },
+        "5157066": {
+          "leaderShare": 0.000413,
+          "coLeader": 0.001
+        },
+        "4065731": {
+          "leaderShare": 0.000408,
+          "coLeader": 0.001
+        },
+        "4702745": {
+          "leaderShare": 0.000392,
+          "coLeader": 0.00095
+        },
+        "5105555": {
+          "leaderShare": 0.000386,
+          "coLeader": 0.00105
+        },
+        "5105809": {
+          "leaderShare": 0.000347,
+          "coLeader": 0.00105
+        },
+        "5170947": {
+          "leaderShare": 0.000343,
+          "coLeader": 0.001
+        },
+        "6578": {
+          "leaderShare": 0.000326,
+          "coLeader": 0.001
+        },
+        "3136777": {
+          "leaderShare": 0.000325,
+          "coLeader": 0.00105
+        },
+        "4683860": {
+          "leaderShare": 0.000307,
+          "coLeader": 0.00075
+        },
+        "5105553": {
+          "leaderShare": 0.000293,
+          "coLeader": 0.0006
+        },
+        "4277951": {
+          "leaderShare": 0.000287,
+          "coLeader": 0.0007
+        },
+        "4845363": {
+          "leaderShare": 0.000283,
+          "coLeader": 0.0004
+        },
+        "4870564": {
+          "leaderShare": 0.000255,
+          "coLeader": 0.0008
+        },
+        "4432823": {
+          "leaderShare": 0.000253,
+          "coLeader": 0.0006
+        },
+        "3102529": {
+          "leaderShare": 0.000247,
+          "coLeader": 0.0009
+        },
+        "5107897": {
+          "leaderShare": 0.00024,
+          "coLeader": 0.0006
+        },
+        "5037873": {
+          "leaderShare": 0.000224,
+          "coLeader": 0.0007
+        },
+        "5105837": {
+          "leaderShare": 0.000217,
+          "coLeader": 0.00065
+        },
+        "4411057": {
+          "leaderShare": 0.000183,
+          "coLeader": 0.00045
+        },
+        "4683935": {
+          "leaderShare": 0.000181,
+          "coLeader": 0.00055
+        },
+        "4431752": {
+          "leaderShare": 0.000147,
+          "coLeader": 0.00055
+        },
+        "5037878": {
+          "leaderShare": 0.000144,
+          "coLeader": 0.0003
+        },
+        "5107818": {
+          "leaderShare": 4.3e-05,
+          "coLeader": 0.00015
+        },
+        "4593049": {
+          "leaderShare": 3.7e-05,
+          "coLeader": 0.00015
+        },
+        "2595516": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2596112": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "2990962": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3150844": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "3907387": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4066259": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4278562": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4395723": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4396818": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4431684": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4432166": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433076": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433255": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4433621": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4592829": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4593803": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683634": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4683692": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4702670": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "4997538": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5061603": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5095151": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5101845": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5108024": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "5279130": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6440": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6450": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        },
+        "6580": {
+          "leaderShare": 0.0,
+          "coLeader": 0.0
+        }
+      }
+    }
+  },
+  "warnings": [
+    "V1为分层收缩与启发式参数模型，概率尚未经过前瞻校准；不保证准确率",
+    "分钟/轮换由历史估计，未接入可靠自动首发确认源；阵容变动按每次抓取重算",
+    "球员比赛内和对阵节奏存在共享随机因素；尚非完整攻防回合模拟",
+    "官方伤病报告暂不可用，当前为备用媒体伤病信息；未列出视为未知",
+    "NBA官方进阶接口不可用，球队及对手指标降级为基础技术统计估算",
+    "媒体伤病快照可能含缓存条目，出场概率为状态映射假设，非官方概率"
+  ],
+  "officialInjuries": {
+    "state": "unavailable",
+    "url": "https://official.nba.com/nba-injury-report-2026-27-season/",
+    "checkedAt": "2026-12-13T07:30:42.347828Z",
+    "players": {},
+    "note": "403 Client Error: Forbidden for url: https://official.nba.com/nba-injury-report-2026-27-season/"
+  },
+  "advancedStats": {
+    "state": "unavailable",
+    "url": "https://stats.nba.com/stats/leaguedashteamstats",
+    "checkedAt": "2026-12-13T07:30:42.347828Z",
+    "teams": {},
+    "note": "HTTPSConnectionPool(host='stats.nba.com', port=443): Read timed out. (read timeout=10)"
+  },
+  "inputHash": "d2411f49dd6e3366c5482173559df31d5a07907009ff8753d1b6485ec6ff01db",
+  "coverage": [
+    {
+      "team": "BOS",
+      "rosterPlayers": 17,
+      "noHistory": 2
+    },
+    {
+      "team": "BKN",
+      "rosterPlayers": 18,
+      "noHistory": 2
+    },
+    {
+      "team": "TOR",
+      "rosterPlayers": 17,
+      "noHistory": 2
+    },
+    {
+      "team": "OKC",
+      "rosterPlayers": 18,
+      "noHistory": 4
+    },
+    {
+      "team": "DET",
+      "rosterPlayers": 18,
+      "noHistory": 4
+    },
+    {
+      "team": "IND",
+      "rosterPlayers": 17,
+      "noHistory": 2
+    },
+    {
+      "team": "HOU",
+      "rosterPlayers": 17,
+      "noHistory": 2
+    },
+    {
+      "team": "CHI",
+      "rosterPlayers": 18,
+      "noHistory": 3
+    },
+    {
+      "team": "LAC",
+      "rosterPlayers": 19,
+      "noHistory": 3
+    },
+    {
+      "team": "SAS",
+      "rosterPlayers": 17,
+      "noHistory": 2
+    },
+    {
+      "team": "NOP",
+      "rosterPlayers": 18,
+      "noHistory": 0
+    },
+    {
+      "team": "SAC",
+      "rosterPlayers": 17,
+      "noHistory": 3
+    }
+  ],
+  "teamMetrics": {
+    "BOS": {
+      "paceEstimate": 98.72,
+      "offensiveRatingEstimate": 106.76,
+      "defensiveRatingEstimate": 102.97,
+      "sampleGames": 12,
+      "kind": "由基础技术统计估算，非官方进阶指标"
+    },
+    "BKN": {
+      "paceEstimate": 98.72,
+      "offensiveRatingEstimate": 114.42,
+      "defensiveRatingEstimate": 119.23,
+      "sampleGames": 11,
+      "kind": "由基础技术统计估算，非官方进阶指标"
+    },
+    "TOR": {
+      "paceEstimate": 98.57,
+      "offensiveRatingEstimate": 116.89,
+      "defensiveRatingEstimate": 115.09,
+      "sampleGames": 11,
+      "kind": "由基础技术统计估算，非官方进阶指标"
+    },
+    "OKC": {
+      "paceEstimate": 98.57,
+      "offensiveRatingEstimate": 115.41,
+      "defensiveRatingEstimate": 114.55,
+      "sampleGames": 11,
+      "kind": "由基础技术统计估算，非官方进阶指标"
+    },
+    "DET": {
+      "paceEstimate": 99.37,
+      "offensiveRatingEstimate": 109.89,
+      "defensiveRatingEstimate": 104.16,
+      "sampleGames": 11,
+      "kind": "由基础技术统计估算，非官方进阶指标"
+    },
+    "IND": {
+      "paceEstimate": 99.37,
+      "offensiveRatingEstimate": 112.92,
+      "defensiveRatingEstimate": 113.37,
+      "sampleGames": 11,
+      "kind": "由基础技术统计估算，非官方进阶指标"
+    },
+    "HOU": {
+      "paceEstimate": 99.79,
+      "offensiveRatingEstimate": 122.52,
+      "defensiveRatingEstimate": 112.1,
+      "sampleGames": 11,
+      "kind": "由基础技术统计估算，非官方进阶指标"
+    },
+    "CHI": {
+      "paceEstimate": 99.79,
+      "offensiveRatingEstimate": 113.54,
+      "defensiveRatingEstimate": 113.67,
+      "sampleGames": 11,
+      "kind": "由基础技术统计估算，非官方进阶指标"
+    },
+    "LAC": {
+      "paceEstimate": 99.65,
+      "offensiveRatingEstimate": 107.49,
+      "defensiveRatingEstimate": 114.04,
+      "sampleGames": 12,
+      "kind": "由基础技术统计估算，非官方进阶指标"
+    },
+    "SAS": {
+      "paceEstimate": 99.65,
+      "offensiveRatingEstimate": 113.06,
+      "defensiveRatingEstimate": 106.8,
+      "sampleGames": 12,
+      "kind": "由基础技术统计估算，非官方进阶指标"
+    },
+    "NOP": {
+      "paceEstimate": 100.41,
+      "offensiveRatingEstimate": 111.14,
+      "defensiveRatingEstimate": 113.9,
+      "sampleGames": 11,
+      "kind": "由基础技术统计估算，非官方进阶指标"
+    },
+    "SAC": {
+      "paceEstimate": 100.41,
+      "offensiveRatingEstimate": 104.08,
+      "defensiveRatingEstimate": 115.87,
+      "sampleGames": 11,
+      "kind": "由基础技术统计估算，非官方进阶指标"
+    }
+  },
+  "historyGames": 176,
+  "historyCoverage": {
+    "start": "2026-11-15T18:00Z",
+    "end": "2026-12-13T03:00Z",
+    "note": "当前滚动历史 + 开季上赛季4月先验，不等于完整生涯或完整赛季"
+  },
+  "diagnostics": [
+    {
+      "resource": "NBA official injury",
+      "error": "403 Client Error: Forbidden for url: https://official.nba.com/nba-injury-report-2026-27-season/"
+    },
+    {
+      "resource": "NBA official advanced",
+      "error": "HTTPSConnectionPool(host='stats.nba.com', port=443): Read timed out. (read timeout=10)"
+    }
+  ],
+  "probabilityNote": "概率为未校准模型在当前假设下的模拟频率；20000次的最坏蒙特卡洛标准误约0.35个百分点，不包含模型和输入误差。",
+  "evaluation": {
+    "evaluatedDays": 44,
+    "categories": {
+      "PTS": {
+        "days": 44,
+        "top1HitRate": 0.1590909090909091,
+        "top3HitRate": 0.3181818181818182,
+        "brier": 0.005331540012622065,
+        "calibrationBins": [
+          {
+            "from": 0.0,
+            "count": 10859,
+            "meanProbability": 0.0034145040979832396,
+            "observedFrequency": 0.003407311907173773
+          },
+          {
+            "from": 0.1,
+            "count": 56,
+            "meanProbability": 0.13368303571428572,
+            "observedFrequency": 0.14285714285714285
+          },
+          {
+            "from": 0.2,
+            "count": 10,
+            "meanProbability": 0.243145,
+            "observedFrequency": 0.1
+          },
+          {
+            "from": 0.3,
+            "count": 3,
+            "meanProbability": 0.31888333333333335,
+            "observedFrequency": 0.6666666666666666
+          },
+          {
+            "from": 0.4,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.5,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.6,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.7,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.8,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.9,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          }
+        ]
+      },
+      "REB": {
+        "days": 44,
+        "top1HitRate": 0.1590909090909091,
+        "top3HitRate": 0.3409090909090909,
+        "brier": 0.006820297895869768,
+        "calibrationBins": [
+          {
+            "from": 0.0,
+            "count": 10828,
+            "meanProbability": 0.00345617842630218,
+            "observedFrequency": 0.003694126339120798
+          },
+          {
+            "from": 0.1,
+            "count": 82,
+            "meanProbability": 0.13437621951219514,
+            "observedFrequency": 0.10975609756097561
+          },
+          {
+            "from": 0.2,
+            "count": 14,
+            "meanProbability": 0.23730714285714288,
+            "observedFrequency": 0.21428571428571427
+          },
+          {
+            "from": 0.3,
+            "count": 3,
+            "meanProbability": 0.35638333333333333,
+            "observedFrequency": 0.6666666666666666
+          },
+          {
+            "from": 0.4,
+            "count": 1,
+            "meanProbability": 0.42595,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.5,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.6,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.7,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.8,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.9,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          }
+        ]
+      },
+      "AST": {
+        "days": 44,
+        "top1HitRate": 0.06818181818181818,
+        "top3HitRate": 0.22727272727272727,
+        "brier": 0.007609853384443857,
+        "calibrationBins": [
+          {
+            "from": 0.0,
+            "count": 10826,
+            "meanProbability": 0.0038627009052281543,
+            "observedFrequency": 0.004341400332532792
+          },
+          {
+            "from": 0.1,
+            "count": 91,
+            "meanProbability": 0.13095054945054943,
+            "observedFrequency": 0.14285714285714285
+          },
+          {
+            "from": 0.2,
+            "count": 9,
+            "meanProbability": 0.24662777777777775,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.3,
+            "count": 1,
+            "meanProbability": 0.3002,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.4,
+            "count": 1,
+            "meanProbability": 0.40675,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.5,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.6,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.7,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.8,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.9,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          }
+        ]
+      },
+      "BLK": {
+        "days": 44,
+        "top1HitRate": 0.29545454545454547,
+        "top3HitRate": 0.3409090909090909,
+        "brier": 0.008474739658748731,
+        "calibrationBins": [
+          {
+            "from": 0.0,
+            "count": 10848,
+            "meanProbability": 0.006234789823008849,
+            "observedFrequency": 0.005438790560471977
+          },
+          {
+            "from": 0.1,
+            "count": 58,
+            "meanProbability": 0.13805775862068967,
+            "observedFrequency": 0.08620689655172414
+          },
+          {
+            "from": 0.2,
+            "count": 12,
+            "meanProbability": 0.25895416666666665,
+            "observedFrequency": 0.5
+          },
+          {
+            "from": 0.3,
+            "count": 9,
+            "meanProbability": 0.35379444444444447,
+            "observedFrequency": 0.3333333333333333
+          },
+          {
+            "from": 0.4,
+            "count": 1,
+            "meanProbability": 0.44615,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.5,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.6,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.7,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.8,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.9,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          }
+        ]
+      },
+      "STL": {
+        "days": 44,
+        "top1HitRate": 0.022727272727272728,
+        "top3HitRate": 0.29545454545454547,
+        "brier": 0.014638491220511963,
+        "calibrationBins": [
+          {
+            "from": 0.0,
+            "count": 10890,
+            "meanProbability": 0.006975472910927456,
+            "observedFrequency": 0.009917355371900827
+          },
+          {
+            "from": 0.1,
+            "count": 36,
+            "meanProbability": 0.13191388888888889,
+            "observedFrequency": 0.08333333333333333
+          },
+          {
+            "from": 0.2,
+            "count": 2,
+            "meanProbability": 0.2499,
+            "observedFrequency": 0.0
+          },
+          {
+            "from": 0.3,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.4,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.5,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.6,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.7,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.8,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          },
+          {
+            "from": 0.9,
+            "count": 0,
+            "meanProbability": null,
+            "observedFrequency": null
+          }
+        ]
+      }
+    },
+    "note": "Top3命中率=推荐前三人至少一人并列或独占日榜第一；非球员实际排名前三。概率校准为并列第一事件可靠性分箱，未做事后拟合校准。"
+  },
+  "id": "93907c5f4897d0ab"
+}
