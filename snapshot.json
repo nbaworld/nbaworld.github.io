@@ -1,181 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T03:56:27.325690Z",
+  "generatedAt": "2026-12-16T03:03:24.363940Z",
   "timezone": "Asia/Shanghai",
-  "defaultDate": "2026-12-16",
+  "defaultDate": "2026-12-17",
   "days": {
-    "2026-12-15": {
-      "games": [
-        {
-          "id": "401910104",
-          "start": "2026-12-15T00:00:00Z",
-          "home": {
-            "code": "CHA",
-            "name": "黄蜂"
-          },
-          "away": {
-            "code": "TOR",
-            "name": "猛龙"
-          },
-          "status": "Final",
-          "venue": "Spectrum Center",
-          "source": "ESPN"
-        },
-        {
-          "id": "401910105",
-          "start": "2026-12-15T00:00:00Z",
-          "home": {
-            "code": "DET",
-            "name": "活塞"
-          },
-          "away": {
-            "code": "BKN",
-            "name": "篮网"
-          },
-          "status": "Final",
-          "venue": "Little Caesars Arena",
-          "source": "ESPN"
-        },
-        {
-          "id": "401910106",
-          "start": "2026-12-15T00:00:00Z",
-          "home": {
-            "code": "ORL",
-            "name": "魔术"
-          },
-          "away": {
-            "code": "PHI",
-            "name": "76人"
-          },
-          "status": "Final",
-          "venue": "Kia Center",
-          "source": "ESPN"
-        },
-        {
-          "id": "401910107",
-          "start": "2026-12-15T00:30:00Z",
-          "home": {
-            "code": "BOS",
-            "name": "凯尔特人"
-          },
-          "away": {
-            "code": "WAS",
-            "name": "奇才"
-          },
-          "status": "Final",
-          "venue": "TD Garden",
-          "source": "ESPN"
-        },
-        {
-          "id": "401910108",
-          "start": "2026-12-15T01:00:00Z",
-          "home": {
-            "code": "CHI",
-            "name": "公牛"
-          },
-          "away": {
-            "code": "MIA",
-            "name": "热火"
-          },
-          "status": "Final",
-          "venue": "United Center",
-          "source": "ESPN"
-        },
-        {
-          "id": "401910109",
-          "start": "2026-12-15T01:00:00Z",
-          "home": {
-            "code": "DAL",
-            "name": "独行侠"
-          },
-          "away": {
-            "code": "MIL",
-            "name": "雄鹿"
-          },
-          "status": "Final",
-          "venue": "American Airlines Center",
-          "source": "ESPN"
-        },
-        {
-          "id": "401910110",
-          "start": "2026-12-15T01:00:00Z",
-          "home": {
-            "code": "MEM",
-            "name": "灰熊"
-          },
-          "away": {
-            "code": "GSW",
-            "name": "勇士"
-          },
-          "status": "Final",
-          "venue": "FedExForum",
-          "source": "ESPN"
-        },
-        {
-          "id": "401910111",
-          "start": "2026-12-15T01:30:00Z",
-          "home": {
-            "code": "HOU",
-            "name": "火箭"
-          },
-          "away": {
-            "code": "NYK",
-            "name": "尼克斯"
-          },
-          "status": "In Progress",
-          "venue": "Toyota Center (Houston)",
-          "source": "ESPN"
-        },
-        {
-          "id": "401910112",
-          "start": "2026-12-15T02:00:00Z",
-          "home": {
-            "code": "PHX",
-            "name": "太阳"
-          },
-          "away": {
-            "code": "ATL",
-            "name": "老鹰"
-          },
-          "status": "In Progress",
-          "venue": "Mortgage Matchup Center",
-          "source": "ESPN"
-        },
-        {
-          "id": "401910113",
-          "start": "2026-12-15T02:00:00Z",
-          "home": {
-            "code": "UTA",
-            "name": "爵士"
-          },
-          "away": {
-            "code": "MIN",
-            "name": "森林狼"
-          },
-          "status": "In Progress",
-          "venue": "Delta Center",
-          "source": "ESPN"
-        },
-        {
-          "id": "401910114",
-          "start": "2026-12-15T03:00:00Z",
-          "home": {
-            "code": "LAL",
-            "name": "湖人"
-          },
-          "away": {
-            "code": "NOP",
-            "name": "鹈鹕"
-          },
-          "status": "In Progress",
-          "venue": "crypto.com Arena",
-          "source": "ESPN"
-        }
-      ],
-      "state": "fresh",
-      "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z"
-    },
     "2026-12-16": {
       "games": [
         {
@@ -189,7 +17,7 @@
             "code": "SAS",
             "name": "马刺"
           },
-          "status": "Scheduled",
+          "status": "In Progress",
           "venue": "Rocket Arena",
           "source": "ESPN"
         },
@@ -211,16 +39,235 @@
       ],
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z"
+      "fetchedAt": "2026-12-16T03:03:24.363940Z"
+    },
+    "2026-12-17": {
+      "games": [
+        {
+          "id": "401910117",
+          "start": "2026-12-17T00:00:00Z",
+          "home": {
+            "code": "BOS",
+            "name": "凯尔特人"
+          },
+          "away": {
+            "code": "WAS",
+            "name": "奇才"
+          },
+          "status": "Scheduled",
+          "venue": "TD Garden",
+          "source": "ESPN"
+        },
+        {
+          "id": "401910118",
+          "start": "2026-12-17T00:00:00Z",
+          "home": {
+            "code": "CHA",
+            "name": "黄蜂"
+          },
+          "away": {
+            "code": "LAC",
+            "name": "快船"
+          },
+          "status": "Scheduled",
+          "venue": "Spectrum Center",
+          "source": "ESPN"
+        },
+        {
+          "id": "401910119",
+          "start": "2026-12-17T00:00:00Z",
+          "home": {
+            "code": "DET",
+            "name": "活塞"
+          },
+          "away": {
+            "code": "PHX",
+            "name": "太阳"
+          },
+          "status": "Scheduled",
+          "venue": "Little Caesars Arena",
+          "source": "ESPN"
+        },
+        {
+          "id": "401910120",
+          "start": "2026-12-17T00:00:00Z",
+          "home": {
+            "code": "IND",
+            "name": "步行者"
+          },
+          "away": {
+            "code": "GSW",
+            "name": "勇士"
+          },
+          "status": "Scheduled",
+          "venue": "Gainbridge Fieldhouse",
+          "source": "ESPN"
+        },
+        {
+          "id": "401910121",
+          "start": "2026-12-17T00:00:00Z",
+          "home": {
+            "code": "ORL",
+            "name": "魔术"
+          },
+          "away": {
+            "code": "CLE",
+            "name": "骑士"
+          },
+          "status": "Scheduled",
+          "venue": "Kia Center",
+          "source": "ESPN"
+        },
+        {
+          "id": "401910122",
+          "start": "2026-12-17T00:30:00Z",
+          "home": {
+            "code": "BKN",
+            "name": "篮网"
+          },
+          "away": {
+            "code": "DAL",
+            "name": "独行侠"
+          },
+          "status": "Scheduled",
+          "venue": "Barclays Center",
+          "source": "ESPN"
+        },
+        {
+          "id": "401910123",
+          "start": "2026-12-17T00:30:00Z",
+          "home": {
+            "code": "TOR",
+            "name": "猛龙"
+          },
+          "away": {
+            "code": "SAS",
+            "name": "马刺"
+          },
+          "status": "Scheduled",
+          "venue": "Scotiabank Arena",
+          "source": "ESPN"
+        },
+        {
+          "id": "401910124",
+          "start": "2026-12-17T01:00:00Z",
+          "home": {
+            "code": "CHI",
+            "name": "公牛"
+          },
+          "away": {
+            "code": "UTA",
+            "name": "爵士"
+          },
+          "status": "Scheduled",
+          "venue": "United Center",
+          "source": "ESPN"
+        },
+        {
+          "id": "401910125",
+          "start": "2026-12-17T01:00:00Z",
+          "home": {
+            "code": "MEM",
+            "name": "灰熊"
+          },
+          "away": {
+            "code": "MIA",
+            "name": "热火"
+          },
+          "status": "Scheduled",
+          "venue": "FedExForum",
+          "source": "ESPN"
+        },
+        {
+          "id": "401910126",
+          "start": "2026-12-17T01:00:00Z",
+          "home": {
+            "code": "NOP",
+            "name": "鹈鹕"
+          },
+          "away": {
+            "code": "NYK",
+            "name": "尼克斯"
+          },
+          "status": "Scheduled",
+          "venue": "Smoothie King Center",
+          "source": "ESPN"
+        },
+        {
+          "id": "401910127",
+          "start": "2026-12-17T01:00:00Z",
+          "home": {
+            "code": "OKC",
+            "name": "雷霆"
+          },
+          "away": {
+            "code": "SAC",
+            "name": "国王"
+          },
+          "status": "Scheduled",
+          "venue": "Paycom Center",
+          "source": "ESPN"
+        },
+        {
+          "id": "401910128",
+          "start": "2026-12-17T01:30:00Z",
+          "home": {
+            "code": "HOU",
+            "name": "火箭"
+          },
+          "away": {
+            "code": "MIL",
+            "name": "雄鹿"
+          },
+          "status": "Scheduled",
+          "venue": "Toyota Center (Houston)",
+          "source": "ESPN"
+        },
+        {
+          "id": "401910129",
+          "start": "2026-12-17T02:30:00Z",
+          "home": {
+            "code": "MIN",
+            "name": "森林狼"
+          },
+          "away": {
+            "code": "LAL",
+            "name": "湖人"
+          },
+          "status": "Scheduled",
+          "venue": "Target Center",
+          "source": "ESPN"
+        }
+      ],
+      "state": "fresh",
+      "source": "ESPN",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z"
     }
   },
   "injuries": {
     "ATL": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
+        {
+          "player": "CJ McCollum",
+          "id": "",
+          "status": "out",
+          "rawStatus": "Out",
+          "reason": "Calf",
+          "timeline": "2026-12-26",
+          "note": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days.",
+          "reportedAt": "2026-12-15T18:49Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "CJ·麦科勒姆",
+          "nameNeedsReview": false,
+          "reasonZh": "小腿伤势"
+        },
         {
           "player": "Jalen Johnson",
           "id": "",
@@ -273,23 +320,6 @@
           "reasonZh": "脚趾伤势"
         },
         {
-          "player": "CJ McCollum",
-          "id": "",
-          "status": "out",
-          "rawStatus": "Out",
-          "reason": "Calf",
-          "timeline": "2026-12-19",
-          "note": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
-          "reportedAt": "2026-11-17T21:08Z",
-          "source": "ESPN",
-          "sourceUrl": "https://www.espn.com/nba/injuries",
-          "confidence": "需复核",
-          "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "CJ·麦科勒姆",
-          "nameNeedsReview": false,
-          "reasonZh": "小腿伤势"
-        },
-        {
           "player": "Henri Veesaar",
           "id": "",
           "status": "out",
@@ -311,8 +341,8 @@
     "BOS": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
           "player": "Payton Pritchard",
@@ -321,8 +351,8 @@
           "rawStatus": "Day-To-Day",
           "reason": "Personal",
           "timeline": "2026-12-16",
-          "note": "Pritchard (personal) has been ruled out for Monday's game against the Wizards, Jack Simone of CelticsBlog reports.",
-          "reportedAt": "2026-12-15T03:39Z",
+          "note": "Pritchard (personal) is listed as probable for Wednesday's game against Washington, per Zack Cox of the Boston Herald.",
+          "reportedAt": "2026-12-15T20:10Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -332,36 +362,19 @@
           "reasonZh": "个人原因"
         },
         {
-          "player": "Jayson Tatum",
+          "player": "Derrick White",
           "id": "",
           "status": "questionable",
           "rawStatus": "Day-To-Day",
           "reason": "Rest",
           "timeline": "2026-12-16",
-          "note": "Tatum (rest) has been ruled out for Monday's game against the Wizards, Jack Simone of BostonSportsJournal.com reports.",
-          "reportedAt": "2026-12-15T03:38Z",
+          "note": "White (rest) is listed as doubtful for Wednesday's game against Washington, per Justin Turpin of WEEI.com.",
+          "reportedAt": "2026-12-15T20:03Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
           "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "杰森·塔图姆",
-          "nameNeedsReview": false,
-          "reasonZh": "轮休"
-        },
-        {
-          "player": "Mitchell Robinson",
-          "id": "",
-          "status": "questionable",
-          "rawStatus": "Day-To-Day",
-          "reason": "Rest",
-          "timeline": "2026-12-16",
-          "note": "Robinson (rest) has been ruled out for Monday's game against the Wizards, per Jack Simone of CelticsBlog reports.",
-          "reportedAt": "2026-12-15T03:38Z",
-          "source": "ESPN",
-          "sourceUrl": "https://www.espn.com/nba/injuries",
-          "confidence": "媒体近期报告",
-          "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "米切尔·罗宾逊",
+          "playerZh": "德里克·怀特",
           "nameNeedsReview": false,
           "reasonZh": "轮休"
         }
@@ -370,24 +383,24 @@
     "BKN": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
-          "player": "Trey Murphy III",
+          "player": "Day'Ron Sharpe",
           "id": "",
           "status": "questionable",
           "rawStatus": "Day-To-Day",
           "reason": "Knee",
           "timeline": "2026-12-16",
-          "note": "Murphy (knees) has been ruled out for Monday's game against the Pistons.",
-          "reportedAt": "2026-12-15T02:45Z",
+          "note": "Sharpe is probable to play Wednesday against the Mavs due to soreness in his left knee, Erik Slater of ClutchPoints.com reports.",
+          "reportedAt": "2026-12-15T23:58Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
           "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "Trey Murphy III",
-          "nameNeedsReview": true,
+          "playerZh": "戴罗恩·夏普",
+          "nameNeedsReview": false,
           "reasonZh": "膝盖伤势"
         },
         {
@@ -429,8 +442,8 @@
     "CHA": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
           "player": "Kon Knueppel",
@@ -454,8 +467,8 @@
     "CHI": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
           "player": "Leonard Miller",
@@ -464,8 +477,8 @@
           "rawStatus": "Out",
           "reason": "Illness",
           "timeline": "2026-12-16",
-          "note": "Miller (illness) has been ruled out for Monday's game against the Heat.",
-          "reportedAt": "2026-12-14T21:58Z",
+          "note": "Miller (illness) is questionable for Wednesday's game against the Jazz.",
+          "reportedAt": "2026-12-15T20:21Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -496,8 +509,8 @@
     "CLE": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
           "player": "Nae'Qwan Tomlin",
@@ -521,35 +534,18 @@
     "DAL": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
-        {
-          "player": "Kyrie Irving",
-          "id": "",
-          "status": "out",
-          "rawStatus": "Out",
-          "reason": "Thumb",
-          "timeline": "2026-12-16",
-          "note": "Irving (thumb) has been ruled out for Monday's game against Milwaukee.",
-          "reportedAt": "2026-12-14T23:04Z",
-          "source": "ESPN",
-          "sourceUrl": "https://www.espn.com/nba/injuries",
-          "confidence": "媒体近期报告",
-          "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "凯里·欧文",
-          "nameNeedsReview": false,
-          "reasonZh": "拇指伤势"
-        },
         {
           "player": "Sergio de Larrea",
           "id": "",
           "status": "out",
           "rawStatus": "Out",
           "reason": "Knee",
-          "timeline": "2026-12-22",
-          "note": "De Larrea (knee) has been ruled out for Monday's game against the Bucks.",
-          "reportedAt": "2026-12-13T23:22Z",
+          "timeline": "2026-12-16",
+          "note": "De Larrea (knee) is doubtful to play Wednesday in Brooklyn.",
+          "reportedAt": "2026-12-15T22:37Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -559,17 +555,51 @@
           "reasonZh": "膝盖伤势"
         },
         {
+          "player": "P.J. Washington",
+          "id": "",
+          "status": "questionable",
+          "rawStatus": "Day-To-Day",
+          "reason": "Hand",
+          "timeline": "2026-12-16",
+          "note": "Washington (finger) is doubtful for Wednesday's game against the Nets.",
+          "reportedAt": "2026-12-15T21:38Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "PJ·华盛顿",
+          "nameNeedsReview": false,
+          "reasonZh": "手部伤势"
+        },
+        {
+          "player": "Kyrie Irving",
+          "id": "",
+          "status": "questionable",
+          "rawStatus": "Day-To-Day",
+          "reason": "Thumb",
+          "timeline": "2026-12-16",
+          "note": "Irving (thumb) is questionable for Wednesday's game against the Nets.",
+          "reportedAt": "2026-12-15T21:36Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "凯里·欧文",
+          "nameNeedsReview": false,
+          "reasonZh": "拇指伤势"
+        },
+        {
           "player": "Jett Howard",
           "id": "",
           "status": "questionable",
           "rawStatus": "Day-To-Day",
           "reason": "Knee",
-          "timeline": "2026-12-14",
+          "timeline": "2026-12-16",
           "note": "Howard (calf) is available for Saturday's game against the Spurs.",
           "reportedAt": "2026-12-13T16:32Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
-          "confidence": "媒体近期报告",
+          "confidence": "需复核",
           "scope": "球队伤病名单，非本场官方确认",
           "playerZh": "杰特·霍华德",
           "nameNeedsReview": false,
@@ -614,8 +644,8 @@
     "DEN": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
           "player": "Spencer Jones",
@@ -639,23 +669,23 @@
     "DET": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
-          "player": "Jalen Duren",
+          "player": "Paul Reed",
           "id": "",
           "status": "out",
           "rawStatus": "Out",
           "reason": "Ankle",
-          "timeline": "2026-12-16",
-          "note": "Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn.",
-          "reportedAt": "2026-12-14T22:39Z",
+          "timeline": "2026-12-18",
+          "note": "Reed (ankle) won't play in Wednesday's game against the Suns.",
+          "reportedAt": "2026-12-15T22:16Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
           "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "杰伦·杜伦",
+          "playerZh": "保罗·里德",
           "nameNeedsReview": false,
           "reasonZh": "脚踝伤势"
         },
@@ -665,9 +695,9 @@
           "status": "out",
           "rawStatus": "Out",
           "reason": "Groin",
-          "timeline": "2026-12-16",
-          "note": "Green (adductor) has been ruled out for Monday's game against the Nets.",
-          "reportedAt": "2026-12-14T18:25Z",
+          "timeline": "2026-12-18",
+          "note": "Green (adductor) is out for Wednesday's game versus the Suns.",
+          "reportedAt": "2026-12-15T22:15Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -677,19 +707,19 @@
           "reasonZh": "腹股沟伤势"
         },
         {
-          "player": "Paul Reed",
+          "player": "Jalen Duren",
           "id": "",
           "status": "out",
           "rawStatus": "Out",
           "reason": "Ankle",
           "timeline": "2026-12-16",
-          "note": "Reed (ankle) has been ruled out for Monday's game against the Nets.",
-          "reportedAt": "2026-12-14T18:23Z",
+          "note": "Duren (ankle/hamstring) is listed as questionable for Wednesday's game against the Suns.",
+          "reportedAt": "2026-12-15T22:13Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
           "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "保罗·里德",
+          "playerZh": "杰伦·杜伦",
           "nameNeedsReview": false,
           "reasonZh": "脚踝伤势"
         },
@@ -732,9 +762,26 @@
     "GSW": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
+        {
+          "player": "Draymond Green",
+          "id": "",
+          "status": "questionable",
+          "rawStatus": "Day-To-Day",
+          "reason": "Shoulder",
+          "timeline": "2026-12-16",
+          "note": "Green (shoulder) is listed as questionable for Wednesday's game against the Pacers.",
+          "reportedAt": "2026-12-15T22:08Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "德雷蒙德·格林",
+          "nameNeedsReview": false,
+          "reasonZh": "肩部伤势"
+        },
         {
           "player": "Moses Moody",
           "id": "",
@@ -791,18 +838,18 @@
     "HOU": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
           "player": "Alperen Sengun",
           "id": "",
-          "status": "out",
-          "rawStatus": "Out",
+          "status": "questionable",
+          "rawStatus": "Day-To-Day",
           "reason": "Illness",
           "timeline": "2026-12-16",
-          "note": "Sengun (illness) is listed as out for Monday's game against New York.",
-          "reportedAt": "2026-12-15T00:36Z",
+          "note": "Sengun (illness) is questionable to play in Wednesday's game against the Bucks.",
+          "reportedAt": "2026-12-15T23:21Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -810,32 +857,32 @@
           "playerZh": "阿尔佩伦·申京",
           "nameNeedsReview": false,
           "reasonZh": "生病"
-        },
-        {
-          "player": "Fred VanVleet",
-          "id": "",
-          "status": "out",
-          "rawStatus": "Out",
-          "reason": "Knee",
-          "timeline": "2026-12-16",
-          "note": "VanVleet (knee) has been ruled out for Monday's game against the Knicks.",
-          "reportedAt": "2026-12-14T19:12Z",
-          "source": "ESPN",
-          "sourceUrl": "https://www.espn.com/nba/injuries",
-          "confidence": "媒体近期报告",
-          "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "弗雷德·范弗利特",
-          "nameNeedsReview": false,
-          "reasonZh": "膝盖伤势"
         }
       ]
     },
     "IND": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
+        {
+          "player": "Johnny Furphy",
+          "id": "",
+          "status": "out",
+          "rawStatus": "Out",
+          "reason": "Knee",
+          "timeline": "2026-12-17",
+          "note": "Furphy (knee) will remain on the inactive list for Wednesday's game against the Warriors.",
+          "reportedAt": "2026-12-15T22:28Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "约翰尼·弗菲",
+          "nameNeedsReview": false,
+          "reasonZh": "膝盖伤势"
+        },
         {
           "player": "Tyrese Haliburton",
           "id": "",
@@ -843,8 +890,8 @@
           "rawStatus": "Day-To-Day",
           "reason": "Calf",
           "timeline": "2026-12-16",
-          "note": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
-          "reportedAt": "2026-12-14T15:13Z",
+          "note": "Haliburton (calf) is questionable for Wednesday's game against the Warriors.",
+          "reportedAt": "2026-12-15T22:21Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -892,9 +939,26 @@
     "LAC": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
+        {
+          "player": "Yanic Konan Niederhauser",
+          "id": "",
+          "status": "out",
+          "rawStatus": "Out",
+          "reason": "Toe",
+          "timeline": "2026-12-18",
+          "note": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
+          "reportedAt": "2026-12-15T21:59Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "亚尼克·科南·尼德豪泽",
+          "nameNeedsReview": false,
+          "reasonZh": "脚趾伤势"
+        },
         {
           "player": "Bradley Beal",
           "id": "",
@@ -934,35 +998,18 @@
     "LAL": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
-        {
-          "player": "Luka Doncic",
-          "id": "",
-          "status": "out",
-          "rawStatus": "Out",
-          "reason": "Calf",
-          "timeline": "2026-12-16",
-          "note": "Doncic (calf) is expected to practice Tuesday, and the team is hopeful he'll be cleared to return at some point during the upcoming three-game road trip, Broderick Turner of the Los Angeles Times reports.",
-          "reportedAt": "2026-12-15T01:24Z",
-          "source": "ESPN",
-          "sourceUrl": "https://www.espn.com/nba/injuries",
-          "confidence": "媒体近期报告",
-          "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "卢卡·东契奇",
-          "nameNeedsReview": false,
-          "reasonZh": "小腿伤势"
-        },
         {
           "player": "Bronny James",
           "id": "",
           "status": "out",
           "rawStatus": "Out",
           "reason": "Illness",
-          "timeline": "2026-12-16",
-          "note": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports.",
-          "reportedAt": "2026-12-14T21:04Z",
+          "timeline": "2026-12-18",
+          "note": "James (illness) is out for Wednesday's game in Minnesota.",
+          "reportedAt": "2026-12-15T23:09Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -970,14 +1017,31 @@
           "playerZh": "布朗尼·詹姆斯",
           "nameNeedsReview": false,
           "reasonZh": "生病"
+        },
+        {
+          "player": "Luka Doncic",
+          "id": "",
+          "status": "questionable",
+          "rawStatus": "Day-To-Day",
+          "reason": "Calf",
+          "timeline": "2026-12-16",
+          "note": "Doncic (calf) is questionable for Wednesday's game in Minnesota.",
+          "reportedAt": "2026-12-15T23:08Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "卢卡·东契奇",
+          "nameNeedsReview": false,
+          "reasonZh": "小腿伤势"
         }
       ]
     },
     "MEM": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
           "player": "Karim Lopez",
@@ -985,9 +1049,9 @@
           "status": "out",
           "rawStatus": "Out",
           "reason": "Hamstring",
-          "timeline": "2026-12-16",
-          "note": "Lopez (hamstring) has been ruled out for Monday's game against the Warriors.",
-          "reportedAt": "2026-12-14T16:08Z",
+          "timeline": "2026-12-21",
+          "note": "Lopez (hamstring) has been ruled out for Wednesday's game against the Heat.",
+          "reportedAt": "2026-12-15T23:20Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -995,6 +1059,23 @@
           "playerZh": "卡里姆·洛佩斯",
           "nameNeedsReview": false,
           "reasonZh": "腿筋伤势"
+        },
+        {
+          "player": "Lawson Lovering",
+          "id": "",
+          "status": "questionable",
+          "rawStatus": "Day-To-Day",
+          "reason": "Toe",
+          "timeline": "2026-12-15",
+          "note": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
+          "reportedAt": "2026-12-15T15:22Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "Lawson Lovering",
+          "nameNeedsReview": true,
+          "reasonZh": "脚趾伤势"
         },
         {
           "player": "Ty Jerome",
@@ -1066,38 +1147,63 @@
         }
       ]
     },
-    "MIL": {
+    "MIA": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
-          "player": "Kyle Kuzma",
+          "player": "Nikola Jovic",
           "id": "",
           "status": "questionable",
           "rawStatus": "Day-To-Day",
-          "reason": "Groin",
+          "reason": "Elbow",
           "timeline": "2026-12-16",
-          "note": "Kuzma (adductor) has been ruled out for Monday's game at Dallas.",
-          "reportedAt": "2026-12-15T03:40Z",
+          "note": "Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
+          "reportedAt": "2026-12-15T23:08Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
           "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "凯尔·库兹马",
+          "playerZh": "尼科拉·约维奇",
           "nameNeedsReview": false,
-          "reasonZh": "腹股沟伤势"
+          "reasonZh": "肘部伤势"
+        }
+      ]
+    },
+    "MIL": {
+      "state": "fresh",
+      "source": "ESPN",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
+      "players": [
+        {
+          "player": "Nate Ament",
+          "id": "",
+          "status": "questionable",
+          "rawStatus": "Day-To-Day",
+          "reason": "Back",
+          "timeline": "2026-12-16",
+          "note": "Ament (back) is listed as questionable for Wednesday's game against the Rockets.",
+          "reportedAt": "2026-12-15T22:21Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "内特·阿门特",
+          "nameNeedsReview": false,
+          "reasonZh": "背部伤势"
         },
         {
           "player": "Jaime Jaquez Jr.",
           "id": "",
-          "status": "questionable",
-          "rawStatus": "Day-To-Day",
+          "status": "out",
+          "rawStatus": "Out",
           "reason": "Ankle",
-          "timeline": "2026-12-16",
-          "note": "Jaquez (ankle) has been ruled out for Monday's game against the Mavericks.",
-          "reportedAt": "2026-12-15T03:40Z",
+          "timeline": "2026-12-18",
+          "note": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
+          "reportedAt": "2026-12-15T22:10Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -1105,6 +1211,23 @@
           "playerZh": "Jaime Jaquez Jr.",
           "nameNeedsReview": true,
           "reasonZh": "脚踝伤势"
+        },
+        {
+          "player": "Kyle Kuzma",
+          "id": "",
+          "status": "questionable",
+          "rawStatus": "Day-To-Day",
+          "reason": "Groin",
+          "timeline": "2026-12-16",
+          "note": "Kuzma (right adductor injury management) is probable for Wednesday's game against the Rockets.",
+          "reportedAt": "2026-12-15T22:08Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "凯尔·库兹马",
+          "nameNeedsReview": false,
+          "reasonZh": "腹股沟伤势"
         },
         {
           "player": "Myles Turner",
@@ -1128,25 +1251,25 @@
     "MIN": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
-          "player": "Joan Beringer",
+          "player": "Terrence Shannon Jr.",
           "id": "",
           "status": "questionable",
           "rawStatus": "Day-To-Day",
-          "reason": "Knee",
+          "reason": "Wrist",
           "timeline": "2026-12-16",
-          "note": "Beringer won't return to Monday's game against Utah due to a left knee sprain. He totaled three rebounds and one steal in eight minutes prior to exiting.",
-          "reportedAt": "2026-12-15T03:32Z",
+          "note": "Shannon (wrist) is questionable for Wednesday's meeting with the Lakers.",
+          "reportedAt": "2026-12-15T23:12Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
           "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "若昂·贝兰热",
-          "nameNeedsReview": false,
-          "reasonZh": "膝盖伤势"
+          "playerZh": "Terrence Shannon Jr.",
+          "nameNeedsReview": true,
+          "reasonZh": "手腕伤势"
         },
         {
           "player": "Jaylen Clark",
@@ -1155,8 +1278,8 @@
           "rawStatus": "Out",
           "reason": "Hamstring",
           "timeline": "2026-12-16",
-          "note": "Clark (hamstring) has been ruled out for Monday's game against Utah.",
-          "reportedAt": "2026-12-14T18:48Z",
+          "note": "Clark (hamstring) is questionable to play Wednesday against the Lakers.",
+          "reportedAt": "2026-12-15T23:10Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -1166,21 +1289,21 @@
           "reasonZh": "腿筋伤势"
         },
         {
-          "player": "Terrence Shannon Jr.",
+          "player": "Joan Beringer",
           "id": "",
-          "status": "out",
-          "rawStatus": "Out",
-          "reason": "Wrist",
+          "status": "questionable",
+          "rawStatus": "Day-To-Day",
+          "reason": "Knee",
           "timeline": "2026-12-16",
-          "note": "Shannon (wrist) has been ruled out for Monday's game against Utah.",
-          "reportedAt": "2026-12-14T18:46Z",
+          "note": "Beringer (knee) is questionable to play Wednesday against the Lakers.",
+          "reportedAt": "2026-12-15T23:08Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
           "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "Terrence Shannon Jr.",
-          "nameNeedsReview": true,
-          "reasonZh": "手腕伤势"
+          "playerZh": "若昂·贝兰热",
+          "nameNeedsReview": false,
+          "reasonZh": "膝盖伤势"
         },
         {
           "player": "Donte DiVincenzo",
@@ -1221,35 +1344,18 @@
     "NOP": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
-        {
-          "player": "Bennedict Mathurin",
-          "id": "",
-          "status": "out",
-          "rawStatus": "Out",
-          "reason": "Foot",
-          "timeline": "2026-12-16",
-          "note": "Mathurin (foot) has been ruled out for Monday's game against the Lakers.",
-          "reportedAt": "2026-12-14T20:51Z",
-          "source": "ESPN",
-          "sourceUrl": "https://www.espn.com/nba/injuries",
-          "confidence": "媒体近期报告",
-          "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "本尼迪克特·马瑟林",
-          "nameNeedsReview": false,
-          "reasonZh": "足部伤势"
-        },
         {
           "player": "Karlo Matkovic",
           "id": "",
           "status": "out",
           "rawStatus": "Out",
           "reason": "Achilles",
-          "timeline": "2026-12-16",
-          "note": "Matkovic (Achilles) has been ruled out for Monday's game against the Lakers.",
-          "reportedAt": "2026-12-14T20:48Z",
+          "timeline": "2026-12-18",
+          "note": "Matkovic (Achilles) won't play in Wednesday's game against the Knicks.",
+          "reportedAt": "2026-12-15T23:14Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -1257,24 +1363,41 @@
           "playerZh": "马尔科·托多洛维奇",
           "nameNeedsReview": false,
           "reasonZh": "跟腱伤势"
+        },
+        {
+          "player": "Bennedict Mathurin",
+          "id": "",
+          "status": "out",
+          "rawStatus": "Out",
+          "reason": "Foot",
+          "timeline": "2026-12-18",
+          "note": "Mathurin (foot) has been ruled out for Wednesday's game against the Knicks.",
+          "reportedAt": "2026-12-15T23:11Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "本尼迪克特·马瑟林",
+          "nameNeedsReview": false,
+          "reasonZh": "足部伤势"
         }
       ]
     },
     "NYK": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
           "player": "Mohamed Diawara",
           "id": "",
-          "status": "questionable",
-          "rawStatus": "Day-To-Day",
+          "status": "out",
+          "rawStatus": "Out",
           "reason": "Calf",
-          "timeline": "2026-12-16",
-          "note": "Diawara won't return to Monday's game against the Rockets due to a left calf injury. He ends the night with zero points (0-3 FG, 0-3 3Pt) and two rebounds in eight minutes.",
-          "reportedAt": "2026-12-15T03:35Z",
+          "timeline": "2026-12-18",
+          "note": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
+          "reportedAt": "2026-12-15T22:52Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -1284,14 +1407,31 @@
           "reasonZh": "小腿伤势"
         },
         {
+          "player": "Jordan Clarkson",
+          "id": "",
+          "status": "out",
+          "rawStatus": "Out",
+          "reason": "Foot",
+          "timeline": "2026-12-21",
+          "note": "Clarkson (right plantar fasciitis) is out for Wednesday's game against the Pelicans.",
+          "reportedAt": "2026-12-15T22:48Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "乔丹·克拉克森",
+          "nameNeedsReview": false,
+          "reasonZh": "足部伤势"
+        },
+        {
           "player": "Miles McBride",
           "id": "",
           "status": "out",
           "rawStatus": "Out",
           "reason": "Groin",
-          "timeline": "2026-12-16",
-          "note": "McBride (groin) has been ruled out for Monday's game against the Rockets.",
-          "reportedAt": "2026-12-14T18:39Z",
+          "timeline": "2026-12-18",
+          "note": "McBride (groin) won't play Wednesday in New Orleans.",
+          "reportedAt": "2026-12-15T22:48Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -1299,31 +1439,14 @@
           "playerZh": "迈尔斯·麦克布莱德",
           "nameNeedsReview": false,
           "reasonZh": "腹股沟伤势"
-        },
-        {
-          "player": "Jordan Clarkson",
-          "id": "",
-          "status": "out",
-          "rawStatus": "Out",
-          "reason": "Foot",
-          "timeline": "2026-12-16",
-          "note": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports.",
-          "reportedAt": "2026-12-11T21:56Z",
-          "source": "ESPN",
-          "sourceUrl": "https://www.espn.com/nba/injuries",
-          "confidence": "需复核",
-          "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "乔丹·克拉克森",
-          "nameNeedsReview": false,
-          "reasonZh": "足部伤势"
         }
       ]
     },
     "OKC": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
           "player": "Isaiah Hartenstein",
@@ -1332,8 +1455,8 @@
           "rawStatus": "Day-To-Day",
           "reason": "Back",
           "timeline": "2026-12-16",
-          "note": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors.",
-          "reportedAt": "2026-12-14T15:11Z",
+          "note": "Hartenstein (back) is listed as questionable for Wednesday's game against the Kings.",
+          "reportedAt": "2026-12-15T23:18Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -1415,9 +1538,60 @@
     "ORL": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
+        {
+          "player": "Noah Penda",
+          "id": "",
+          "status": "out",
+          "rawStatus": "Out",
+          "reason": "Hamstring",
+          "timeline": "2027-01-06",
+          "note": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
+          "reportedAt": "2026-12-15T22:37Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "诺阿·庞达",
+          "nameNeedsReview": false,
+          "reasonZh": "腿筋伤势"
+        },
+        {
+          "player": "Jonathan Isaac",
+          "id": "",
+          "status": "out",
+          "rawStatus": "Out",
+          "reason": "Knee",
+          "timeline": "2026-12-29",
+          "note": "Isaac (knee) won't play Wednesday versus the Cavs.",
+          "reportedAt": "2026-12-15T22:34Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "乔纳森·艾萨克",
+          "nameNeedsReview": false,
+          "reasonZh": "膝盖伤势"
+        },
+        {
+          "player": "Paolo Banchero",
+          "id": "",
+          "status": "out",
+          "rawStatus": "Out",
+          "reason": "Ankle",
+          "timeline": "2026-12-23",
+          "note": "Banchero (right high ankle sprain) is out for Wednesday's game against the Cavaliers.",
+          "reportedAt": "2026-12-15T22:33Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "保罗·班凯罗",
+          "nameNeedsReview": false,
+          "reasonZh": "脚踝伤势"
+        },
         {
           "player": "Franz Wagner",
           "id": "",
@@ -1429,7 +1603,7 @@
           "reportedAt": "2026-12-13T21:38Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
-          "confidence": "媒体近期报告",
+          "confidence": "需复核",
           "scope": "球队伤病名单，非本场官方确认",
           "playerZh": "弗朗茨·瓦格纳",
           "nameNeedsReview": false,
@@ -1451,65 +1625,14 @@
           "playerZh": "以赛亚·尼尔森",
           "nameNeedsReview": false,
           "reasonZh": "脚踝伤势"
-        },
-        {
-          "player": "Noah Penda",
-          "id": "",
-          "status": "out",
-          "rawStatus": "Out",
-          "reason": "Hamstring",
-          "timeline": "2026-12-16",
-          "note": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
-          "reportedAt": "2026-12-05T17:15Z",
-          "source": "ESPN",
-          "sourceUrl": "https://www.espn.com/nba/injuries",
-          "confidence": "需复核",
-          "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "诺阿·庞达",
-          "nameNeedsReview": false,
-          "reasonZh": "腿筋伤势"
-        },
-        {
-          "player": "Jonathan Isaac",
-          "id": "",
-          "status": "out",
-          "rawStatus": "Out",
-          "reason": "Knee",
-          "timeline": "2026-12-16",
-          "note": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
-          "reportedAt": "2026-12-05T17:14Z",
-          "source": "ESPN",
-          "sourceUrl": "https://www.espn.com/nba/injuries",
-          "confidence": "需复核",
-          "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "乔纳森·艾萨克",
-          "nameNeedsReview": false,
-          "reasonZh": "膝盖伤势"
-        },
-        {
-          "player": "Paolo Banchero",
-          "id": "",
-          "status": "out",
-          "rawStatus": "Out",
-          "reason": "Ankle",
-          "timeline": "2026-12-16",
-          "note": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
-          "reportedAt": "2026-12-04T17:10Z",
-          "source": "ESPN",
-          "sourceUrl": "https://www.espn.com/nba/injuries",
-          "confidence": "需复核",
-          "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "保罗·班凯罗",
-          "nameNeedsReview": false,
-          "reasonZh": "脚踝伤势"
         }
       ]
     },
     "PHI": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
           "player": "Jaylen Brown",
@@ -1539,7 +1662,7 @@
           "reportedAt": "2026-12-13T22:13Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
-          "confidence": "媒体近期报告",
+          "confidence": "需复核",
           "scope": "球队伤病名单，非本场官方确认",
           "playerZh": "迪恩·韦德",
           "nameNeedsReview": false,
@@ -1567,8 +1690,8 @@
     "PHX": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
           "player": "Luke Kennard",
@@ -1577,8 +1700,8 @@
           "rawStatus": "Out",
           "reason": "Back",
           "timeline": "2026-12-16",
-          "note": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
-          "reportedAt": "2026-12-15T03:46Z",
+          "note": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
+          "reportedAt": "2026-12-16T01:01Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -1593,14 +1716,31 @@
           "status": "out",
           "rawStatus": "Out",
           "reason": "Ankle",
-          "timeline": "2026-12-16",
-          "note": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports.",
-          "reportedAt": "2026-12-15T00:24Z",
+          "timeline": "2026-12-18",
+          "note": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
+          "reportedAt": "2026-12-15T22:26Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
           "scope": "球队伤病名单，非本场官方确认",
           "playerZh": "科阿·皮特",
+          "nameNeedsReview": false,
+          "reasonZh": "脚踝伤势"
+        },
+        {
+          "player": "Collin Gillespie",
+          "id": "",
+          "status": "out",
+          "rawStatus": "Out",
+          "reason": "Ankle",
+          "timeline": "2026-12-18",
+          "note": "Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
+          "reportedAt": "2026-12-15T22:23Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "科林·吉莱斯皮",
           "nameNeedsReview": false,
           "reasonZh": "脚踝伤势"
         },
@@ -1626,9 +1766,43 @@
     "POR": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
+        {
+          "player": "Damian Lillard",
+          "id": "",
+          "status": "out",
+          "rawStatus": "Out",
+          "reason": "Calf",
+          "timeline": "2027-01-02",
+          "note": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",
+          "reportedAt": "2026-12-15T20:08Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "达米安·利拉德",
+          "nameNeedsReview": false,
+          "reasonZh": "小腿伤势"
+        },
+        {
+          "player": "Yang Hansen",
+          "id": "",
+          "status": "out",
+          "rawStatus": "Out",
+          "reason": "Ankle",
+          "timeline": "2026-12-17",
+          "note": "Hansen (ankle) has been ruled out for Tuesday's game against Denver.",
+          "reportedAt": "2026-12-15T15:02Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "杨瀚森",
+          "nameNeedsReview": false,
+          "reasonZh": "脚踝伤势"
+        },
         {
           "player": "Jrue Holiday",
           "id": "",
@@ -1645,23 +1819,6 @@
           "playerZh": "朱·霍勒迪",
           "nameNeedsReview": false,
           "reasonZh": "肩部伤势"
-        },
-        {
-          "player": "Damian Lillard",
-          "id": "",
-          "status": "out",
-          "rawStatus": "Out",
-          "reason": "Calf",
-          "timeline": "2026-12-15",
-          "note": "Lillard (calf) is listed as doubtful for Tuesday's game versus Denver.",
-          "reportedAt": "2026-12-15T01:06Z",
-          "source": "ESPN",
-          "sourceUrl": "https://www.espn.com/nba/injuries",
-          "confidence": "媒体近期报告",
-          "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "达米安·利拉德",
-          "nameNeedsReview": false,
-          "reasonZh": "小腿伤势"
         },
         {
           "player": "Toumani Camara",
@@ -1719,8 +1876,8 @@
     "SAC": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
           "player": "Keegan Murray",
@@ -1729,8 +1886,8 @@
           "rawStatus": "Day-To-Day",
           "reason": "Ankle",
           "timeline": "2026-12-16",
-          "note": "Murray (ankle) is listed as out for Sunday's game versus New Orleans.",
-          "reportedAt": "2026-12-14T15:18Z",
+          "note": "Murray (ankle) is listed as questionable for Wednesday's game against the Thunder.",
+          "reportedAt": "2026-12-15T22:28Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -1761,18 +1918,18 @@
     "SAS": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
           "player": "Dylan Harper",
           "id": "",
-          "status": "questionable",
-          "rawStatus": "Day-To-Day",
+          "status": "out",
+          "rawStatus": "Out",
           "reason": "Ankle",
-          "timeline": "2026-12-15",
-          "note": "Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports.",
-          "reportedAt": "2026-12-14T22:32Z",
+          "timeline": "2026-12-16",
+          "note": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+          "reportedAt": "2026-12-15T23:38Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -1854,8 +2011,8 @@
     "TOR": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
           "player": "Collin Murray-Boyles",
@@ -1864,8 +2021,8 @@
           "rawStatus": "Day-To-Day",
           "reason": "Lower Leg",
           "timeline": "2026-12-16",
-          "note": "Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports.",
-          "reportedAt": "2026-12-15T02:40Z",
+          "note": "Murray-Boyles (leg) is questionable for Wednesday against the Spurs, per Vivek Jacob of the Raptors' official site.",
+          "reportedAt": "2026-12-15T21:20Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
@@ -1875,21 +2032,21 @@
           "reasonZh": "伤情待核实"
         },
         {
-          "player": "RJ Barrett",
+          "player": "Kawhi Leonard",
           "id": "",
-          "status": "questionable",
-          "rawStatus": "Day-To-Day",
-          "reason": "Hamstring",
-          "timeline": "2026-12-16",
-          "note": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports.",
-          "reportedAt": "2026-12-15T02:40Z",
+          "status": "out",
+          "rawStatus": "Out",
+          "reason": "Knee",
+          "timeline": "2026-12-22",
+          "note": "Leonard (knee) was recalled from the G League's Raptors 905 on Monday.",
+          "reportedAt": "2026-12-15T15:07Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
           "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "RJ·巴雷特",
+          "playerZh": "科怀·伦纳德",
           "nameNeedsReview": false,
-          "reasonZh": "腿筋伤势"
+          "reasonZh": "膝盖伤势"
         },
         {
           "player": "Trayce Jackson-Davis",
@@ -1913,25 +2070,25 @@
     "UTA": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
         {
           "player": "Darryn Peterson",
           "id": "",
-          "status": "questionable",
-          "rawStatus": "Day-To-Day",
-          "reason": "Thigh",
-          "timeline": "2026-12-16",
-          "note": "Peterson has been ruled out for the remainder of Monday's game against Minnesota due to a right adductor injury. He'll end with one point (0-1 FG, 0-1 3Pt, 1-2 FT), one rebound, two assists, one steal and one block in 10 minutes.",
-          "reportedAt": "2026-12-15T03:04Z",
+          "status": "out",
+          "rawStatus": "Out",
+          "reason": "Groin",
+          "timeline": "2026-12-23",
+          "note": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
+          "reportedAt": "2026-12-15T17:32Z",
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/nba/injuries",
           "confidence": "媒体近期报告",
           "scope": "球队伤病名单，非本场官方确认",
           "playerZh": "达林·彼得森",
           "nameNeedsReview": false,
-          "reasonZh": "大腿伤势"
+          "reasonZh": "腹股沟伤势"
         },
         {
           "player": "Josh Green",
@@ -1939,7 +2096,7 @@
           "status": "out",
           "rawStatus": "Out",
           "reason": "Ankle",
-          "timeline": "2026-12-16",
+          "timeline": "2026-12-23",
           "note": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
           "reportedAt": "2026-12-05T21:34Z",
           "source": "ESPN",
@@ -1955,16 +2112,33 @@
     "WAS": {
       "state": "fresh",
       "source": "ESPN",
-      "fetchedAt": "2026-12-15T03:56:27.325690Z",
-      "sourceUpdatedAt": "2026-12-15T03:56:17Z",
+      "fetchedAt": "2026-12-16T03:03:24.363940Z",
+      "sourceUpdatedAt": "2026-12-16T03:03:16Z",
       "players": [
+        {
+          "player": "Alex Sarr",
+          "id": "",
+          "status": "questionable",
+          "rawStatus": "Day-To-Day",
+          "reason": "Foot",
+          "timeline": "2026-12-16",
+          "note": "Sarr (foot) is questionable for Wednesday's game against the Celtics.",
+          "reportedAt": "2026-12-15T21:48Z",
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/nba/injuries",
+          "confidence": "媒体近期报告",
+          "scope": "球队伤病名单，非本场官方确认",
+          "playerZh": "亚历克斯·萨尔",
+          "nameNeedsReview": false,
+          "reasonZh": "足部伤势"
+        },
         {
           "player": "Tristan Vukcevic",
           "id": "",
           "status": "out",
           "rawStatus": "Out",
           "reason": "Hip",
-          "timeline": "2026-12-16",
+          "timeline": "2026-12-26",
           "note": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
           "reportedAt": "2026-12-02T20:48Z",
           "source": "ESPN",
@@ -2008,31 +2182,6 @@
           "playerZh": "贾米尔·沃特金斯",
           "nameNeedsReview": false,
           "reasonZh": "膝盖伤势"
-        }
-      ]
-    },
-    "MIA": {
-      "state": "cached",
-      "source": "ESPN",
-      "fetchedAt": "2026-12-14T13:53:53.122428Z",
-      "sourceUpdatedAt": "2026-12-14T13:53:48Z",
-      "players": [
-        {
-          "player": "Pelle Larsson",
-          "id": "",
-          "status": "questionable",
-          "rawStatus": "Day-To-Day",
-          "reason": "Ankle",
-          "timeline": "2026-12-14",
-          "note": "Larsson (ankle) is questionable for Monday's game against the Bulls.",
-          "reportedAt": "2026-12-13T22:14Z",
-          "source": "ESPN",
-          "sourceUrl": "https://www.espn.com/nba/injuries",
-          "confidence": "媒体近期报告",
-          "scope": "球队伤病名单，非本场官方确认",
-          "playerZh": "尼科拉·久里西奇",
-          "nameNeedsReview": false,
-          "reasonZh": "脚踝伤势"
         }
       ]
     }
